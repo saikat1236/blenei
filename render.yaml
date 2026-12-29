@@ -1,0 +1,96 @@
+databases:
+  - name: blenei-db
+    databaseName: default
+    user: postgres
+    plan: basic-1gb
+
+services:
+  - type: keyvalue
+    name: blenei-redis
+    plan: starter
+    # BullMQ requires noeviction so queued jobs are never silently dropped.
+    maxmemoryPolicy: noeviction
+    ipAllowList: []
+
+  - type: web
+    name: blenei-server
+    runtime: docker
+    dockerfilePath: ./packages/twenty-docker/twenty/Dockerfile.render
+    dockerContext: .
+    plan: standard
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_PORT
+        value: 3000
+      - key: PORT
+        value: 3000
+      - key: PG_DATABASE_URL
+        fromDatabase:
+          name: blenei-db
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: blenei-redis
+          property: connectionString
+      - key: ENCRYPTION_KEY
+        generateValue: true
+      - key: STORAGE_TYPE
+        value: local
+      - key: DISABLE_DB_MIGRATIONS
+        value: "false"
+      - key: DISABLE_CRON_JOBS_REGISTRATION
+        value: "false"
+      # Set to your Render API URL (no trailing slash), e.g. https://blenei-server.onrender.com
+      - key: SERVER_URL
+        sync: false
+      # Set to your Vercel frontend URL (no trailing slash), e.g. https://blenei.vercel.app
+      - key: FRONTEND_URL
+        sync: false
+      # Required for cross-origin credentialed requests/cookies from Vercel.
+      - key: AUTH_COOKIE_ALLOWED_ORIGINS
+        sync: false
+
+  - type: worker
+    name: blenei-worker
+    runtime: docker
+    dockerfilePath: ./packages/twenty-docker/twenty/Dockerfile.render
+    dockerContext: .
+    dockerCommand: yarn worker:prod
+    plan: standard
+    envVars:
+      - key: PG_DATABASE_URL
+        fromDatabase:
+          name: blenei-db
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: blenei-redis
+          property: connectionString
+      - key: ENCRYPTION_KEY
+        fromService:
+          type: web
+          name: blenei-server
+          envVarKey: ENCRYPTION_KEY
+      - key: STORAGE_TYPE
+        value: local
+      - key: DISABLE_DB_MIGRATIONS
+        value: "true"
+      - key: DISABLE_CRON_JOBS_REGISTRATION
+        value: "true"
+      - key: SERVER_URL
+        fromService:
+          type: web
+          name: blenei-server
+          envVarKey: SERVER_URL
+      - key: FRONTEND_URL
+        fromService:
+          type: web
+          name: blenei-server
+          envVarKey: FRONTEND_URL
+      - key: AUTH_COOKIE_ALLOWED_ORIGINS
+        fromService:
+          type: web
+          name: blenei-server
+          envVarKey: AUTH_COOKIE_ALLOWED_ORIGINS
