@@ -1,7 +1,7 @@
 databases:
   - name: blenei-db
-    databaseName: default
-    user: postgres
+    databaseName: blenei
+    user: blenei
     # Free tier: 1 GB storage, expires 30 days after creation.
     plan: free
 
