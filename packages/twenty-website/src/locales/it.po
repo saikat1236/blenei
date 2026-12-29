@@ -33,13 +33,13 @@ msgstr "— La lettera Ops"
 msgid "...with AI that actually helps you *work faster*"
 msgstr "...con un’AI che ti aiuta davvero a *lavorare più velocemente*"
 
-#. js-lingui-id: PtoUO1
+#. js-lingui-id: eR0ljP
 #. placeholder {0}: app.name
 #: src/app/[locale]/(site)/apps/[slug]/page.tsx
 msgid "{0} — Blenei Apps"
 msgstr "{0} — Blenei Apps"
 
-#. js-lingui-id: Z6mKXu
+#. js-lingui-id: blvxyi
 #. placeholder {0}: partner.name
 #: src/app/[locale]/(site)/partners/profile/[slug]/page.tsx
 msgid "{0} — Blenei Partner"
@@ -148,7 +148,7 @@ msgstr "/ postazione / mese - fatturato annualmente"
 msgid "/user/month"
 msgstr "/utente/mese"
 
-#. js-lingui-id: UEDohT
+#. js-lingui-id: SDNKXb
 #: src/sections/footer/FooterBottom.tsx
 msgid "© {year} – Blenei"
 msgstr "© {year} – Blenei"
@@ -805,7 +805,7 @@ msgstr ""
 msgid "A CRM that grows with you"
 msgstr "Un CRM che cresce con te"
 
-#. js-lingui-id: och6cp
+#. js-lingui-id: qXzSWo
 #: src/case-studies/case-study-stories.ts
 msgid "A CRM that grows with you | NetZero & Blenei"
 msgstr "Un CRM che cresce con te | NetZero & Blenei"
@@ -834,7 +834,7 @@ msgstr "Un CRM personalizzato dà alla tua organizzazione un vantaggio, *ma cost
 msgid "A directory profile"
 msgstr "Un profilo nella directory"
 
-#. js-lingui-id: 4lAzBW
+#. js-lingui-id: opJzXn
 #: src/sections/compare/compare-data.ts
 msgid ""
 "A feature-by-feature price check, with sources.\n"
@@ -951,7 +951,7 @@ msgstr "Possibilità di impostare permessi da Utente o Admin per ogni utente. Gl
 msgid "About 150 hours per month saved in manual operations. Real-time metrics for the business owner. Growth readiness without adding operational headcount. A team that can answer questions that used to take days to piece together."
 msgstr "Circa 150 ore al mese risparmiate sulle operazioni manuali. Metriche in tempo reale per il titolare dell'azienda. Prontezza alla crescita senza aggiungere personale operativo. Un team che può rispondere a domande che prima richiedevano giorni per essere ricostruite."
 
-#. js-lingui-id: 41o3VS
+#. js-lingui-id: wvt3+J
 #: src/case-studies/case-study-catalog.ts
 msgid "AC&T and Flycoder moved from a dead vendor export to self-hosted Blenei, with over 90% lower CRM cost and full control."
 msgstr "AC&T e Flycoder sono passati da un export di un fornitore non più attivo a Blenei in self-hosting, con oltre il 90% di riduzione dei costi CRM e pieno controllo."
@@ -967,12 +967,12 @@ msgstr "Migrazione AC&T Education"
 msgid "AC&T Education Migration (actimmi.com) is an education agency in Australia. They help international students with applications to education providers and visas. They had been on a previous CRM until the vendor shut the system down, leaving nothing but a CSV export."
 msgstr "AC&T Education Migration (actimmi.com) è un'agenzia educativa in Australia. Aiuta gli studenti internazionali con le candidature agli enti di formazione e con i visti. Erano su un CRM precedente finché il fornitore ha chiuso il sistema, lasciando solo un export CSV."
 
-#. js-lingui-id: MPzy5R
+#. js-lingui-id: 51bsed
 #: src/sections/three-cards/three-cards.data.ts
 msgid "AC&T moved to a self-hosted Blenei instance with no vendor risk, no forced migration, and CRM costs reduced by more than 90%."
 msgstr "AC&T è passata a un'istanza Blenei in self-hosting senza rischi di fornitore, senza migrazioni forzate e con costi CRM ridotti di oltre il 90%."
 
-#. js-lingui-id: J+A83M
+#. js-lingui-id: Rjjjbg
 #: src/sections/helped/helped.data.ts
 msgid "AC&T replaced a shuttered vendor CRM with self-hosted Blenei and cut CRM costs by more than 90%."
 msgstr "AC&T ha sostituito un CRM di un fornitore chiuso con Blenei in self-hosting e ha ridotto i costi CRM di oltre il 90%."
@@ -1003,7 +1003,7 @@ msgstr "Account owner"
 msgid "Action"
 msgstr "Azione"
 
-#. js-lingui-id: rBxOyl
+#. js-lingui-id: KxRlC6
 #: src/platform/routing/static-website-routes.ts
 msgid "Activate your Blenei Organization license after checkout and copy your key into your self-hosted instance."
 msgstr "Attiva la tua licenza Organization di Blenei dopo il checkout e copia la tua chiave nella tua istanza self-hosted."
@@ -1064,7 +1064,7 @@ msgstr "Aggiungi filtri tra i passaggi del workflow con condizioni e lascia pros
 msgid "Add objects and fields"
 msgstr "Aggiungi oggetti e campi"
 
-#. js-lingui-id: T4x4ej
+#. js-lingui-id: czmqaT
 #: src/apps-marketplace/AppDetail.tsx
 #: src/app/[locale]/(site)/apps/page.tsx
 msgid "Add objects, logic and interface to Blenei, then publish it for every workspace."
@@ -1199,7 +1199,7 @@ msgstr "Afghanistan 🇦🇫"
 msgid "Africa"
 msgstr "Africa"
 
-#. js-lingui-id: 7X/+39
+#. js-lingui-id: 5lfCYD
 #: src/sections/faq/partner-faq.data.ts
 msgid "Agencies and freelancers apply through the Blenei partner program page, which lists the requirements and carries the application form."
 msgstr "Le agenzie e i freelance possono candidarsi tramite la pagina del programma partner di Blenei, che elenca i requisiti e contiene il modulo di candidatura."
@@ -1249,12 +1249,12 @@ msgstr "Widget aggregati, a barre, a linee e a torta"
 msgid "Aggregates"
 msgstr "Aggregati"
 
-#. js-lingui-id: M0LyhQ
+#. js-lingui-id: U0Lkzp
 #: src/pricing-state/plans-data.ts
 msgid "Agree on post-launch support terms with Blenei"
 msgstr "Concorda con Blenei i termini del supporto post-lancio"
 
-#. js-lingui-id: M3bz3W
+#. js-lingui-id: LZyesV
 #: src/sections/pricing-plan-table/plan-table-data.ts
 msgid "Agree with Blenei on how bugs and incidents are handled after launch."
 msgstr "Concorda con Blenei come gestire bug e incidenti dopo il lancio."
@@ -1379,12 +1379,12 @@ msgstr "Tutte le funzionalità Pro, più"
 msgid "Alternative Partners"
 msgstr "Alternative Partners"
 
-#. js-lingui-id: GDVvyT
+#. js-lingui-id: aVs8Js
 #: src/case-studies/case-study-stories.ts
 msgid "Alternative Partners is a consulting firm that moved from Salesforce to a self-hosted Blenei instance. Benjamin Reynolds led the migration. He had already become a Blenei expert implementing Blenei for one of Blenei's first cloud customers."
 msgstr "Alternative Partners è una società di consulenza che è passata da Salesforce a un'istanza Blenei in self-hosting. Benjamin Reynolds ha guidato la migrazione. Era già diventato un esperto di Blenei implementandolo per uno dei primi clienti cloud di Blenei."
 
-#. js-lingui-id: CCrRuT
+#. js-lingui-id: XYtuGo
 #: src/case-studies/case-study-catalog.ts
 msgid "Alternative Partners replaced Salesforce with self-hosted Blenei, using agentic AI to compress migration work."
 msgstr "Alternative Partners ha sostituito Salesforce con Blenei in self-hosting, usando AI agentica per comprimere il lavoro di migrazione."
@@ -1486,7 +1486,7 @@ msgstr "API-first"
 msgid "APIs are extra. Simplicity has a price."
 msgstr "Le API sono extra. La semplicità ha un prezzo."
 
-#. js-lingui-id: MqJvvH
+#. js-lingui-id: 4PoaNY
 #: src/sections/menu/data/menu.ts
 msgid "APIs, SDKs and webhooks to extend Blenei and ship apps on top of your CRM data."
 msgstr "API, SDK e webhook per estendere Blenei e distribuire app sopra i dati del tuo CRM."
@@ -1501,7 +1501,7 @@ msgstr "Log dell'applicazione"
 msgid "App marketplace"
 msgstr "Marketplace delle app"
 
-#. js-lingui-id: L/34fX
+#. js-lingui-id: xM6u/l
 #: src/app/[locale]/(site)/apps/[slug]/page.tsx
 msgid "App not found — Blenei"
 msgstr "App non trovata — Blenei"
@@ -1522,7 +1522,7 @@ msgstr "Candidatura ricevuta"
 msgid "Application sent"
 msgstr "Candidatura inviata"
 
-#. js-lingui-id: YlcqKV
+#. js-lingui-id: zsgINh
 #: src/affiliate-application/affiliate-application-copy.ts
 msgid ""
 "Apply as a\n"
@@ -1566,7 +1566,7 @@ msgstr "App"
 msgid "Apps can't be loaded right now"
 msgstr "Al momento non è possibile caricare le app"
 
-#. js-lingui-id: /Zzc5x
+#. js-lingui-id: bI6gZH
 #: src/apps-marketplace/AppsHero.tsx
 msgid ""
 "Apps for\n"
@@ -1758,7 +1758,12 @@ msgstr "Barbados 🇧🇧"
 msgid "Because apparently privacy feels more premium with a surcharge."
 msgstr "Perché a quanto pare la privacy sembra più premium con un sovrapprezzo."
 
-#. js-lingui-id: qEQv1F
+#. js-lingui-id: IBoITt
+#: src/case-studies/case-study-stories.ts
+msgid "Because Blenei's API is fully open, I could connect it to every other tool in our stack. When a proposal is won, what used to take four people manually setting things up across four different tools now happens in a single click. That is the kind of time saving that only becomes possible when everything is connected."
+msgstr "Poiché l'API di Blenei è completamente aperta, ho potuto collegarla a tutti gli altri strumenti nel nostro stack. Quando una proposta viene vinta, ciò che prima richiedeva a quattro persone di configurare manualmente le cose su quattro strumenti diversi ora avviene con un solo clic. Questo è il tipo di risparmio di tempo che diventa possibile solo quando tutto è connesso."
+
+#. js-lingui-id: mtkR+F
 #: src/case-studies/case-study-stories.ts
 msgid "Because everything is built on Blenei's open foundation, Flycoder could wire the exact logic AC&T needed without fighting the platform."
 msgstr "Dato che tutto è costruito sulle fondamenta aperte di Blenei, Flycoder ha potuto collegare l'esatta logica di cui AC&T aveva bisogno senza doversi scontrare con la piattaforma."
@@ -1773,12 +1778,7 @@ msgstr "Poiché le fondamenta sono solide, W3Grads è progettato per ciò che ve
 msgid "Because true orchestration means putting a dollar sign on every dramatic entrance."
 msgstr "Perché una vera orchestrazione significa mettere un simbolo del dollaro su ogni ingresso trionfale."
 
-#. js-lingui-id: Z7U/Og
-#: src/case-studies/case-study-stories.ts
-msgid "Because Blenei's API is fully open, I could connect it to every other tool in our stack. When a proposal is won, what used to take four people manually setting things up across four different tools now happens in a single click. That is the kind of time saving that only becomes possible when everything is connected."
-msgstr "Poiché l'API di Blenei è completamente aperta, ho potuto collegarla a tutti gli altri strumenti nel nostro stack. Quando una proposta viene vinta, ciò che prima richiedeva a quattro persone di configurare manualmente le cose su quattro strumenti diversi ora avviene con un solo clic. Questo è il tipo di risparmio di tempo che diventa possibile solo quando tutto è connesso."
-
-#. js-lingui-id: ailSLm
+#. js-lingui-id: R/03Ui
 #: src/app/[locale]/(site)/partners/creators/page.tsx
 msgid ""
 "Become a\n"
@@ -1787,7 +1787,7 @@ msgstr ""
 "Diventa un\n"
 "*creator di Blenei*"
 
-#. js-lingui-id: tpaBVA
+#. js-lingui-id: Z/jVGH
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
 msgid ""
 "Become a\n"
@@ -1795,6 +1795,16 @@ msgid ""
 msgstr ""
 "Diventa un\n"
 "*integratore di Blenei*"
+
+#. js-lingui-id: i2LkPX
+#: src/platform/routing/static-website-routes.ts
+msgid "Become a Blenei Integrator — Partner Program"
+msgstr "Diventa un Integratore Blenei — Programma partner"
+
+#. js-lingui-id: /Byc5T
+#: src/platform/routing/static-website-routes.ts
+msgid "Become a Blenei integrator: implement the #1 open source CRM for your clients, earn 20% on the clients you bring, and grow into a Lead Integrator to receive client briefs."
+msgstr "Diventa un integratore Blenei: implementa il CRM open source n. 1 per i tuoi clienti, guadagna il 20% sui clienti che porti e cresci fino a diventare Lead Integrator per ricevere brief dei clienti."
 
 #. js-lingui-id: XWAIlg
 #: src/sections/menu/data/menu.ts
@@ -1807,28 +1817,18 @@ msgstr "Diventa creator"
 msgid "become a genius!"
 msgstr "diventa un genio!"
 
-#. js-lingui-id: p9CxH1
-#: src/platform/routing/static-website-routes.ts
-msgid "Become a Blenei Integrator — Partner Program"
-msgstr "Diventa un Integratore Blenei — Programma partner"
-
-#. js-lingui-id: gWiWoT
-#: src/platform/routing/static-website-routes.ts
-msgid "Become a Blenei integrator: implement the #1 open source CRM for your clients, earn 20% on the clients you bring, and grow into a Lead Integrator to receive client briefs."
-msgstr "Diventa un integratore Blenei: implementa il CRM open source n. 1 per i tuoi clienti, guadagna il 20% sui clienti che porti e cresci fino a diventare Lead Integrator per ricevere brief dei clienti."
-
 #. js-lingui-id: wGnM6h
 #: src/sections/menu/data/menu.ts
 #: src/sections/footer/footer.data.ts
 msgid "Become an integrator"
 msgstr "Diventa integratore"
 
-#. js-lingui-id: Zw6ZMh
+#. js-lingui-id: HP1ifm
 #: src/sections/faq/AffiliateProgramFaq.tsx
 msgid "Becoming *a Blenei creator*"
 msgstr "Diventare *un creator di Blenei*"
 
-#. js-lingui-id: eapyFD
+#. js-lingui-id: JGDWJQ
 #: src/sections/faq/BecomePartnerFaq.tsx
 msgid "Becoming *a Blenei integrator*"
 msgstr "Diventare *un integratore di Blenei*"
@@ -1873,7 +1873,7 @@ msgstr "Benjamin Reynolds"
 msgid "Bertrams"
 msgstr "Bertrams"
 
-#. js-lingui-id: CrZWSz
+#. js-lingui-id: qMmGDI
 #: src/partner-application/partner-application-copy.ts
 msgid "Best proof first: a live Blenei instance URL, a public repo, or a YouTube link. Loom, Drive and file links are accepted but slower to review."
 msgstr "Prima le migliori prove: un URL di un'istanza Blenei attiva, un repository pubblico o un link YouTube. I link a Loom, Drive e ai file sono accettati, ma richiedono più tempo per essere esaminati."
@@ -1912,6 +1912,191 @@ msgstr "Bhutan 🇧🇹"
 #: src/sections/pricing-plans/BillingToggle.tsx
 msgid "Billing period"
 msgstr "Periodo di fatturazione"
+
+#. js-lingui-id: 8yCnqS
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei | #1 Open Source CRM"
+msgstr "Blenei | CRM open source n. 1"
+
+#. js-lingui-id: B9PMZA
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei Apps — Reviewed Apps for the Open Source CRM"
+msgstr "App Blenei — App verificate per il CRM open source"
+
+#. js-lingui-id: 39iHqd
+#: src/sections/menu/data/menu.ts
+msgid "Blenei apps marketplace"
+msgstr "Marketplace delle app di Blenei"
+
+#. js-lingui-id: kiuXeW
+#: src/sections/testimonials/partner-testimonials.data.ts
+msgid "Blenei Apps opens the door to building products, not just implementations. For example, we're developing a WhatsApp Business integration that any Blenei's client could get. That's a recurring revenue stream we wouldn't have if we were just configuring someone else's platform."
+msgstr "Blenei Apps apre la strada alla creazione di prodotti, non solo implementazioni. Ad esempio, stiamo sviluppando un’integrazione WhatsApp Business che qualsiasi cliente di Blenei potrebbe usare. È una fonte di entrate ricorrenti che non avremmo se ci limitassimo a configurare la piattaforma di qualcun altro."
+
+#. js-lingui-id: 6hrtW0
+#: src/case-studies/case-study-stories.ts
+msgid ""
+"Blenei as the\n"
+"*API backbone* of a go-to-market stack"
+msgstr ""
+"Blenei come\n"
+"*l'API backbone* di uno stack go-to-market"
+
+#. js-lingui-id: GIEnsS
+#: src/case-studies/case-study-catalog.ts
+msgid "Blenei as the API backbone of a go-to-market stack"
+msgstr "Blenei come backbone API di uno stack go-to-market"
+
+#. js-lingui-id: gVZpDw
+#: src/case-studies/case-study-stories.ts
+msgid "Blenei as the API backbone of a go-to-market stack | Elevate Consulting"
+msgstr "Blenei come backbone API di uno stack go-to-market | Elevate Consulting"
+
+#. js-lingui-id: nV5nG5
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei Creator Program — Earn 20% on Every Referral"
+msgstr "Programma creator Blenei — Guadagna il 20% su ogni referral"
+
+#. js-lingui-id: FdAHBc
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei CRM Features — Modern Open Source CRM Platform"
+msgstr "Funzionalità di Blenei CRM — Piattaforma CRM moderna open source"
+
+#. js-lingui-id: MwJlJz
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei CRM Pricing — Plans from $9 per User per Month"
+msgstr "Prezzi di Blenei CRM — Piani a partire da 9 $ per utente al mese"
+
+#. js-lingui-id: IqwM5K
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei Customers — How Modern Teams Run Their CRM"
+msgstr "Clienti Blenei — Come i team moderni gestiscono il loro CRM"
+
+#. js-lingui-id: 8qTZ5/
+#: src/case-studies/case-study-stories.ts
+msgid "Blenei delivers on what CRMs should have always been: fairly priced software with a fully modular and customizable model, a clean and modern UI, granular permissions, automations, enterprise features. A compelling solution with high potential to rightfully disrupt the CRM market."
+msgstr "Blenei offre ciò che i CRM avrebbero sempre dovuto essere: software a prezzo equo con un modello completamente modulare e personalizzabile, un'interfaccia pulita e moderna, permission granulari, automazioni, funzionalità enterprise. Una soluzione convincente con un alto potenziale per sconvolgere a pieno titolo il mercato dei CRM."
+
+#. js-lingui-id: 0FhQED
+#: src/sections/product-feature/ImportVisual/ImportVisual.tsx
+msgid "Blenei fields"
+msgstr "Campi Blenei"
+
+#. js-lingui-id: sW7wFg
+#: src/case-studies/case-study-stories.ts
+msgid "Blenei gave us the flexibility to model the entire interview lifecycle as custom objects and workflows. We could build something genuinely complex without fighting the platform to do it."
+msgstr "Blenei ci ha dato la flessibilità di modellare l'intero ciclo di vita dei colloqui come oggetti e workflow personalizzati. Abbiamo potuto costruire qualcosa di veramente complesso senza dover lottare contro la piattaforma per farlo."
+
+#. js-lingui-id: oyqS2p
+#: src/sections/home-hero/HomeHero.tsx
+msgid "Blenei gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves."
+msgstr "Blenei offre ai team tecnici i mattoncini per un CRM personalizzato che soddisfi esigenze aziendali complesse e si adatti rapidamente man mano che l’azienda evolve."
+
+#. js-lingui-id: FmOixr
+#: src/sections/testimonials/partner-testimonials.data.ts
+msgid "Blenei gives you the kind of flexibility that actually changes what you can offer your clients. The dev experience is clean, the APIs are open, and when something needs to be customized, you can just do it. There's no fighting the platform."
+msgstr "Blenei ti offre il tipo di flessibilità che cambia davvero ciò che puoi offrire ai tuoi clienti. L’esperienza di sviluppo è pulita, le API sono aperte e quando qualcosa va personalizzato puoi semplicemente farlo. Non devi lottare con la piattaforma."
+
+#. js-lingui-id: oTsW33
+#: src/platform/releases/ReleaseNotes.tsx
+msgid "Blenei in Persian"
+msgstr "Blenei in persiano"
+
+#. js-lingui-id: 9C+pFb
+#: src/case-studies/case-study-stories.ts
+msgid "Blenei is not only where CRM data lives. It is the API backbone that makes the rest of the stack possible."
+msgstr "Blenei non è solo il luogo dove vivono i dati del CRM. È il backbone API che rende possibile il resto dello stack."
+
+#. js-lingui-id: hlMarL
+#: src/case-studies/case-study-stories.ts
+msgid "Blenei is the heart of the system. Everything branches from it."
+msgstr "Blenei è il cuore del sistema. Tutto si dirama da lì."
+
+#. js-lingui-id: 5uyTyn
+#: src/case-studies/case-study-stories.ts
+#: src/case-studies/case-study-catalog.ts
+msgid "Blenei lets us build a CRM around the business and not the business around the CRM."
+msgstr "Blenei ci permette di costruire un CRM intorno al business e non il business intorno al CRM."
+
+#. js-lingui-id: YC+hF2
+#: src/sections/feature-cards/feature-cards.data.ts
+msgid "Blenei makes it simple. It's clean, intuitive, and built to feel like Notion."
+msgstr "Blenei lo rende semplice. È pulito, intuitivo ed è costruito per sembrare Notion."
+
+#. js-lingui-id: wy0nVh
+#: src/sections/menu/data/menu.ts
+msgid "Blenei partner ecosystem"
+msgstr "Ecosistema di partner Blenei"
+
+#. js-lingui-id: LFzQrP
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei Releases — What's New in the Open Source CRM"
+msgstr "Release di Blenei — Novità nel CRM open source"
+
+#. js-lingui-id: M2sXXk
+#: src/sections/pricing-plan-table/plan-table-data.ts
+msgid "Blenei team support"
+msgstr "Supporto del team Blenei"
+
+#. js-lingui-id: kMg3qS
+#: src/sections/menu/data/menu.ts
+msgid "Blenei user guide preview"
+msgstr "Anteprima della guida utente Blenei"
+
+#. js-lingui-id: x100V5
+#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
+#: src/sections/compare/compare-data.ts
+msgid "Blenei vs HubSpot"
+msgstr "Blenei vs HubSpot"
+
+#. js-lingui-id: ndTjVe
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei vs HubSpot Pricing — The Real Cost Compared"
+msgstr "Prezzi Blenei vs HubSpot — Il confronto del costo reale"
+
+#. js-lingui-id: msqIiC
+#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
+#: src/sections/compare/compare-data.ts
+msgid "Blenei vs Microsoft Dynamics"
+msgstr "Blenei vs Microsoft Dynamics"
+
+#. js-lingui-id: K0K/2g
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei vs Microsoft Dynamics Pricing — The Real Cost Compared"
+msgstr "Prezzi Blenei vs Microsoft Dynamics — Il confronto del costo reale"
+
+#. js-lingui-id: zhVSJO
+#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
+#: src/sections/compare/compare-data.ts
+msgid "Blenei vs Pipedrive"
+msgstr "Blenei vs Pipedrive"
+
+#. js-lingui-id: S5OwTw
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei vs Pipedrive Pricing — The Real Cost Compared"
+msgstr "Prezzi Blenei vs Pipedrive — Il confronto del costo reale"
+
+#. js-lingui-id: XCpKjA
+#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
+#: src/sections/compare/compare-data.ts
+msgid "Blenei vs Salesforce"
+msgstr "Blenei vs Salesforce"
+
+#. js-lingui-id: ZXyV7p
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei vs Salesforce Pricing — The Real Cost Compared"
+msgstr "Prezzi Blenei vs Salesforce — Il confronto del costo reale"
+
+#. js-lingui-id: hbmwFc
+#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
+#: src/sections/compare/compare-data.ts
+msgid "Blenei vs SAP Sales Cloud"
+msgstr "Blenei vs SAP Sales Cloud"
+
+#. js-lingui-id: 2qQQSk
+#: src/platform/routing/static-website-routes.ts
+msgid "Blenei vs SAP Sales Cloud Pricing — The Real Cost Compared"
+msgstr "Prezzi Blenei vs SAP Sales Cloud — Il confronto del costo reale"
 
 #. js-lingui-id: fztLkj
 #: src/sections/menu/data/menu.ts
@@ -2087,7 +2272,7 @@ msgstr "Eliminazione in blocco"
 msgid "Burkina Faso 🇧🇫"
 msgstr "Burkina Faso 🇧🇫"
 
-#. js-lingui-id: j8RGrG
+#. js-lingui-id: BVjFDj
 #: src/case-studies/case-study-stories.ts
 msgid "Burned by vendor lock-in, AC&T built a CRM they actually own | Blenei"
 msgstr "Scottata dal vendor lock-in, AC&T ha costruito un CRM che possiedono davvero | Blenei"
@@ -2148,7 +2333,7 @@ msgstr "Camerun 🇨🇲"
 msgid "Can a partner run my migration?"
 msgstr "Un partner può gestire la mia migrazione?"
 
-#. js-lingui-id: wCALve
+#. js-lingui-id: 7GNd21
 #: src/sections/faq/faq.data.ts
 msgid "Can developers extend Blenei with code?"
 msgstr "Gli sviluppatori possono estendere Blenei con il codice?"
@@ -2336,7 +2521,7 @@ msgstr "Cancella tutto"
 msgid "Clearer dashboard numbers"
 msgstr "Numeri delle dashboard più chiari"
 
-#. js-lingui-id: HdvI9Q
+#. js-lingui-id: zoG6fY
 #: src/sections/faq/become-partner-faq.data.ts
 msgid "Click Apply as an integrator and complete the short application: who you are, the clients you work with, and what you have built with Blenei. We review every application by hand."
 msgstr "Fai clic su Candidati come integratore e completa la breve candidatura: chi sei, i clienti con cui lavori e cosa hai creato con Blenei. Esaminiamo ogni candidatura manualmente."
@@ -2346,17 +2531,17 @@ msgstr "Fai clic su Candidati come integratore e completa la breve candidatura: 
 msgid "Clicking a call in the Call recordings widget now opens its calendar event, with the summary, transcript and participants in one place."
 msgstr "Facendo clic su una chiamata nel widget Registrazioni delle chiamate ora si apre il relativo evento del calendario, con riepilogo, trascrizione e partecipanti in un unico posto."
 
+#. js-lingui-id: SI1Qwh
+#: src/sections/partner-programs/partner-levels.data.ts
+msgid "Clients from Blenei"
+msgstr "Clienti da Blenei"
+
 #. js-lingui-id: oA4gy0
 #: src/sections/partner-programs/partner-levels.data.ts
 msgid "Clients from briefs do not earn a commission"
 msgstr "I clienti provenienti dai brief non generano commissioni"
 
-#. js-lingui-id: 3qH/En
-#: src/sections/partner-programs/partner-levels.data.ts
-msgid "Clients from Blenei"
-msgstr "Clienti da Blenei"
-
-#. js-lingui-id: 90h8Nt
+#. js-lingui-id: l3uuRd
 #: src/sections/partner-programs/integrator-step-visuals/ApplyStepVisual.tsx
 msgid "Clients on Blenei"
 msgstr "Clienti su Blenei"
@@ -2391,7 +2576,7 @@ msgstr "Chiudi la finestra dei prezzi"
 msgid "cloud"
 msgstr "cloud"
 
-#. js-lingui-id: gHCE2l
+#. js-lingui-id: AqB70n
 #: src/client-brief/client-brief-copy.ts
 msgid "Cloud (Blenei-hosted)"
 msgstr "Cloud (Blenei-hosted)"
@@ -2736,7 +2921,7 @@ msgstr "Copia email, numeri di telefono e link al passaggio del mouse"
 msgid "Copy the Organization key above."
 msgstr "Copia la chiave Organization qui sopra."
 
-#. js-lingui-id: PXnj76
+#. js-lingui-id: j2gR0u
 #: src/sections/enterprise-activate/EnterpriseActivateClient.tsx
 msgid "Copy this key and paste it into your Blenei self-hosted instance settings."
 msgstr "Copia questa chiave e incollala nelle impostazioni della tua istanza Blenei in self-hosting."
@@ -2796,7 +2981,7 @@ msgstr "Crea e gestisci ruoli personalizzati. Concedi o revoca l'accesso per ogn
 msgid "Create and organize sidebar items more easily with a cleaner navigation setup."
 msgstr "Crea e organizza gli elementi della sidebar più facilmente con una configurazione di navigazione più pulita."
 
-#. js-lingui-id: B9nLrl
+#. js-lingui-id: oT1ysr
 #: src/sections/menu/data/menu.ts
 msgid "Create apps on Blenei"
 msgstr "Crea un'app su Blenei"
@@ -2806,7 +2991,7 @@ msgstr "Crea un'app su Blenei"
 msgid "Create calendar events directly from a record’s timeline, with the current contact prefilled as a guest."
 msgstr "Crea eventi del calendario direttamente dalla timeline di un record, con il contatto corrente precompilato come invitato."
 
-#. js-lingui-id: SZonCW
+#. js-lingui-id: Ic2C5t
 #: src/app/[locale]/(site)/partners/creators/page.tsx
 msgid "Create content or run a community. Earn 20% on every team you bring to Blenei, every month for a year."
 msgstr "Crea contenuti o gestisci una community. Guadagna il 20% su ogni team che porti a Blenei, ogni mese per un anno."
@@ -3126,7 +3311,7 @@ msgstr "Anteprima delle storie dei clienti"
 msgid "Customer story"
 msgstr "Storia del cliente"
 
-#. js-lingui-id: zKLqOg
+#. js-lingui-id: YuK99w
 #: src/app/[locale]/(site)/customers/[slug]/page.tsx
 msgid "Customer story not found — Blenei"
 msgstr "Storia del cliente non trovata — Blenei"
@@ -3316,7 +3501,7 @@ msgstr "L'elaborazione dedicata e l'isolamento single-tenant hanno un costo aggi
 msgid "Dedicated onboarding contact"
 msgstr "Referente dedicato per l'onboarding"
 
-#. js-lingui-id: jn5f87
+#. js-lingui-id: zUiTJo
 #: src/sections/pricing-plan-table/plan-table-data.ts
 #: src/pricing-state/plans-data.ts
 msgid "Dedicated onboarding contact at Blenei"
@@ -3342,12 +3527,12 @@ msgstr "Demo"
 msgid "Denmark 🇩🇰"
 msgstr "Danimarca 🇩🇰"
 
-#. js-lingui-id: w9Q2vI
+#. js-lingui-id: WRT/Zg
 #: src/sections/partners-directory/PartnersServices.tsx
 msgid "Deploy, upgrade and operate Blenei on your own infrastructure."
 msgstr "Distribuisci, aggiorna e gestisci Blenei sulla tua infrastruttura."
 
-#. js-lingui-id: 59TXqJ
+#. js-lingui-id: 8hlzff
 #: src/partner-application/partner-application-copy.ts
 msgid "Describe a real Blenei project (customer or internal): who it was for, what you built, and how you used the areas you selected. Min. {TWENTY_EXPERIENCE_NOTES_MIN_LENGTH} characters."
 msgstr "Descrivi un vero progetto Blenei (per un cliente o interno): per chi era, cosa hai realizzato e come hai utilizzato le aree che hai selezionato. Min. {TWENTY_EXPERIENCE_NOTES_MIN_LENGTH} caratteri."
@@ -3357,7 +3542,7 @@ msgstr "Descrivi un vero progetto Blenei (per un cliente o interno): per chi era
 msgid "Designed specifically for financial data, the <0>Currency Field</0> ensures correct calculation and standard formatting for monetary figures. <1>Example Use Case</1>: Record and manage global transactions in their original currencies while maintaining precision in financial reporting."
 msgstr "Progettato specificamente per i dati finanziari, il <0>Campo valuta</0> garantisce il calcolo corretto e la formattazione standard per gli importi monetari. <1>Esempio di caso d'uso</1>: registra e gestisci transazioni globali nelle loro valute originali mantenendo la massima precisione nella reportistica finanziaria."
 
-#. js-lingui-id: X5B6sd
+#. js-lingui-id: 8is3DC
 #: src/sections/helped/HelpedScene.tsx
 msgid "Dev teams power company-wide *change with Blenei*"
 msgstr "I team di sviluppo alimentano il *cambiamento aziendale con Blenei*"
@@ -3426,7 +3611,7 @@ msgstr "Directory"
 msgid "Discord (opens in new tab)"
 msgstr "Discord (si apre in una nuova scheda)"
 
-#. js-lingui-id: old0Lj
+#. js-lingui-id: QVS8Nr
 #: src/sections/releases-hero/ReleasesHero.tsx
 msgid "Discover the newest features and improvements in Blenei, the #1 Open Source CRM."
 msgstr "Scopri le funzionalità e i miglioramenti più recenti di Blenei, il CRM Open Source n. 1."
@@ -3456,7 +3641,7 @@ msgstr "Visualizza i record correlati come tabella, bacheca kanban, calendario o
 msgid "Djibouti 🇩🇯"
 msgstr "Gibuti 🇩🇯"
 
-#. js-lingui-id: Zjjbne
+#. js-lingui-id: /2V63a
 #: src/sections/faq/faq.data.ts
 msgid "Do I need a developer to customize Blenei?"
 msgstr "Ho bisogno di uno sviluppatore per personalizzare Blenei?"
@@ -3466,15 +3651,15 @@ msgstr "Ho bisogno di uno sviluppatore per personalizzare Blenei?"
 msgid "Do partners support self-hosting?"
 msgstr "I partner supportano il self-hosting?"
 
+#. js-lingui-id: x7HriC
+#: src/sections/faq/faq.data.ts
+msgid "Does Blenei work with Claude, ChatGPT, and Cursor?"
+msgstr "Blenei funziona con Claude, ChatGPT e Cursor?"
+
 #. js-lingui-id: xSh4Vw
 #: src/sections/faq/become-partner-faq.data.ts
 msgid "Does it cost anything?"
 msgstr "Ha un costo?"
-
-#. js-lingui-id: Zx22Ih
-#: src/sections/faq/faq.data.ts
-msgid "Does Blenei work with Claude, ChatGPT, and Cursor?"
-msgstr "Blenei funziona con Claude, ChatGPT e Cursor?"
 
 #. js-lingui-id: bMDnQR
 #: src/partner-application/data/partner-country-options.ts
@@ -3486,7 +3671,7 @@ msgstr "Dominica 🇩🇲"
 msgid "Dominican Republic 🇩🇴"
 msgstr "Repubblica Dominicana 🇩🇴"
 
-#. js-lingui-id: pOLPPB
+#. js-lingui-id: 68e88h
 #: src/sections/home-stepper/data/stepper.data.ts
 msgid "Don't get locked into someone else's ecosystem. Blenei's developer experience looks like normal software, with local setup, real data, live testing, and no proprietary tooling."
 msgstr "Non restare bloccato nell'ecosistema di qualcun altro. L'esperienza sviluppatore di Blenei sembra software normale, con setup locale, dati reali, test live e nessun tool proprietario."
@@ -3544,7 +3729,7 @@ msgstr "Trascina e rilascia le trattative tra le fasi"
 msgid "Dutch"
 msgstr "Olandese"
 
-#. js-lingui-id: kUOwve
+#. js-lingui-id: 0TsSMt
 #: src/platform/routing/static-website-routes.ts
 msgid "Dynamics 365 Sales runs $105/user/month plus $40/GB database storage. See the full comparison with Blenei, from $9 per user, open source."
 msgstr "Dynamics 365 Sales costa 105 $/utente/mese più 40 $/GB di archiviazione database. Consulta il confronto completo con Blenei, a partire da 9 $ per utente, open source."
@@ -3609,7 +3794,7 @@ msgstr "Guadagna il 20% *per 12 mesi*"
 msgid "Earn 20% of seat revenue for 12 months on every Organization or Enterprise client."
 msgstr "Guadagna il 20% dei ricavi dei posti per 12 mesi su ogni cliente Organization o Enterprise."
 
-#. js-lingui-id: BEQmN/
+#. js-lingui-id: U1JQRC
 #: src/platform/routing/static-website-routes.ts
 msgid "Earn 20% of seat revenue for 12 months on every team you bring to Blenei Cloud. The creator program is for content creators, communities and tech partners."
 msgstr "Guadagna il 20% dei ricavi per utente per 12 mesi su ogni team che porti a Blenei Cloud. Il programma creator è rivolto a creatori di contenuti, community e partner tecnologici."
@@ -3620,7 +3805,7 @@ msgstr "Guadagna il 20% dei ricavi per utente per 12 mesi su ogni team che porti
 msgid "Earn 20% on every client you bring, every month for a year."
 msgstr "Guadagna il 20% su ogni cliente che porti, ogni mese per un anno."
 
-#. js-lingui-id: f0vbeU
+#. js-lingui-id: cqkrnO
 #: src/app/[locale]/(site)/partners/creators/page.tsx
 msgid "Earn 20% on every team you bring to Blenei, every month for a year."
 msgstr "Guadagna il 20% su ogni team che porti a Blenei, ogni mese per un anno."
@@ -3630,7 +3815,7 @@ msgstr "Guadagna il 20% su ogni team che porti a Blenei, ogni mese per un anno."
 msgid "Earn 20% on every team you bring, every month for a year."
 msgstr "Guadagna il 20% su ogni team che porti, ogni mese per un anno."
 
-#. js-lingui-id: PmTEhm
+#. js-lingui-id: EO6Rbc
 #: src/sections/menu/data/menu.ts
 msgid "Earn by sharing Blenei"
 msgstr "Guadagna condividendo Blenei"
@@ -3725,12 +3910,12 @@ msgstr "El Salvador 🇸🇻"
 msgid "Elevate Consulting is a management consultancy based in Canada. When Justin Beadle, Director of Digital and Information, joined, the company ran entirely on Word documents, Excel spreadsheets, sticky notes, emails, and reliance on people. There was no CRM, no API-accessible tools, only a patchwork trying to stand in for a single source of truth."
 msgstr "Elevate Consulting è una società di consulenza manageriale con sede in Canada. Quando Justin Beadle, Director of Digital and Information, è arrivato, l'azienda lavorava interamente con documenti Word, fogli Excel, post‑it, email e dipendenza dalle persone. Non c'era nessun CRM, nessuno strumento accessibile via API, solo un patchwork che cercava di sostituire un'unica fonte di verità."
 
-#. js-lingui-id: 2THY70
+#. js-lingui-id: SeiQ4b
 #: src/case-studies/case-study-catalog.ts
 msgid "Elevate Consulting uses Blenei as the API backbone connecting billing, Teams, resourcing, and a custom front end around client and opportunity data."
 msgstr "Elevate Consulting usa Blenei come backbone API che collega fatturazione, Teams, gestione delle risorse e un front‑end personalizzato attorno ai dati di clienti e opportunità."
 
-#. js-lingui-id: wiTeYI
+#. js-lingui-id: 5GVfw/
 #: src/case-studies/case-study-stories.ts
 msgid "Elevate's CEO was so impressed with Blenei he started recommending it to clients before the internal setup was even complete. The team is exploring bringing Blenei to client projects as part of their consulting practice, including as the backend for custom-built products tailored to specific operational needs."
 msgstr "Il CEO di Elevate è rimasto così colpito da Blenei che ha iniziato a consigliarlo ai clienti ancora prima che il setup interno fosse completo. Il team sta valutando di portare Blenei nei progetti per i clienti come parte della pratica di consulenza, anche come backend per prodotti personalizzati costruiti su misura per specifiche esigenze operative."
@@ -3985,12 +4170,12 @@ msgstr "Anche quando un partner gestisce la tua integrazione"
 msgid "Every app is reviewed by our team for security and quality. Install one in a click, it's live in your workspace."
 msgstr "Ogni app viene esaminata dal nostro team per verificarne sicurezza e qualità. Installane una con un clic e sarà attiva nel tuo spazio di lavoro."
 
-#. js-lingui-id: sQP1sF
+#. js-lingui-id: TPTGFz
 #: src/platform/routing/static-website-routes.ts
 msgid "Every new release of Blenei, the #1 Open Source CRM, with changelogs, demos, and the highlights teams care about most."
 msgstr "Ogni nuova release di Blenei, il CRM Open Source n. 1, con changelog, demo e gli highlight che interessano di più ai team."
 
-#. js-lingui-id: xt/iek
+#. js-lingui-id: QdmOlD
 #: src/sections/faq/partner-faq.data.ts
 msgid "Every partner is certified by Blenei and reviewed on delivered projects, technical depth, and customer feedback before joining the directory."
 msgstr "Ogni partner è certificato da Blenei e valutato in base ai progetti realizzati, alle competenze tecniche e al feedback dei clienti prima di entrare nella directory."
@@ -4082,7 +4267,7 @@ msgstr "Esplora le storie dei clienti"
 msgid "Extend beyond the CRM screens"
 msgstr "Estendi oltre le schermate del CRM"
 
-#. js-lingui-id: l8rr+n
+#. js-lingui-id: 7jj87q
 #: src/platform/routing/static-website-routes.ts
 msgid "Extend Blenei with apps — call recording, enrichment, Slack, Discord, Linear and more. Install any app on your open source CRM workspace in one click."
 msgstr "Estendi Blenei con le app: registrazione delle chiamate, arricchimento, Slack, Discord, Linear e altro ancora. Installa qualsiasi app nel tuo workspace CRM open source con un clic."
@@ -4287,12 +4472,12 @@ msgstr "Filtra, archivia e gestisci le conversazioni dall'elenco delle chat IA."
 msgid "Filtered metrics from any object"
 msgstr "Metriche filtrate da qualsiasi oggetto"
 
-#. js-lingui-id: MD032e
+#. js-lingui-id: B+WAAf
 #: src/sections/menu/data/menu.ts
 msgid "Find a Blenei partner"
 msgstr "Trova un partner Blenei"
 
-#. js-lingui-id: AwJQl7
+#. js-lingui-id: FjeJKA
 #: src/platform/routing/static-website-routes.ts
 msgid "Find a Blenei Partner — Certified Open Source CRM Experts"
 msgstr "Trova un partner Blenei — Esperti CRM open source certificati"
@@ -4302,7 +4487,7 @@ msgstr "Trova un partner Blenei — Esperti CRM open source certificati"
 msgid "Find and install featured apps such as People Data Labs, Last Contact, and Call Recorder directly from the marketplace."
 msgstr "Trova e installa app in evidenza come People Data Labs, Last Contact e Call Recorder direttamente dal marketplace."
 
-#. js-lingui-id: wHyJkT
+#. js-lingui-id: mgNico
 #: src/sections/pricing-engagement-band/PricingEngagementBand.tsx
 msgid "Find the right partner to implement, customize, and tailor Blenei to your team."
 msgstr "Trova il partner giusto per implementare, personalizzare e adattare Blenei al tuo team."
@@ -4349,7 +4534,7 @@ msgstr "Orchestrazione dei flussi"
 msgid "Fly through your workspace with shortcuts and short load times."
 msgstr "Vola nel tuo workspace con scorciatoie e tempi di caricamento brevi."
 
-#. js-lingui-id: HjFq2b
+#. js-lingui-id: IQCEZd
 #: src/case-studies/case-study-stories.ts
 msgid "Flycoder, a full-stack development partner, helped them set up Blenei as a self-hosted instance shaped around how AC&T actually operates. The data model centers on students, not a generic contact-and-deal pipeline. Statuses update automatically: a workflow runs nightly to keep enrollment records current. Automated email reminders cover important dates. Adding a new record takes under a minute."
 msgstr "Flycoder, un partner di sviluppo full‑stack, li ha aiutati a configurare Blenei come istanza in self‑hosting modellata su come AC&T opera realmente. Il modello dati è centrato sugli studenti, non su una generica pipeline contatti‑e‑trattative. Gli stati si aggiornano automaticamente: ogni notte viene eseguito un workflow per mantenere aggiornati i record di iscrizione. Promemoria email automatici coprono le date importanti. Aggiungere un nuovo record richiede meno di un minuto."
@@ -4394,12 +4579,12 @@ msgstr "Per un'azienda che un tempo lavorava con post‑it, questo è più di un
 msgid "For company-wide rollouts."
 msgstr "Per implementazioni a livello aziendale."
 
-#. js-lingui-id: ellUhE
+#. js-lingui-id: j2xjTM
 #: src/sections/partner-programs/partner-levels.data.ts
 msgid "For experienced Blenei integrators"
 msgstr "Per integratori Blenei esperti"
 
-#. js-lingui-id: vr45mO
+#. js-lingui-id: ZnLFvM
 #: src/pricing-state/plans-data.ts
 msgid "For one team, hosted by Blenei."
 msgstr "Per un team, ospitato da Blenei."
@@ -4409,7 +4594,7 @@ msgstr "Per un team, ospitato da Blenei."
 msgid "For twenty years, CRM meant the same thing: a place to log calls, track deals, and pull reports on Friday. The real work happened in people's heads, in Slack threads, in hallway conversations. The CRM kept score. Nobody expected more from it."
 msgstr "Per vent'anni, CRM ha significato la stessa cosa: un posto dove registrare chiamate, tracciare trattative e generare report il venerdì. Il vero lavoro avveniva nelle teste delle persone, nei thread Slack, nelle conversazioni in corridoio. Il CRM teneva il punteggio. Nessuno si aspettava di più."
 
-#. js-lingui-id: Z0PcL7
+#. js-lingui-id: yhJWCB
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Forward shared inboxes such as support@yourcompany.com into Blenei without connecting a full mailbox."
 msgstr "Inoltra caselle di posta condivise come support@yourcompany.com a Blenei senza connettere un'intera casella di posta."
@@ -4427,7 +4612,7 @@ msgstr "Fondatore, Nine Dots Ventures"
 msgid "Founder, Wintactix"
 msgstr "Fondatore, Wintactix"
 
-#. js-lingui-id: iAVWWq
+#. js-lingui-id: u4qAWD
 #: src/sections/partners-directory/PartnersServices.tsx
 msgid "Four kinds of work, delivered by teams that build on Blenei every day."
 msgstr "Quattro tipi di lavoro, realizzati da team che sviluppano su Blenei ogni giorno."
@@ -4483,7 +4668,7 @@ msgstr "Dai documenti alle *API aperte*"
 msgid "From documents to open APIs"
 msgstr "Dai documenti alle API aperte"
 
-#. js-lingui-id: 2CtZ6T
+#. js-lingui-id: 28OQls
 #: src/case-studies/case-study-stories.ts
 msgid ""
 "From Salesforce to\n"
@@ -4492,12 +4677,12 @@ msgstr ""
 "Da Salesforce a\n"
 "*Blenei self-hosted*"
 
-#. js-lingui-id: kl+hEJ
+#. js-lingui-id: SqC+er
 #: src/case-studies/case-study-catalog.ts
 msgid "From Salesforce to self-hosted Blenei"
 msgstr "Da Salesforce a Blenei in self‑hosting"
 
-#. js-lingui-id: syU/BD
+#. js-lingui-id: MOA88R
 #: src/case-studies/case-study-stories.ts
 msgid "From Salesforce to self-hosted Blenei, powered by AI | Alternative Partners"
 msgstr "Da Salesforce a Blenei in self‑hosting, con il supporto dell'AI | Alternative Partners"
@@ -4606,7 +4791,7 @@ msgstr "Germania 🇩🇪"
 msgid "Get a license"
 msgstr "Ottieni una licenza"
 
-#. js-lingui-id: zn+MlF
+#. js-lingui-id: 2BL/ax
 #: src/platform/routing/static-website-routes.ts
 msgid "Get help with Blenei, whether you run it on our cloud or host it yourself, including the Blenei app for Slack."
 msgstr "Ottieni assistenza con Blenei, sia che tu lo esegua sul nostro cloud sia che lo ospiti autonomamente, inclusa l'app Blenei per Slack."
@@ -4620,7 +4805,7 @@ msgstr "Ottieni assistenza con Blenei, sia che tu lo esegua sul nostro cloud sia
 msgid "Get matched"
 msgstr "Ottieni un abbinamento"
 
-#. js-lingui-id: WClQV1
+#. js-lingui-id: q6cRgL
 #: src/sections/menu/data/menu.ts
 msgid "Get paid to share Blenei"
 msgstr "Fatti pagare per condividere Blenei"
@@ -4699,12 +4884,12 @@ msgstr "Integrazione Google Calendar"
 msgid "Google User Data"
 msgstr "Dati utente Google"
 
-#. js-lingui-id: Sd4rz/
+#. js-lingui-id: kJkeX9
 #: src/platform/routing/static-website-routes.ts
 msgid "Google User Data | Blenei"
 msgstr "Dati utente Google | Blenei"
 
-#. js-lingui-id: lW8GOS
+#. js-lingui-id: X7ibb9
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Granola meeting notes in Blenei"
 msgstr "Note delle riunioni Granola in Blenei"
@@ -4744,7 +4929,7 @@ msgstr "Raggruppa le viste tabella e kanban in base a un record correlato, come 
 msgid "Grow with a flexible foundation"
 msgstr "Cresci con fondamenta flessibili"
 
-#. js-lingui-id: fZUmXy
+#. js-lingui-id: xCSXqa
 #: src/sections/menu/data/menu.ts
 msgid "Grow your practice with Blenei"
 msgstr "Sviluppa la tua attività con Blenei"
@@ -4779,7 +4964,7 @@ msgstr "Haiti 🇭🇹"
 msgid "Halftone generator"
 msgstr "Generatore halftone"
 
-#. js-lingui-id: DHC85F
+#. js-lingui-id: 3ijTMf
 #: src/platform/routing/static-website-routes.ts
 msgid "Halftone Generator | Blenei"
 msgstr "Generatore di retini | Blenei"
@@ -4836,7 +5021,7 @@ msgstr "Nascondi modifiche"
 msgid "Hindi"
 msgstr "Hindi"
 
-#. js-lingui-id: 6NGgln
+#. js-lingui-id: PbK6mJ
 #: src/sections/partners-directory/PartnersHero.tsx
 msgid "Hire the people who *build on Blenei*"
 msgstr "Assumi le persone che *sviluppano su Blenei*"
@@ -4867,7 +5052,7 @@ msgstr "Homeseller è un'agenzia immobiliare ad alto volume a Singapore, fondata
 msgid "Homeseller kept their habits. WhatsApp stayed WhatsApp. What changed is that everything flowing through those conversations now lands in a structured system, tracked, classified, and visible in real time."
 msgstr "Homeseller ha mantenuto le proprie abitudini. WhatsApp è rimasto WhatsApp. Ciò che è cambiato è che tutto ciò che passa attraverso quelle conversazioni ora finisce in un sistema strutturato, tracciato, classificato e visibile in tempo reale."
 
-#. js-lingui-id: xaIV9m
+#. js-lingui-id: x5ucix
 #: src/case-studies/case-study-stories.ts
 msgid "Homeseller, WhatsApp, and a CRM built around the business | Nine Dots & Blenei"
 msgstr "Homeseller, WhatsApp e un CRM costruito intorno al business | Nine Dots & Blenei"
@@ -4908,12 +5093,12 @@ msgstr "Passa il cursore sull'intestazione di una colonna o sull'etichetta di un
 msgid "Hover an email, phone or link in the side panel to copy it in one click, as you already could in tables."
 msgstr "Passa il mouse su un'email, un numero di telefono o un link nel pannello laterale per copiarlo con un clic, come già potevi fare nelle tabelle."
 
-#. js-lingui-id: XnFo3G
+#. js-lingui-id: w94VAS
 #: src/case-studies/case-study-stories.ts
 msgid "How AC&T Education Migration and Flycoder replaced a shuttered vendor CRM with self-hosted Blenei, with 90%+ lower cost and full ownership."
 msgstr "Come AC&T Education Migration e Flycoder hanno sostituito un CRM di un fornitore chiuso con Blenei in self‑hosting, con oltre il 90% di riduzione dei costi e piena proprietà."
 
-#. js-lingui-id: PYi0f6
+#. js-lingui-id: qEnpwx
 #: src/case-studies/case-study-stories.ts
 msgid "How Alternative Partners migrated from Salesforce to self-hosted Blenei using agentic AI in the implementation loop: fast migration, durable ownership."
 msgstr "Come Alternative Partners è migrata da Salesforce a Blenei in self‑hosting usando AI agentica nel loop di implementazione: migrazione rapida, proprietà duratura."
@@ -4922,6 +5107,16 @@ msgstr "Come Alternative Partners è migrata da Salesforce a Blenei in self‑ho
 #: src/sections/faq/partner-faq.data.ts
 msgid "How are partners vetted?"
 msgstr "Come vengono valutati i partner?"
+
+#. js-lingui-id: Axu/zr
+#: src/platform/routing/static-website-routes.ts
+msgid "How Blenei accesses, uses, shares, stores, and deletes the Google user data of Gmail, Google Calendar, and Google Meet, under Google's Limited Use requirements."
+msgstr "Come Blenei accede ai dati utente Google di Gmail, Google Calendar e Google Meet, li utilizza, condivide, archivia ed elimina, nel rispetto dei requisiti di utilizzo limitato di Google."
+
+#. js-lingui-id: 91tPli
+#: src/platform/routing/static-website-routes.ts
+msgid "How Blenei collects, uses, and protects your data — our GDPR- and CCPA-compliant privacy policy."
+msgstr "Come Blenei raccoglie, utilizza e protegge i tuoi dati — la nostra informativa sulla privacy conforme a GDPR e CCPA."
 
 #. js-lingui-id: oira4a
 #: src/sections/faq/become-partner-faq.data.ts
@@ -4943,7 +5138,7 @@ msgstr "Come divento partner?"
 msgid "How does matching work?"
 msgstr "Come funziona l'abbinamento?"
 
-#. js-lingui-id: +MLOVo
+#. js-lingui-id: DQ5RiO
 #: src/case-studies/case-study-stories.ts
 msgid "How Elevate Consulting moved off documents and spreadsheets to Blenei as the API-connected CRM at the center of their stack."
 msgstr "Come Elevate Consulting è passata da documenti e fogli di calcolo a Blenei come CRM connesso via API al centro del proprio stack."
@@ -4969,17 +5164,17 @@ msgstr "Per quanto tempo funziona il mio link?"
 msgid "How long you are committed"
 msgstr "Per quanto tempo sei vincolato"
 
-#. js-lingui-id: iRzy9e
+#. js-lingui-id: eCreHS
 #: src/case-studies/case-study-stories.ts
 msgid "How NetZero uses Blenei across carbon credits, agricultural products, and franchised industrial systems with a modular CRM and a roadmap toward AI-assisted workflows."
 msgstr "Come NetZero utilizza Blenei per crediti di carbonio, prodotti agricoli e sistemi industriali in franchising con un CRM modulare e una roadmap verso workflow assistiti dall'AI."
 
-#. js-lingui-id: NZYA4S
+#. js-lingui-id: 3ONi9t
 #: src/case-studies/case-study-stories.ts
 msgid "How Nine Dots Ventures rebuilt a Singapore real estate agency on Blenei with APIs, n8n, Grafana, and AI on top of 2,000+ WhatsApp messages a day."
 msgstr "Come Nine Dots Ventures ha ricostruito un'agenzia immobiliare di Singapore su Blenei con API, n8n, Grafana e AI sopra più di 2.000 messaggi WhatsApp al giorno."
 
-#. js-lingui-id: 5sWcC0
+#. js-lingui-id: CuSmUS
 #: src/sections/case-study-promo/CaseStudyPromo.tsx
 msgid ""
 "How teams\n"
@@ -4988,27 +5183,17 @@ msgstr ""
 "Come i team\n"
 "*hanno costruito con Blenei*"
 
-#. js-lingui-id: OvyVf2
-#: src/platform/routing/static-website-routes.ts
-msgid "How Blenei accesses, uses, shares, stores, and deletes the Google user data of Gmail, Google Calendar, and Google Meet, under Google's Limited Use requirements."
-msgstr "Come Blenei accede ai dati utente Google di Gmail, Google Calendar e Google Meet, li utilizza, condivide, archivia ed elimina, nel rispetto dei requisiti di utilizzo limitato di Google."
-
-#. js-lingui-id: Z3Cabh
-#: src/platform/routing/static-website-routes.ts
-msgid "How Blenei collects, uses, and protects your data — our GDPR- and CCPA-compliant privacy policy."
-msgstr "Come Blenei raccoglie, utilizza e protegge i tuoi dati — la nostra informativa sulla privacy conforme a GDPR e CCPA."
-
-#. js-lingui-id: URQPvK
+#. js-lingui-id: m20CBB
 #: src/case-studies/case-study-stories.ts
 msgid "How W3villa Technologies shipped W3Grads, an AI mock interview platform for institutions, on Blenei as the operational backbone."
 msgstr "Come W3villa Technologies ha distribuito W3Grads, una piattaforma AI di colloqui simulati per istituzioni, usando Blenei come backbone operativo."
 
-#. js-lingui-id: 5DnZXR
+#. js-lingui-id: AagDrG
 #: src/affiliate-application/affiliate-application-copy.ts
 msgid "How you plan to promote Blenei"
 msgstr "Come prevedi di promuovere Blenei"
 
-#. js-lingui-id: lCvjWk
+#. js-lingui-id: 2VANMt
 #: src/affiliate-application/affiliate-application-copy.ts
 msgid "How you plan to promote Blenei must be 2,000 characters or fewer."
 msgstr "Come prevedi di promuovere Blenei deve contenere al massimo 2.000 caratteri."
@@ -5028,7 +5213,7 @@ msgstr "https://"
 msgid "HubSpot brings a full marketing suite and a huge agency ecosystem. If you need marketing automation more than a CRM, it is a fair choice."
 msgstr "HubSpot offre una suite di marketing completa e un enorme ecosistema di agenzie. Se ti serve più l’automazione marketing che un CRM, è una scelta corretta."
 
-#. js-lingui-id: EITYKN
+#. js-lingui-id: X1/kLU
 #: src/platform/routing/static-website-routes.ts
 msgid "HubSpot gates custom objects behind its $150/seat Enterprise tier. See the full price comparison, with sources, and what Blenei includes from $9 per user."
 msgstr "HubSpot limita gli oggetti personalizzati al livello Enterprise da 150 $/postazione. Consulta il confronto completo dei prezzi, con fonti, e ciò che Blenei include a partire da 9 $ per utente."
@@ -5044,7 +5229,7 @@ msgstr "Ungheria 🇭🇺"
 msgid "I agree to the <0>Partner Program Terms</0>"
 msgstr "Accetto i <0>Termini del Programma partner</0>"
 
-#. js-lingui-id: W336yc
+#. js-lingui-id: FeQUGd
 #: src/sections/faq/become-partner-faq.data.ts
 msgid "I create content but do not implement Blenei. Is this for me?"
 msgstr "Creo contenuti ma non implemento Blenei. Fa per me?"
@@ -5065,7 +5250,7 @@ msgstr "ICP"
 msgid "Identity"
 msgstr "Identità"
 
-#. js-lingui-id: 9JU/6K
+#. js-lingui-id: zUiWOr
 #: src/sections/faq/affiliate-program-faq.data.ts
 msgid "If it's their first Blenei workspace and no partner code is set on it yet, they can enter yours on the /settings/partner page of their workspace during their free trial. Within 30 days of the first payment, they can also ask us to add it. Once a code is saved on a workspace, it can't be changed."
 msgstr "Se è il loro primo workspace Blenei e non è ancora stato impostato alcun codice partner, possono inserire il tuo nella pagina /settings/partner del loro workspace durante la prova gratuita. Entro 30 giorni dal primo pagamento, possono anche chiederci di aggiungerlo. Una volta salvato un codice in un workspace, non può essere modificato."
@@ -5100,12 +5285,12 @@ msgstr "IMAP"
 msgid "Impersonate users"
 msgstr "Impersona utenti"
 
-#. js-lingui-id: eq1tyZ
+#. js-lingui-id: BuD3pO
 #: src/sections/menu/data/menu.ts
 msgid "Implement Blenei for clients"
 msgstr "Implementa Blenei per i clienti"
 
-#. js-lingui-id: hKbY5G
+#. js-lingui-id: TJ7O4H
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
 msgid "Implement Blenei for your clients. Earn 20% on every client you bring, every month for a year."
 msgstr "Implementa Blenei per i tuoi clienti. Guadagna il 20% su ogni cliente che porti, ogni mese per un anno."
@@ -5149,6 +5334,16 @@ msgstr "Import delle relazioni"
 msgid "Import V2"
 msgstr "Import V2"
 
+#. js-lingui-id: 1qDz1L
+#: src/sections/compare/compare-data.ts
+msgid "Import your data and see your own numbers. Blenei's importer handles Dynamics exports without a consulting project."
+msgstr "Importa i tuoi dati e guarda i tuoi numeri. L’importatore di Blenei gestisce le esportazioni Dynamics senza un progetto di consulenza."
+
+#. js-lingui-id: 1l1eXG
+#: src/sections/compare/compare-data.ts
+msgid "Import your data and see your own numbers. Blenei's importer handles Salesforce exports out of the box."
+msgstr "Importa i tuoi dati e guarda i tuoi numeri. L’importatore di Blenei gestisce le esportazioni Salesforce out of the box."
+
 #. js-lingui-id: UZGy5o
 #: src/sections/compare/compare-data.ts
 msgid "Import your data and see your own numbers. Most teams migrate from HubSpot in under a day."
@@ -5159,20 +5354,10 @@ msgstr "Importa i tuoi dati e guarda i tuoi numeri. La maggior parte dei team mi
 msgid "Import your data and see your own numbers. No six-month implementation project required."
 msgstr "Importa i tuoi dati e guarda i tuoi numeri. Non è richiesto un progetto di implementazione di sei mesi."
 
-#. js-lingui-id: qF2Mif
+#. js-lingui-id: StcxYP
 #: src/sections/compare/compare-data.ts
 msgid "Import your data and see your own numbers. Pipedrive exports map cleanly onto Blenei objects."
 msgstr "Importa i tuoi dati e guarda i tuoi numeri. Le esportazioni Pipedrive si mappano facilmente sugli oggetti di Blenei."
-
-#. js-lingui-id: AvqnMU
-#: src/sections/compare/compare-data.ts
-msgid "Import your data and see your own numbers. Blenei's importer handles Dynamics exports without a consulting project."
-msgstr "Importa i tuoi dati e guarda i tuoi numeri. L’importatore di Blenei gestisce le esportazioni Dynamics senza un progetto di consulenza."
-
-#. js-lingui-id: L8Hqt4
-#: src/sections/compare/compare-data.ts
-msgid "Import your data and see your own numbers. Blenei's importer handles Salesforce exports out of the box."
-msgstr "Importa i tuoi dati e guarda i tuoi numeri. L’importatore di Blenei gestisce le esportazioni Salesforce out of the box."
 
 #. js-lingui-id: ZAKTS6
 #: src/sections/product-feature/data/feature-tiles.ts
@@ -5194,7 +5379,7 @@ msgstr "Esperienza di onboarding migliorata"
 msgid "Improved Performance"
 msgstr "Prestazioni migliorate"
 
-#. js-lingui-id: InyU0Z
+#. js-lingui-id: ePazFK
 #: src/case-studies/case-study-stories.ts
 msgid "In June 2025, Justin learned Blenei v1 had shipped. Within two or three days, the CEO asked him to look into setting up a CRM. The shift came from the potential of what could be built on top of fully open APIs. The timing was perfect."
 msgstr "Nel giugno 2025, Justin ha scoperto che Blenei v1 era stato rilasciato. Nel giro di due o tre giorni, il CEO gli ha chiesto di valutare l'implementazione di un CRM. Il cambiamento è arrivato dal potenziale di ciò che si poteva costruire sopra API completamente aperte. Il tempismo era perfetto."
@@ -5312,7 +5497,7 @@ msgstr "Esamina chiamate IA, output di codice, richieste HTTP ed email per ogni 
 msgid "Install app"
 msgstr "Installa app"
 
-#. js-lingui-id: f0Q+8L
+#. js-lingui-id: 8PX6/M
 #: src/sections/menu/data/menu.ts
 msgid "Install call recording, enrichment, Slack, Linear and more — every app reviewed by Blenei."
 msgstr "Installa la registrazione delle chiamate, l'arricchimento, Slack, Linear e altro ancora: ogni app è verificata da Blenei."
@@ -5343,7 +5528,7 @@ msgstr "Integratore"
 msgid "Interactive call recordings"
 msgstr "Registrazioni delle chiamate interattive"
 
-#. js-lingui-id: OChKCc
+#. js-lingui-id: 5ZGhvA
 #: src/platform/routing/static-website-routes.ts
 msgid "Interactive halftone generator exported from Blenei."
 msgstr "Generatore halftone interattivo esportato da Blenei."
@@ -5393,7 +5578,7 @@ msgstr "È stato introdotto un nuovo tipo di campo Link per aggiungere e gestire
 msgid "Introducing workflows, a powerful way to let you automate actions with form triggers, conditions, HTTP requests, webhooks, and serverless functions!"
 msgstr "Presentiamo i workflow, un modo potente per automatizzare azioni con trigger di form, condizioni, richieste HTTP, webhook e funzioni serverless!"
 
-#. js-lingui-id: 559yXO
+#. js-lingui-id: +kG4TG
 #: src/sections/partner-programs/partner-levels.data.ts
 msgid "Intros by Blenei"
 msgstr "Presentazioni da Blenei"
@@ -5423,7 +5608,7 @@ msgstr "Iraq 🇮🇶"
 msgid "Ireland 🇮🇪"
 msgstr "Irlanda 🇮🇪"
 
-#. js-lingui-id: /yQIKP
+#. js-lingui-id: wtsmok
 #: src/sections/faq/faq.data.ts
 msgid "Is Blenei really open-source?"
 msgstr "Blenei è davvero open‑source?"
@@ -5438,7 +5623,7 @@ msgstr "Israele 🇮🇱"
 msgid "It is just such a nicer experience than dealing with a Salesforce or a HubSpot. My mission has been to get every tool API-accessible, so everything talks to each other."
 msgstr "È semplicemente un'esperienza molto più piacevole rispetto a lavorare con Salesforce o HubSpot. La mia missione è stata rendere ogni strumento accessibile via API, così che tutto possa comunicare."
 
-#. js-lingui-id: FJ51pP
+#. js-lingui-id: mZTBAy
 #: src/sections/testimonials/testimonials.data.ts
 #: src/case-studies/case-study-stories.ts
 msgid "It is just such a nicer experience than dealing with a Salesforce or a HubSpot. My mission has been to get every tool API-accessible, so everything talks to each other. Blenei made that possible in a way older CRM platforms simply do not."
@@ -5506,7 +5691,7 @@ msgstr "Entra nel nostro ecosistema e aiuta le aziende a prendere il controllo d
 msgid "Join our growing partner ecosystem"
 msgstr "Unisciti al nostro ecosistema di partner in crescita"
 
-#. js-lingui-id: m/pXki
+#. js-lingui-id: N8Peww
 #: src/sections/customers-catalog-signoff/CustomersCatalogSignoff.tsx
 #: src/sections/case-study-detail/CustomersCaseStudySignoff.tsx
 msgid "Join the teams that chose to own their CRM. Start building with Blenei today."
@@ -5547,12 +5732,12 @@ msgstr "Jun 2025"
 msgid "Justin Beadle"
 msgstr "Justin Beadle"
 
-#. js-lingui-id: vYXuJI
+#. js-lingui-id: HN/LIY
 #: src/case-studies/case-study-stories.ts
 msgid "Justin built workflows for notifications across the team, alerting the right people in Teams when a prospect becomes a lead or when project milestones are reached. Forms in Blenei let the business development team log activity without leaving the tool. The impact is real for the organization. The tool has been adaptable from opportunity-level work at a client to executive-level decisions."
 msgstr "Justin ha costruito workflow per le notifiche a tutto il team, avvisando le persone giuste in Teams quando un prospect diventa lead o quando si raggiungono le milestone di progetto. I form in Blenei permettono al team di business development di registrare attività senza lasciare lo strumento. L'impatto è concreto per l'organizzazione. Lo strumento è stato adattabile dal lavoro a livello di opportunità presso un cliente fino alle decisioni a livello esecutivo."
 
-#. js-lingui-id: E6Oohx
+#. js-lingui-id: xKIXEZ
 #: src/case-studies/case-study-stories.ts
 msgid "Justin's broader mission at Elevate has been to move the company off static documents and onto tools with API access. By the end of 2025, that was in place: time billing, resource planning, Microsoft Teams, and project management were all accessible via API, with Blenei at the center holding client and opportunity data. Team members could use that information strategically instead of re-keying it."
 msgstr "La missione più ampia di Justin in Elevate è stata quella di spostare l'azienda da documenti statici a strumenti con accesso API. Entro la fine del 2025, questo era realtà: fatturazione a tempo, pianificazione delle risorse, Microsoft Teams e project management erano tutti accessibili via API, con Blenei al centro a mantenere i dati di clienti e opportunità. I membri del team potevano usare queste informazioni in modo strategico invece di reinserirle a mano."
@@ -5664,7 +5849,7 @@ msgstr "Layout"
 msgid "Lead Integrator"
 msgstr "Integratore principale"
 
-#. js-lingui-id: +Ss/og
+#. js-lingui-id: aWQzO+
 #: src/sections/menu/data/menu.ts
 msgid "Learn how to use Blenei"
 msgstr "Impara a usare Blenei"
@@ -5787,7 +5972,7 @@ msgstr "Prezzi di listino dalla pagina pubblica dei prezzi di Salesforce, fattur
 msgid "List view"
 msgstr "Vista elenco"
 
-#. js-lingui-id: 2ypJDK
+#. js-lingui-id: n0A0fr
 #: src/sections/partner-programs/partner-levels.data.ts
 msgid "Listed in the Blenei partner directory"
 msgstr "Elencato nella directory dei partner Blenei"
@@ -5973,7 +6158,7 @@ msgstr "Mar"
 msgid "Marshall Islands 🇲🇭"
 msgstr "Isole Marshall 🇲🇭"
 
-#. js-lingui-id: bJNKJ1
+#. js-lingui-id: K0WnsV
 #: src/sections/menu/data/menu.ts
 msgid "Master every corner of Blenei"
 msgstr "Apprendi ogni angolo di Blenei"
@@ -5998,12 +6183,12 @@ msgstr "Mag"
 msgid "MCP server"
 msgstr "Server MCP"
 
-#. js-lingui-id: bwCiCi
+#. js-lingui-id: h3+WtR
 #: src/sections/menu/data/menu.ts
 msgid "Meet the certified agencies and consultants implementing Blenei for teams worldwide."
 msgstr "Incontra le agenzie e i consulenti certificati che implementano Blenei per i team in tutto il mondo."
 
-#. js-lingui-id: ujYZ+f
+#. js-lingui-id: b+fNBY
 #: src/sections/case-study-promo/CaseStudyPromo.tsx
 msgid "Meet the teams who shaped Blenei into their own CRM with self-hosted deployments, AI-assisted workflows, and API-first product stacks."
 msgstr "Incontra i team che hanno modellato Blenei come il proprio CRM con deployment in self‑hosting, workflow assistiti dall'AI e stack di prodotto API‑first."
@@ -6043,7 +6228,7 @@ msgstr "Micronesia 🇫🇲"
 msgid "Microsoft o365 Integration"
 msgstr "Integrazione Microsoft o365"
 
-#. js-lingui-id: 1+j2It
+#. js-lingui-id: l49TA0
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Microsoft Teams transcripts in Blenei"
 msgstr "Trascrizioni di Microsoft Teams in Blenei"
@@ -6088,7 +6273,7 @@ msgstr "Budget minimo di progetto *"
 msgid "Model deals, assets, or anything else"
 msgstr "Modella opportunità, asset o qualsiasi altra cosa"
 
-#. js-lingui-id: 179i38
+#. js-lingui-id: JnHg7J
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Model your data, add business logic, and design layouts — everything you need to ship an app on top of Blenei, in one place."
 msgstr "Modella i tuoi dati, aggiungi logica di business e progetta layout — tutto ciò di cui hai bisogno per distribuire un'app sopra Blenei, in un unico posto."
@@ -6300,12 +6485,12 @@ msgstr "Paesi Bassi 🇳🇱"
 msgid "NetZero"
 msgstr "NetZero"
 
-#. js-lingui-id: J8ZssL
+#. js-lingui-id: 0KN/Ik
 #: src/sections/helped/helped.data.ts
 msgid "NetZero runs a modular Blenei setup across carbon credits, ag products, and industrial systems."
 msgstr "NetZero esegue un setup Blenei modulare su crediti di carbonio, prodotti agricoli e sistemi industriali."
 
-#. js-lingui-id: 7HVBV+
+#. js-lingui-id: U2p3W0
 #: src/case-studies/case-study-catalog.ts
 msgid "NetZero uses Blenei as a modular CRM across product lines and countries, with a roadmap into AI-assisted workflows."
 msgstr "NetZero utilizza Blenei come CRM modulare attraverso linee di prodotto e Paesi, con una roadmap verso workflow assistiti dall'AI."
@@ -6400,12 +6585,12 @@ msgstr "Niger 🇳🇪"
 msgid "Nigeria 🇳🇬"
 msgstr "Nigeria 🇳🇬"
 
-#. js-lingui-id: qZ+egR
+#. js-lingui-id: nbx4jy
 #: src/case-studies/case-study-catalog.ts
 msgid "Nine Dots put Blenei at the center of Homeseller's stack with APIs, automation, and AI on top of WhatsApp-heavy operations."
 msgstr "Nine Dots ha messo Blenei al centro dello stack di Homeseller con API, automazione e AI sopra operazioni fortemente basate su WhatsApp."
 
-#. js-lingui-id: sGuHDu
+#. js-lingui-id: Bi9jye
 #: src/case-studies/case-study-stories.ts
 msgid "Nine Dots rebuilt Homeseller's operations on Blenei, with a custom data model shaped around their sales flow. Because Blenei is open and everything is accessible via API, they connected it to what the business actually needed: n8n for automated workflows (in-app workflows were not available at that time), Grafana for live dashboards fed from Blenei, and a custom AI layer to parse and extract structured insights from more than 2,000 WhatsApp messages a day."
 msgstr "Nine Dots ha ricostruito le operazioni di Homeseller su Blenei, con un modello dati personalizzato modellato sul loro flusso di vendita. Poiché Blenei è aperto e tutto è accessibile via API, l'hanno connesso a ciò di cui l'azienda aveva realmente bisogno: n8n per i workflow automatici (i workflow in‑app non erano ancora disponibili), Grafana per dashboard live alimentate da Blenei e uno strato AI personalizzato per analizzare ed estrarre insight strutturati da più di 2.000 messaggi WhatsApp al giorno."
@@ -6476,7 +6661,7 @@ msgstr "No. La candidatura e l'adesione sono gratuite. Stabilisci le tue tariffe
 msgid "No. Build custom objects, fields, views, and no-code workflows straight from Settings. Unlimited, no extra charge."
 msgstr "No. Crea oggetti, campi, viste e workflow no‑code personalizzati direttamente da Settings. Illimitati, senza costi aggiuntivi."
 
-#. js-lingui-id: xLHsWO
+#. js-lingui-id: 7BOkGz
 #: src/sections/faq/affiliate-program-faq.data.ts
 msgid "No. Self-referrals, your own workspace, and existing Blenei customers don't earn commission."
 msgstr "No. Le auto-segnalazioni, il tuo spazio di lavoro e i clienti Blenei esistenti non generano commissioni."
@@ -6565,7 +6750,7 @@ msgstr "Oggetti, cartelle, link e pagine ora hanno icone colorate nella barra la
 msgid "of seat revenue"
 msgstr "dei ricavi per postazione"
 
-#. js-lingui-id: pkrZnO
+#. js-lingui-id: nXgQnn
 #: src/case-studies/case-study-stories.ts
 msgid "Olivier recognizes that NetZero's current use of Blenei is still relatively simple: workflows and integrations are not yet as deep as he eventually wants, because he prioritized getting foundations right first."
 msgstr "Olivier riconosce che l'uso attuale di Blenei da parte di NetZero è ancora relativamente semplice: i workflow e le integrazioni non sono ancora profondi quanto vorrebbe, perché ha dato priorità al mettere prima le fondamenta nella posizione giusta."
@@ -6589,6 +6774,11 @@ msgstr "Su un unico CRM"
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "On an opportunity, the Emails and Calendar widgets have a Link action to add any of the company’s email threads and meetings, not only the ones with its point of contact."
 msgstr "In una trattativa, i widget Email e Calendario hanno un'azione Collega per aggiungere qualsiasi thread email e riunione dell'azienda, non solo quelli con il relativo punto di contatto."
+
+#. js-lingui-id: oB1Mrf
+#: src/sections/compare/CompareCostTable.tsx
+msgid "On Blenei"
+msgstr "Su Blenei"
 
 #. js-lingui-id: 2+Sas3
 #: src/sections/faq/faq.data.ts
@@ -6634,11 +6824,6 @@ msgstr "Sui ricavi per postazione dei piani Cloud Organization ed Enterprise, pe
 #: src/sections/case-study-detail/CaseStudyArticleNav.tsx
 msgid "On this page"
 msgstr "In questa pagina"
-
-#. js-lingui-id: EnS09a
-#: src/sections/compare/CompareCostTable.tsx
-msgid "On Blenei"
-msgstr "Su Blenei"
 
 #. js-lingui-id: sRJVQ1
 #: src/sections/partners-directory/PartnersServices.tsx
@@ -6706,7 +6891,7 @@ msgstr "Apri menu"
 msgid "Open source, Engineering and GTM communities."
 msgstr "Community open source, di ingegneria e GTM."
 
-#. js-lingui-id: ChnLgw
+#. js-lingui-id: mKIy1t
 #: src/sections/enterprise-activate/EnterpriseActivateClient.tsx
 msgid "Open your Blenei self-hosted instance Settings → Admin Panel → Organization."
 msgstr "Apri le impostazioni della tua istanza Blenei in self-hosting → Pannello di amministrazione → Organizzazione."
@@ -6747,12 +6932,12 @@ msgstr "Organizzazione"
 msgid "Organization *activation*"
 msgstr "*Attivazione dell'organizzazione*"
 
-#. js-lingui-id: CKppYD
+#. js-lingui-id: ax0LNq
 #: src/platform/routing/static-website-routes.ts
 msgid "Organization Activation | Blenei"
 msgstr "Attivazione dell'organizzazione | Blenei"
 
-#. js-lingui-id: gedycB
+#. js-lingui-id: cyMZny
 #: src/sections/faq/affiliate-program-faq.data.ts
 msgid "Organization and Enterprise plans on Blenei Cloud. Pro plans and AI credits are not included."
 msgstr "Piani Organization ed Enterprise su Blenei Cloud. I piani Pro e i crediti AI non sono inclusi."
@@ -6824,7 +7009,7 @@ msgstr "Proprietà"
 msgid "Owning your stack remains mysteriously out of stock."
 msgstr "Possedere il tuo stack rimane misteriosamente esaurito."
 
-#. js-lingui-id: h/oMMb
+#. js-lingui-id: oBTJX7
 #: src/platform/routing/static-website-routes.ts
 msgid "Packaged CRMs make every company look the same. Blenei is the open source CRM teams shape around their workflow, with a modern UI and a developer-first platform."
 msgstr "I CRM preconfezionati rendono ogni azienda uguale. Blenei è il CRM open source che i team modellano sul proprio workflow, con una UI moderna e una piattaforma developer‑first."
@@ -6900,7 +7085,7 @@ msgstr "Informazioni e contatto del partner"
 msgid "Partner link"
 msgstr "Link partner"
 
-#. js-lingui-id: 4RPECg
+#. js-lingui-id: vkTTu+
 #: src/app/[locale]/(site)/partners/profile/[slug]/page.tsx
 msgid "Partner not found — Blenei Partners"
 msgstr "Partner non trovato — Blenei Partners"
@@ -6910,7 +7095,7 @@ msgstr "Partner non trovato — Blenei Partners"
 msgid "Partner Program Terms"
 msgstr "Termini del Programma partner"
 
-#. js-lingui-id: jrUo5h
+#. js-lingui-id: E7+rJf
 #: src/platform/routing/static-website-routes.ts
 msgid "Partner Program Terms | Blenei"
 msgstr "Termini del Programma partner | Blenei"
@@ -7044,7 +7229,7 @@ msgstr "Seleziona tutte le categorie che si applicano."
 msgid "Pick your model, build agents that write emails or enrich records inside workflows, and expose your workspace to any MCP-compatible client."
 msgstr "Scegli il tuo modello, crea agenti che scrivono email o arricchiscono i record all'interno dei workflow ed espone il tuo workspace a qualsiasi client compatibile con MCP."
 
-#. js-lingui-id: j3vw0M
+#. js-lingui-id: tazvDK
 #: src/platform/routing/static-website-routes.ts
 msgid "Pipedrive caps automations per company and keeps SSO for its top tier. Compare real per-seat costs with Blenei, from $9 per user with no caps."
 msgstr "Pipedrive limita le automazioni per azienda e riserva l’SSO solo al piano più alto. Confronta i costi reali per postazione con Blenei, a partire da 9 $ per utente senza limiti."
@@ -7064,7 +7249,7 @@ msgstr "Gestione pipeline"
 msgid "Pipeline, contacts, email sync"
 msgstr "Pipeline, contatti, sincronizzazione email"
 
-#. js-lingui-id: gzkkC3
+#. js-lingui-id: 0ME+KH
 #: src/platform/routing/static-website-routes.ts
 msgid "Pipelines, custom objects, AI assistants, and a native API on top of Postgres. Blenei is the open source CRM with the modern UX teams actually want to use."
 msgstr "Pipeline, oggetti personalizzati, assistenti AI e un'API nativa sopra Postgres. Blenei è il CRM open source con la UX moderna che i team vogliono davvero usare."
@@ -7235,7 +7420,7 @@ msgstr "Supporto prioritario su Organization"
 msgid "Privacy Policy"
 msgstr "Informativa sulla privacy"
 
-#. js-lingui-id: DJ3uVe
+#. js-lingui-id: SWFjGp
 #: src/platform/routing/static-website-routes.ts
 msgid "Privacy Policy | Blenei"
 msgstr "Informativa sulla privacy | Blenei"
@@ -7403,17 +7588,17 @@ msgstr "Leggi la documentazione"
 msgid "Read/Edit/Delete permissions"
 msgstr "Permessi Read/Edit/Delete"
 
-#. js-lingui-id: A0/mpR
+#. js-lingui-id: g2sC8p
 #: src/sections/partner-programs/creator-step-visuals/CreatorLinkStepVisual.tsx
 msgid "Reader pitches in Blenei"
 msgstr "Proposte dei lettori in Blenei"
 
-#. js-lingui-id: AMRZJT
+#. js-lingui-id: SDsZw/
 #: src/app/[locale]/(site)/partners/creators/page.tsx
 msgid "Ready to become *a Blenei creator?*"
 msgstr "Pronto a diventare *un creator di Blenei?*"
 
-#. js-lingui-id: +3Q2b4
+#. js-lingui-id: z9KBuJ
 #: src/app/[locale]/(site)/partners/integrators/page.tsx
 msgid "Ready to become *a Blenei integrator?*"
 msgstr "Pronto a diventare *un integratore Blenei?*"
@@ -7423,7 +7608,7 @@ msgstr "Pronto a diventare *un integratore Blenei?*"
 msgid "Ready to build *your own story?*"
 msgstr "Pronto a creare *la tua storia?*"
 
-#. js-lingui-id: UF2KDj
+#. js-lingui-id: ZvV/nu
 #: src/sections/case-study-detail/CustomersCaseStudySignoff.tsx
 msgid "Ready to grow *with Blenei?*"
 msgstr "Pronto a crescere *con Blenei?*"
@@ -7433,7 +7618,7 @@ msgstr "Pronto a crescere *con Blenei?*"
 msgid "Ready-to-use object pages"
 msgstr "Pagine degli oggetti pronte all'uso"
 
-#. js-lingui-id: zTY2by
+#. js-lingui-id: /ytpfU
 #: src/platform/routing/static-website-routes.ts
 msgid "Real customer stories from teams running their business on Blenei: how they migrated, what they customised, and what changed once their CRM finally fit."
 msgstr "Storie reali di clienti che gestiscono il loro business su Blenei: come hanno migrato, cosa hanno personalizzato e cosa è cambiato quando finalmente il loro CRM si è adattato a loro."
@@ -7443,7 +7628,7 @@ msgstr "Storie reali di clienti che gestiscono il loro business su Blenei: come 
 msgid "Real Estate"
 msgstr "Immobiliare"
 
-#. js-lingui-id: CH+Ona
+#. js-lingui-id: U4TRJK
 #: src/sections/customers-hero/CustomersHero.tsx
 msgid "Real stories from real teams about how they shaped Blenei to fit their workflow and accelerated their growth."
 msgstr "Storie reali di team reali su come hanno modellato Blenei per adattarlo al loro workflow e accelerato la crescita."
@@ -7464,7 +7649,7 @@ msgstr "Dati in tempo reale"
 msgid "Real-time is a state of mind, not a feature."
 msgstr "Il tempo reale è uno stato mentale, non una funzionalità."
 
-#. js-lingui-id: /ajiMH
+#. js-lingui-id: Ys0/04
 #: src/sections/partner-programs/creator-audiences.data.ts
 msgid "Recommend Blenei to your clients, even on projects you don't implement."
 msgstr "Consiglia Blenei ai tuoi clienti, anche per progetti che non implementi."
@@ -7499,7 +7684,7 @@ msgstr "Record"
 msgid "Recovery codes for two-factor authentication"
 msgstr "Codici di recupero per l'autenticazione a due fattori"
 
-#. js-lingui-id: duvxlo
+#. js-lingui-id: cKO/l7
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "Recurring events from connected Google calendars now stay in sync with Blenei."
 msgstr "Gli eventi ricorrenti dei calendari Google connessi ora rimangono sincronizzati con Blenei."
@@ -7795,7 +7980,7 @@ msgstr "Saint Lucia 🇱🇨"
 msgid "Saint Vincent 🇻🇨"
 msgstr "Saint Vincent 🇻🇨"
 
-#. js-lingui-id: SYZcC7
+#. js-lingui-id: 7cTFNU
 #: src/platform/routing/static-website-routes.ts
 msgid "Sales Cloud Enterprise lists at $175/user/month before support, sandboxes, and AI add-ons. Compare the real cost with Blenei, from $9 per user."
 msgstr "Sales Cloud Enterprise ha un prezzo di listino di 175 $/utente/mese prima di supporto, sandbox e add-on AI. Confronta il costo reale con Blenei, a partire da 9 $ per utente."
@@ -7910,7 +8095,7 @@ msgstr "Sandbox"
 msgid "São Tomé & Príncipe 🇸🇹"
 msgstr "São Tomé e Príncipe 🇸🇹"
 
-#. js-lingui-id: Tme4Lo
+#. js-lingui-id: HpIh15
 #: src/platform/routing/static-website-routes.ts
 msgid "SAP Sales Cloud lists at $134/user/month before a year-one implementation project that often exceeds the licenses. Compare with Blenei, from $9 per user."
 msgstr "SAP Sales Cloud ha un prezzo di listino di 134 $/utente/mese prima di un progetto di implementazione del primo anno che spesso supera il costo delle licenze. Confrontalo con Blenei, a partire da 9 $ per utente."
@@ -8012,12 +8197,17 @@ msgstr "Sicurezza"
 msgid "Security reviews & custom contracts"
 msgstr "Revisioni della sicurezza e contratti personalizzati"
 
+#. js-lingui-id: JKGkEC
+#: src/sections/compare/ComparePage.tsx
+msgid "See Blenei pricing"
+msgstr "Vedi i prezzi di Blenei"
+
 #. js-lingui-id: fi/gek
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "See context and credits in AI chat"
 msgstr "Visualizza contesto e crediti nella chat AI"
 
-#. js-lingui-id: nmVU/t
+#. js-lingui-id: Ga8BM7
 #: src/sections/customers-hero/CustomersHero.tsx
 msgid ""
 "See how teams\n"
@@ -8040,11 +8230,6 @@ msgstr "Visualizza i record correlati tramite le relazioni"
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "See the devices on your account"
 msgstr "Visualizza i dispositivi nel tuo account"
-
-#. js-lingui-id: 8Zhz04
-#: src/sections/compare/ComparePage.tsx
-msgid "See Blenei pricing"
-msgstr "Vedi i prezzi di Blenei"
 
 #. js-lingui-id: JDp1bg
 #: src/sections/three-cards/product-three-cards-data.ts
@@ -8282,7 +8467,7 @@ msgstr "Condividi gli approfondimenti sulle chiamate"
 msgid "Share this partner code with your clients."
 msgstr "Condividi questo codice partner con i tuoi clienti."
 
-#. js-lingui-id: XawGZE
+#. js-lingui-id: Wx8H9J
 #: src/client-brief/client-brief-copy.ts
 msgid "Share your CRM project brief and our team will match you with a certified Blenei partner."
 msgstr "Condividi il brief del tuo progetto CRM e il nostro team ti abbinerà a un partner Blenei certificato."
@@ -8308,7 +8493,7 @@ msgstr "Limite condiviso sotto Ultimate"
 msgid "Shift-click selects a range of records in tables, boards and lists, and Cmd-click (Ctrl-click on Windows) adds or removes a single record."
 msgstr "Maiusc-clic seleziona un intervallo di record in tabelle, bacheche ed elenchi, mentre Cmd-clic (Ctrl-clic su Windows) aggiunge o rimuove un singolo record."
 
-#. js-lingui-id: 3VFzsh
+#. js-lingui-id: 0QvA0K
 #: src/sections/helped/helped.data.ts
 msgid "Ship a product on Blenei"
 msgstr "Distribuisci un prodotto su Blenei"
@@ -8628,7 +8813,7 @@ msgstr "Guide passo‑passo e playbook per aiutare il tuo team a ottenere il mas
 msgid "Step-by-step workflow logs"
 msgstr "Log dei flussi di lavoro passo dopo passo"
 
-#. js-lingui-id: jKt86V
+#. js-lingui-id: I6AZNE
 #: src/sections/faq/Faq.tsx
 msgid "Stop fighting custom. *Start building, with Blenei*"
 msgstr "Smetti di litigare con il custom. *Inizia a costruire, con Blenei*"
@@ -8679,12 +8864,12 @@ msgstr "Oggetto"
 msgid "Submit a brief"
 msgstr "Invia un brief"
 
-#. js-lingui-id: 1LJhtF
+#. js-lingui-id: yxOq45
 #: src/platform/routing/static-website-routes.ts
 msgid "Submit a Client Brief — Blenei Partners"
 msgstr "Invia un Client Brief — Blenei Partners"
 
-#. js-lingui-id: Tp3Gi6
+#. js-lingui-id: OCHTMO
 #: src/platform/routing/static-website-routes.ts
 msgid "Submit a project brief and get matched with a certified Blenei partner for migration, customisation, and CRM implementation."
 msgstr "Invia un project brief e vieni abbinato a un partner Blenei certificato per migrazione, personalizzazione e implementazione del CRM."
@@ -8732,7 +8917,7 @@ msgstr "Super partner"
 msgid "Support"
 msgstr "Supporto"
 
-#. js-lingui-id: RgtAtw
+#. js-lingui-id: /5LhJ0
 #: src/platform/routing/static-website-routes.ts
 msgid "Support | Blenei"
 msgstr "Assistenza | Blenei"
@@ -8777,7 +8962,7 @@ msgstr "Svizzera 🇨🇭"
 msgid "Sync users with your directory"
 msgstr "Sincronizza gli utenti con la tua directory"
 
-#. js-lingui-id: yV8HpF
+#. js-lingui-id: Tj+e6V
 #: src/pricing-state/plans-data.ts
 msgid "Sync your LinkedIn conversations with Blenei"
 msgstr "Sincronizza le tue conversazioni LinkedIn con Blenei"
@@ -8858,7 +9043,7 @@ msgstr "Attività e Task"
 msgid "Team size / seats"
 msgstr "Dimensione del team / postazioni"
 
-#. js-lingui-id: Ye3KKA
+#. js-lingui-id: yjZBqw
 #: src/sections/menu/data/menu.ts
 msgid "Team up with a Blenei expert"
 msgstr "Collabora con un esperto Blenei"
@@ -8893,7 +9078,7 @@ msgstr "Competenze tecniche"
 msgid "Tell us about the implementation *"
 msgstr "Parlaci dell'implementazione *"
 
-#. js-lingui-id: WMi4Yc
+#. js-lingui-id: Ixx2bV
 #: src/sections/partner-programs/integrator-stepper-steps.data.ts
 msgid "Tell us about your company, your clients and what you've built with Blenei."
 msgstr "Parlaci della tua azienda, dei tuoi clienti e di ciò che hai realizzato con Blenei."
@@ -8912,12 +9097,12 @@ msgstr ""
 "Dicci di cosa hai bisogno\n"
 "*Noi troveremo il partner giusto*"
 
-#. js-lingui-id: cgFMCg
+#. js-lingui-id: dGRm2O
 #: src/platform/routing/static-website-routes.ts
 msgid "Tell us what you need and get matched with a certified Blenei partner in 48 hours, or browse the directory of agencies and consultants who migrate, customise, and operate the open source CRM."
 msgstr "Dicci di cosa hai bisogno e ti abbineremo a un partner Blenei certificato entro 48 ore, oppure esplora la directory di agenzie e consulenti che migrano, personalizzano e gestiscono il CRM open source."
 
-#. js-lingui-id: kjnQvE
+#. js-lingui-id: qN033Q
 #: src/sections/partners-directory/PartnersClosing.tsx
 #: src/sections/partners-directory/PartnerDetail.tsx
 msgid "Tell us what you need and we'll match you with a certified Blenei partner."
@@ -8944,7 +9129,7 @@ msgstr "Termini e condizioni"
 msgid "Terms of Service"
 msgstr "Termini di servizio"
 
-#. js-lingui-id: BEX1RA
+#. js-lingui-id: dXQCtC
 #: src/platform/routing/static-website-routes.ts
 msgid "Terms of Service | Blenei"
 msgstr "Termini di servizio | Blenei"
@@ -8979,7 +9164,7 @@ msgstr "Grazie — abbiamo ricevuto il tuo brief."
 msgid "Thanks for applying."
 msgstr "Grazie per la candidatura."
 
-#. js-lingui-id: FjkPYg
+#. js-lingui-id: O2DiZG
 #: src/case-studies/case-study-stories.ts
 msgid "That opened the door to something more powerful. Justin built a custom front end that pulls live data from those systems into a single view, tailored to each role. When a proposal is won, what used to require four separate people manually setting up instances across four different tools now happens in a single click, drawing on data collected in Blenei across the full opportunity lifecycle. It is another shift toward higher-value work for clients."
 msgstr "Questo ha aperto la porta a qualcosa di più potente. Justin ha costruito un front‑end personalizzato che estrae dati live da quei sistemi in un'unica vista, adattata a ciascun ruolo. Quando una proposta viene vinta, ciò che prima richiedeva quattro persone diverse che configurassero manualmente istanze su quattro strumenti differenti ora avviene con un solo clic, usando i dati raccolti in Blenei lungo l'intero ciclo di vita dell'opportunità. È un ulteriore spostamento verso lavoro a maggior valore per i clienti."
@@ -9093,7 +9278,7 @@ msgstr "La flessibilità è davvero ciò che ha fatto la differenza. Le nostre e
 msgid "The flexibility to wire this together, without outside help and without fighting the platform, is what made it possible for a single person to stand up and maintain a connected stack across an entire consultancy."
 msgstr "La flessibilità nel collegare tutto questo, senza aiuto esterno e senza doversi scontrare con la piattaforma, è ciò che ha reso possibile per una singola persona creare e mantenere uno stack connesso per l’intera società di consulenza."
 
-#. js-lingui-id: l0eUFC
+#. js-lingui-id: 8aKXtO
 #: src/case-studies/case-study-stories.ts
 msgid "The full rollout landed in July 2025. Since then, Nine Dots built a Smart Assistant on top of the system, nudging agents with tasks, reminders, and on-demand market analysis. Some agents never open Blenei directly, yet they are powered by it, outperforming peers on manual processes alone. By Q1 2026, Homeseller had recorded its best sales quarter ever."
 msgstr "Il rollout completo è avvenuto a luglio 2025. Da allora, Nine Dots ha costruito uno Smart Assistant sopra il sistema, che spinge gli agenti con attività, promemoria e analisi di mercato on demand. Alcuni agenti non aprono mai Blenei direttamente, eppure è Blenei a potenziarli, permettendo loro di superare i colleghi che lavorano solo con processi manuali. Nel primo trimestre 2026, Homeseller ha registrato il suo miglior trimestre di vendite di sempre."
@@ -9123,7 +9308,7 @@ msgstr "L'interfaccia ora è disponibile in persiano, con layout da destra a sin
 msgid "The interface now mirrors for right-to-left languages, so Arabic and Hebrew workspaces read in their own direction."
 msgstr "L'interfaccia ora si rispecchia per le lingue da destra a sinistra, così gli spazi di lavoro in arabo ed ebraico vengono letti nella rispettiva direzione."
 
-#. js-lingui-id: ZNzKXV
+#. js-lingui-id: cyD3lL
 #: src/case-studies/case-study-stories.ts
 msgid "The key decision was not to build everything from scratch. Blenei covers the data model, permissions, authentication, and workflow engine, the parts that would have taken months to rebuild, so the team could focus on product-specific logic."
 msgstr "La decisione chiave è stata di non costruire tutto da zero. Blenei copre il modello dati, i permessi, l’autenticazione e il motore di workflow, le parti che avrebbero richiesto mesi per essere ricostruite, così il team ha potuto concentrarsi sulla logica specifica del prodotto."
@@ -9256,17 +9441,17 @@ msgstr "Il pannello laterale ora si apre accanto ai tuoi contenuti invece che so
 msgid "The situation"
 msgstr "La situazione"
 
-#. js-lingui-id: gXGp3Q
+#. js-lingui-id: QeqbI1
 #: src/sections/menu/data/menu.ts
 msgid "The story behind Blenei"
 msgstr "La storia dietro Blenei"
 
-#. js-lingui-id: axo4rg
+#. js-lingui-id: 2vlD+C
 #: src/platform/routing/static-website-routes.ts
 msgid "The terms governing your use of Blenei and its open source CRM services."
 msgstr "I termini che regolano l'uso di Blenei e dei suoi servizi CRM open source."
 
-#. js-lingui-id: ITDYrA
+#. js-lingui-id: FZ8tVT
 #: src/platform/routing/static-website-routes.ts
 msgid "The terms of the Blenei Partner Program for creators and integrators: qualified referrals, commissions, payouts and how you may promote Blenei."
 msgstr "I termini del Programma partner Blenei per creator e integratori: referral qualificati, commissioni, pagamenti e come puoi promuovere Blenei."
@@ -9341,7 +9526,7 @@ msgstr "A"
 msgid "To enhance privacy, you can now add specific email addresses to a blocklist within the \"Accounts\" settings. This feature prevents sensitive content from being synced to the CRM when corresponding with certain individuals. This can be particularly useful when managing sensitive deals."
 msgstr "Per migliorare la privacy, ora puoi aggiungere indirizzi email specifici a una blocklist all'interno delle impostazioni \"Account\". Questa funzionalità impedisce che contenuti sensibili vengano sincronizzati nel CRM quando comunichi con determinate persone. Può essere particolarmente utile nella gestione di trattative sensibili."
 
-#. js-lingui-id: ijf9QM
+#. js-lingui-id: QepBMh
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "To maintain the simplicity of Blenei, we are introducing \"Advanced Settings.\" This option consolidates all settings intended for advanced use cases, often preferred by developers, such as API and function settings or security settings."
 msgstr "Per mantenere la semplicità di Blenei, stiamo introducendo le \"Impostazioni avanzate\". Questa opzione raggruppa tutte le impostazioni pensate per casi d'uso avanzati, spesso preferite dagli sviluppatori, come le impostazioni di API e funzioni o le impostazioni di sicurezza."
@@ -9506,191 +9691,6 @@ msgstr "Turkmenistan 🇹🇲"
 #: src/partner-application/data/partner-country-options.ts
 msgid "Tuvalu 🇹🇻"
 msgstr "Tuvalu 🇹🇻"
-
-#. js-lingui-id: O5dAmW
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei | #1 Open Source CRM"
-msgstr "Blenei | CRM open source n. 1"
-
-#. js-lingui-id: yTS4CJ
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei Apps — Reviewed Apps for the Open Source CRM"
-msgstr "App Blenei — App verificate per il CRM open source"
-
-#. js-lingui-id: jwNPEV
-#: src/sections/menu/data/menu.ts
-msgid "Blenei apps marketplace"
-msgstr "Marketplace delle app di Blenei"
-
-#. js-lingui-id: NalB1c
-#: src/sections/testimonials/partner-testimonials.data.ts
-msgid "Blenei Apps opens the door to building products, not just implementations. For example, we're developing a WhatsApp Business integration that any Blenei's client could get. That's a recurring revenue stream we wouldn't have if we were just configuring someone else's platform."
-msgstr "Blenei Apps apre la strada alla creazione di prodotti, non solo implementazioni. Ad esempio, stiamo sviluppando un’integrazione WhatsApp Business che qualsiasi cliente di Blenei potrebbe usare. È una fonte di entrate ricorrenti che non avremmo se ci limitassimo a configurare la piattaforma di qualcun altro."
-
-#. js-lingui-id: fZsVj6
-#: src/case-studies/case-study-stories.ts
-msgid ""
-"Blenei as the\n"
-"*API backbone* of a go-to-market stack"
-msgstr ""
-"Blenei come\n"
-"*l'API backbone* di uno stack go-to-market"
-
-#. js-lingui-id: +w9xZW
-#: src/case-studies/case-study-catalog.ts
-msgid "Blenei as the API backbone of a go-to-market stack"
-msgstr "Blenei come backbone API di uno stack go-to-market"
-
-#. js-lingui-id: zj0CA+
-#: src/case-studies/case-study-stories.ts
-msgid "Blenei as the API backbone of a go-to-market stack | Elevate Consulting"
-msgstr "Blenei come backbone API di uno stack go-to-market | Elevate Consulting"
-
-#. js-lingui-id: X1MsVg
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei Creator Program — Earn 20% on Every Referral"
-msgstr "Programma creator Blenei — Guadagna il 20% su ogni referral"
-
-#. js-lingui-id: neM1Ol
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei CRM Features — Modern Open Source CRM Platform"
-msgstr "Funzionalità di Blenei CRM — Piattaforma CRM moderna open source"
-
-#. js-lingui-id: 8zCqPL
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei CRM Pricing — Plans from $9 per User per Month"
-msgstr "Prezzi di Blenei CRM — Piani a partire da 9 $ per utente al mese"
-
-#. js-lingui-id: D05UQH
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei Customers — How Modern Teams Run Their CRM"
-msgstr "Clienti Blenei — Come i team moderni gestiscono il loro CRM"
-
-#. js-lingui-id: MYHdd/
-#: src/case-studies/case-study-stories.ts
-msgid "Blenei delivers on what CRMs should have always been: fairly priced software with a fully modular and customizable model, a clean and modern UI, granular permissions, automations, enterprise features. A compelling solution with high potential to rightfully disrupt the CRM market."
-msgstr "Blenei offre ciò che i CRM avrebbero sempre dovuto essere: software a prezzo equo con un modello completamente modulare e personalizzabile, un'interfaccia pulita e moderna, permission granulari, automazioni, funzionalità enterprise. Una soluzione convincente con un alto potenziale per sconvolgere a pieno titolo il mercato dei CRM."
-
-#. js-lingui-id: JnaRPe
-#: src/sections/product-feature/ImportVisual/ImportVisual.tsx
-msgid "Blenei fields"
-msgstr "Campi Blenei"
-
-#. js-lingui-id: fwep/o
-#: src/case-studies/case-study-stories.ts
-msgid "Blenei gave us the flexibility to model the entire interview lifecycle as custom objects and workflows. We could build something genuinely complex without fighting the platform to do it."
-msgstr "Blenei ci ha dato la flessibilità di modellare l'intero ciclo di vita dei colloqui come oggetti e workflow personalizzati. Abbiamo potuto costruire qualcosa di veramente complesso senza dover lottare contro la piattaforma per farlo."
-
-#. js-lingui-id: 0qyMhk
-#: src/sections/home-hero/HomeHero.tsx
-msgid "Blenei gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves."
-msgstr "Blenei offre ai team tecnici i mattoncini per un CRM personalizzato che soddisfi esigenze aziendali complesse e si adatti rapidamente man mano che l’azienda evolve."
-
-#. js-lingui-id: jVhq41
-#: src/sections/testimonials/partner-testimonials.data.ts
-msgid "Blenei gives you the kind of flexibility that actually changes what you can offer your clients. The dev experience is clean, the APIs are open, and when something needs to be customized, you can just do it. There's no fighting the platform."
-msgstr "Blenei ti offre il tipo di flessibilità che cambia davvero ciò che puoi offrire ai tuoi clienti. L’esperienza di sviluppo è pulita, le API sono aperte e quando qualcosa va personalizzato puoi semplicemente farlo. Non devi lottare con la piattaforma."
-
-#. js-lingui-id: lcDb/Z
-#: src/platform/releases/ReleaseNotes.tsx
-msgid "Blenei in Persian"
-msgstr "Blenei in persiano"
-
-#. js-lingui-id: x/I85y
-#: src/case-studies/case-study-stories.ts
-msgid "Blenei is not only where CRM data lives. It is the API backbone that makes the rest of the stack possible."
-msgstr "Blenei non è solo il luogo dove vivono i dati del CRM. È il backbone API che rende possibile il resto dello stack."
-
-#. js-lingui-id: zvfdHM
-#: src/case-studies/case-study-stories.ts
-msgid "Blenei is the heart of the system. Everything branches from it."
-msgstr "Blenei è il cuore del sistema. Tutto si dirama da lì."
-
-#. js-lingui-id: K+zzSQ
-#: src/case-studies/case-study-stories.ts
-#: src/case-studies/case-study-catalog.ts
-msgid "Blenei lets us build a CRM around the business and not the business around the CRM."
-msgstr "Blenei ci permette di costruire un CRM intorno al business e non il business intorno al CRM."
-
-#. js-lingui-id: AxT+g4
-#: src/sections/feature-cards/feature-cards.data.ts
-msgid "Blenei makes it simple. It's clean, intuitive, and built to feel like Notion."
-msgstr "Blenei lo rende semplice. È pulito, intuitivo ed è costruito per sembrare Notion."
-
-#. js-lingui-id: mZ3xRm
-#: src/sections/menu/data/menu.ts
-msgid "Blenei partner ecosystem"
-msgstr "Ecosistema di partner Blenei"
-
-#. js-lingui-id: X1GHuJ
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei Releases — What's New in the Open Source CRM"
-msgstr "Release di Blenei — Novità nel CRM open source"
-
-#. js-lingui-id: V1lV7B
-#: src/sections/pricing-plan-table/plan-table-data.ts
-msgid "Blenei team support"
-msgstr "Supporto del team Blenei"
-
-#. js-lingui-id: osa7Xg
-#: src/sections/menu/data/menu.ts
-msgid "Blenei user guide preview"
-msgstr "Anteprima della guida utente Blenei"
-
-#. js-lingui-id: mMNI6u
-#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
-#: src/sections/compare/compare-data.ts
-msgid "Blenei vs HubSpot"
-msgstr "Blenei vs HubSpot"
-
-#. js-lingui-id: 1f7tJr
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei vs HubSpot Pricing — The Real Cost Compared"
-msgstr "Prezzi Blenei vs HubSpot — Il confronto del costo reale"
-
-#. js-lingui-id: PU2vgp
-#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
-#: src/sections/compare/compare-data.ts
-msgid "Blenei vs Microsoft Dynamics"
-msgstr "Blenei vs Microsoft Dynamics"
-
-#. js-lingui-id: YwgbXH
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei vs Microsoft Dynamics Pricing — The Real Cost Compared"
-msgstr "Prezzi Blenei vs Microsoft Dynamics — Il confronto del costo reale"
-
-#. js-lingui-id: jqVcCJ
-#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
-#: src/sections/compare/compare-data.ts
-msgid "Blenei vs Pipedrive"
-msgstr "Blenei vs Pipedrive"
-
-#. js-lingui-id: Ure+SU
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei vs Pipedrive Pricing — The Real Cost Compared"
-msgstr "Prezzi Blenei vs Pipedrive — Il confronto del costo reale"
-
-#. js-lingui-id: BpUVzg
-#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
-#: src/sections/compare/compare-data.ts
-msgid "Blenei vs Salesforce"
-msgstr "Blenei vs Salesforce"
-
-#. js-lingui-id: g9RXI4
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei vs Salesforce Pricing — The Real Cost Compared"
-msgstr "Prezzi Blenei vs Salesforce — Il confronto del costo reale"
-
-#. js-lingui-id: AKwcOh
-#: src/sections/pricing-salesfarce/PricingSalesfarce.tsx
-#: src/sections/compare/compare-data.ts
-msgid "Blenei vs SAP Sales Cloud"
-msgstr "Blenei vs SAP Sales Cloud"
-
-#. js-lingui-id: 6ix7s6
-#: src/platform/routing/static-website-routes.ts
-msgid "Blenei vs SAP Sales Cloud Pricing — The Real Cost Compared"
-msgstr "Prezzi Blenei vs SAP Sales Cloud — Il confronto del costo reale"
 
 #. js-lingui-id: EIU345
 #: src/sections/pricing-plan-table/plan-table-data.ts
@@ -9992,17 +9992,17 @@ msgstr "VP dell'Engineering, W3villa Technologies"
 msgid "W3Grads"
 msgstr "W3Grads"
 
-#. js-lingui-id: R8BueT
+#. js-lingui-id: 2ooRLz
 #: src/case-studies/case-study-stories.ts
 msgid "W3villa built W3Grads (w3grads.com), an AI-powered mock interview platform for universities and training institutes, using Blenei as its operational backbone."
 msgstr "W3villa ha sviluppato W3Grads (w3grads.com), una piattaforma di simulazione di colloqui alimentata dall’AI per università e istituti di formazione, utilizzando Blenei come backbone operativo."
 
-#. js-lingui-id: 7hHsoV
+#. js-lingui-id: 1nBVJ0
 #: src/sections/helped/helped.data.ts
 msgid "W3villa built W3Grads for AI mock interviews at scale, with Blenei as the operational backbone."
 msgstr "W3villa ha creato W3Grads per simulazioni di colloqui AI su larga scala, con Blenei come backbone operativo."
 
-#. js-lingui-id: QBOUnd
+#. js-lingui-id: yuTS6a
 #: src/case-studies/case-study-catalog.ts
 msgid "W3villa shipped W3Grads on Blenei for AI interviews, scoring, and institution-scale workflows without rebuilding CRM plumbing."
 msgstr "W3villa ha distribuito W3Grads su Blenei per colloqui AI, punteggi e workflow su scala istituzionale senza dover ricostruire la parte CRM sottostante."
@@ -10017,7 +10017,7 @@ msgstr "W3villa Technologies"
 msgid "W3villa Technologies set out to solve it properly, not with a workaround, but with a product."
 msgstr "W3villa Technologies ha deciso di risolvere il problema nel modo giusto, non con una soluzione di fortuna, ma con un prodotto."
 
-#. js-lingui-id: 3v2ipf
+#. js-lingui-id: eQO1HE
 #: src/sections/three-cards/three-cards.data.ts
 msgid "W3villa used Blenei as a production-grade framework for the data model, permissions, authentication, and workflow engine they would otherwise have rebuilt themselves."
 msgstr "W3villa ha utilizzato Blenei come framework di livello production per il modello dati, i permessi, l’autenticazione e il motore di workflow che altrimenti avrebbero dovuto ricostruire da soli."
@@ -10063,7 +10063,7 @@ msgstr "Abbiamo migliorato significativamente le prestazioni della ricerca, rend
 msgid "We introduce you to the client"
 msgstr "Ti presentiamo al cliente"
 
-#. js-lingui-id: PIsLhv
+#. js-lingui-id: vgEZHG
 #: src/sections/partner-programs/creator-step-visuals/CreatorLinkStepVisual.tsx
 msgid "We keep reader pitches in Blenei. When it’s time to plan an issue, our shortlist is already there."
 msgstr "Conserviamo le proposte dei lettori in Blenei. Quando è il momento di pianificare un numero, la nostra lista ristretta è già lì."
@@ -10140,7 +10140,7 @@ msgstr "Sito web"
 msgid "Website or GitHub *"
 msgstr "Sito web o GitHub *"
 
-#. js-lingui-id: KINqeH
+#. js-lingui-id: CHfPTB
 #: src/sections/partners-directory/PartnersServices.tsx
 msgid "What a Blenei partner does"
 msgstr "Cosa fa un partner Blenei"
@@ -10221,7 +10221,7 @@ msgstr ""
 "Quanto costa davvero\n"
 "*SAP Sales Cloud*?"
 
-#. js-lingui-id: phiBjc
+#. js-lingui-id: /RHWXm
 #: src/sections/faq/faq.data.ts
 msgid "What does Blenei cost?"
 msgstr "Quanto costa Blenei?"
@@ -10247,7 +10247,7 @@ msgstr "Quello che arriverà nell’aprile 2026 è ciò che stava aspettando: la
 msgid "What is next"
 msgstr "Cosa viene dopo"
 
-#. js-lingui-id: tWd6MT
+#. js-lingui-id: Wg/m0h
 #: src/case-studies/case-study-stories.ts
 msgid "What is planned is significant. NetZero has a data lake, online forms, and multiple internal systems that he wants to connect to Blenei. The pipes are there; the next step is automations that tie them together."
 msgstr "Ciò che è in programma è significativo. NetZero ha un data lake, moduli online e diversi sistemi interni che vuole collegare a Blenei. I collegamenti ci sono; il passo successivo sono le automazioni che li uniscono."
@@ -10272,7 +10272,7 @@ msgstr "Ciò che hai realizzato"
 msgid "What you cover *"
 msgstr "Cosa copri *"
 
-#. js-lingui-id: QFLt0F
+#. js-lingui-id: jsYM2W
 #: src/partner-application/partner-application-copy.ts
 msgid "What you've built in Blenei *"
 msgstr "Cosa hai realizzato in Blenei *"
@@ -10341,7 +10341,7 @@ msgstr ""
 msgid "When your CRM is the product"
 msgstr "Quando il tuo CRM è il prodotto"
 
-#. js-lingui-id: Svuneu
+#. js-lingui-id: ougXVk
 #: src/case-studies/case-study-stories.ts
 msgid "When your CRM is the product: W3Grads on Blenei | W3villa Technologies"
 msgstr "Quando il tuo CRM è il prodotto: W3Grads su Blenei | W3villa Technologies"
@@ -10361,7 +10361,7 @@ msgstr "Quali piani sono validi?"
 msgid "Which plans include single sign-on (SSO)?"
 msgstr "Quali piani includono l'accesso singolo (SSO)?"
 
-#. js-lingui-id: bGN8u+
+#. js-lingui-id: UOzC83
 #: src/case-studies/case-study-stories.ts
 msgid "While NetZero still runs a second CRM in parallel for WhatsApp-heavy operations with farmers in Brazil, they expect to migrate all of it to Blenei as features and the ecosystem grow. Already, their structured, multinational pipeline is powered by Blenei."
 msgstr "Mentre NetZero utilizza ancora in parallelo un secondo CRM per le operazioni fortemente basate su WhatsApp con gli agricoltori in Brasile, prevede di migrare tutto su Blenei man mano che le funzionalità e l’ecosistema crescono. Già oggi, la loro pipeline strutturata e multinazionale è alimentata da Blenei."
@@ -10381,25 +10381,25 @@ msgstr "A chi è rivolto"
 msgid "Why"
 msgstr "Perché"
 
-#. js-lingui-id: mrxgOV
-#: src/sections/menu/data/menu.ts
-msgid "Why teams choose Blenei"
-msgstr "Perché i team scelgono Blenei"
-
-#. js-lingui-id: 4sOVu+
+#. js-lingui-id: j2YFDq
 #: src/sections/footer/footer.data.ts
 msgid "Why Blenei"
 msgstr "Perché Blenei"
 
-#. js-lingui-id: DH7vVZ
+#. js-lingui-id: BeU95k
 #: src/platform/routing/static-website-routes.ts
 msgid "Why Blenei — The Open Source CRM Built to Be Customised"
 msgstr "Perché Blenei — Il CRM open source progettato per essere personalizzato"
 
-#. js-lingui-id: tetjz4
+#. js-lingui-id: bpWCRi
 #: src/sections/menu/data/menu.ts
 msgid "Why Blenei illustration"
 msgstr "Illustrazione \"Perché Blenei\""
+
+#. js-lingui-id: yujsvw
+#: src/sections/menu/data/menu.ts
+msgid "Why teams choose Blenei"
+msgstr "Perché i team scelgono Blenei"
 
 #. js-lingui-id: baquqN
 #: src/sections/product-feature/DashboardVisual/data/dashboard-visual-data.ts
@@ -10416,6 +10416,11 @@ msgstr "Controlli finestra"
 msgid "With annual billing, Cloud costs $9 for Pro, $19 for Organization and $39 for Enterprise per user per month. Dedicated Cloud is a paid add-on for Cloud Enterprise. For self-hosting, Pro is free and Organization costs $19 per user per month with annual billing and supports up to 50 seats. Contact us for self-hosted Enterprise pricing and support options."
 msgstr "Con la fatturazione annuale, Cloud costa $9 per Pro, $19 per Organization e $39 per Enterprise per utente al mese. Cloud dedicato è un componente aggiuntivo a pagamento per Cloud Enterprise. Per il self-hosting, Pro è gratuito e Organization costa $19 per utente al mese con fatturazione annuale e supporta fino a 50 postazioni. Contattaci per prezzi e opzioni di supporto di Enterprise in self-hosting."
 
+#. js-lingui-id: 6zaILx
+#: src/case-studies/case-study-stories.ts
+msgid "With Blenei, when a new need appears, he can address it himself: no developer required, no support ticket."
+msgstr "Con Blenei, quando emerge una nuova esigenza, può affrontarla da solo: nessun developer richiesto, nessun ticket di supporto."
+
 #. js-lingui-id: V+BOYT
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "With Google Calendar integration, you can track all your team's events with a company or person in your CRM. Choose the information level visible to your teammates for better control."
@@ -10430,11 +10435,6 @@ msgstr "Con il <0>Campo data-ora</0> puoi tracciare efficacemente eventi, scaden
 #: src/platform/releases/ReleaseNotes.tsx
 msgid "With the call recorder app, add a Call recordings widget to person, company and opportunity pages to list the recent recorded meetings linked to that record."
 msgstr "Con l'app di registrazione delle chiamate, aggiungi un widget Registrazioni delle chiamate alle pagine di persone, aziende e trattative per elencare le riunioni registrate recenti collegate a quel record."
-
-#. js-lingui-id: OKVlnc
-#: src/case-studies/case-study-stories.ts
-msgid "With Blenei, when a new need appears, he can address it himself: no developer required, no support ticket."
-msgstr "Con Blenei, quando emerge una nuova esigenza, può affrontarla da solo: nessun developer richiesto, nessun ticket di supporto."
 
 #. js-lingui-id: OX5bbs
 #: src/partner-application/partner-application-copy.ts
@@ -10516,7 +10516,7 @@ msgstr "Workflow che *vengono davvero usati*"
 msgid "Workflows that actually get used"
 msgstr "Workflow che vengono davvero utilizzati"
 
-#. js-lingui-id: k7EuGf
+#. js-lingui-id: r8d/L0
 #: src/sections/faq/PartnerFaq.tsx
 msgid "Working with *a Blenei partner*"
 msgstr "Lavorare con *un partner Blenei*"
@@ -10608,10 +10608,15 @@ msgstr "Yemen 🇾🇪"
 msgid "Yes"
 msgstr "Sì"
 
-#. js-lingui-id: DLTd8S
+#. js-lingui-id: uxFfHd
 #: src/sections/faq/faq.data.ts
 msgid "Yes, with our Apps framework. Scaffold an extension with `npx twenty@latest app init my-app` and ship custom objects, server-side logic functions, React components that render inside Blenei’s UI, AI skills and agents, views, and navigation, all in TypeScript, deployable to any workspace."
 msgstr "Sì, con il nostro framework di App. Genera lo scheletro di un'estensione con `npx twenty@latest app init my-app` e distribuisci oggetti personalizzati, funzioni di logica lato server, componenti React che vengono renderizzati all'interno dell'interfaccia utente di Blenei, skill e agenti IA, viste e navigazione, tutto in TypeScript, distribuibile in qualsiasi workspace."
+
+#. js-lingui-id: F+Gc+8
+#: src/sections/faq/faq.data.ts
+msgid "Yes. Blenei is the #1 Open Source CRM on GitHub. You can self-host to fully own your infrastructure, or run it on our managed cloud for a zero-ops setup."
+msgstr "Sì. Blenei è il CRM open source n. 1 su GitHub. Puoi effettuare il self-hosting per possedere completamente la tua infrastruttura oppure eseguirlo sul nostro cloud gestito per una configurazione zero-ops."
 
 #. js-lingui-id: yIcBW6
 #: src/sections/faq/faq.data.ts
@@ -10628,15 +10633,10 @@ msgstr "Sì. Importa i tuoi dati tramite CSV, oppure usa la nostra API per più 
 msgid "Yes. Migration partners move your data out of Salesforce, HubSpot, or spreadsheets, and can own the full cutover for you."
 msgstr "Sì. I partner per la migrazione spostano i tuoi dati da Salesforce, HubSpot o fogli di calcolo e possono gestire per te l'intero passaggio."
 
-#. js-lingui-id: DaIKN4
+#. js-lingui-id: VETOst
 #: src/sections/faq/partner-faq.data.ts
 msgid "Yes. Some partners specialise in deploying, upgrading, and operating self-hosted Blenei instances on your own infrastructure."
 msgstr "Sì. Alcuni partner sono specializzati nella distribuzione, nell'aggiornamento e nella gestione di istanze Blenei self-hosted sulla tua infrastruttura."
-
-#. js-lingui-id: 8m0eN9
-#: src/sections/faq/faq.data.ts
-msgid "Yes. Blenei is the #1 Open Source CRM on GitHub. You can self-host to fully own your infrastructure, or run it on our managed cloud for a zero-ops setup."
-msgstr "Sì. Blenei è il CRM open source n. 1 su GitHub. Puoi effettuare il self-hosting per possedere completamente la tua infrastruttura oppure eseguirlo sul nostro cloud gestito per una configurazione zero-ops."
 
 #. js-lingui-id: kWJmRL
 #: src/client-brief/client-brief-copy.ts
@@ -10748,12 +10748,12 @@ msgstr "Ora puoi visualizzare i tuoi record in una vista calendario mensile. Que
 msgid "You don't buy your deployment pipeline off the shelf. You don't rent your data warehouse from a vendor who decides the schema. You build it, you own it, you iterate on it every week. CRM is going the same way. The teams that treat it as infrastructure they own will compound an advantage every quarter."
 msgstr "Non acquisti la pipeline di deployment pronta all’uso. Non affitti il tuo data warehouse da un fornitore che decide lo schema. Lo costruisci, lo possiedi, ci iteri sopra ogni settimana. Il CRM sta andando nella stessa direzione. I team che lo trattano come un’infrastruttura di cui sono proprietari accumuleranno un vantaggio trimestre dopo trimestre."
 
-#. js-lingui-id: ovf0OY
+#. js-lingui-id: /G847a
 #: src/sections/pricing-plan-table/plan-table-data.ts
 msgid "You have a direct contact at Blenei during onboarding, even when a partner handles your integration."
 msgstr "Hai un referente diretto presso Blenei durante l'onboarding, anche quando un partner gestisce la tua integrazione."
 
-#. js-lingui-id: lcwHh9
+#. js-lingui-id: ThpSTw
 #: src/sections/partner-programs/partner-levels.data.ts
 msgid "You implement Blenei for clients you bring yourself."
 msgstr "Implementi Blenei per i clienti che porti tu stesso."
@@ -10773,7 +10773,7 @@ msgstr "Ora puoi duplicare i nodi, cambiare tipo di nodo e usare un design di fi
 msgid "Your brief"
 msgstr "Il tuo brief"
 
-#. js-lingui-id: SfJVcK
+#. js-lingui-id: WfyDsa
 #: src/sections/enterprise-activate/EnterpriseActivateHero.tsx
 msgid "Your checkout is complete. Follow the steps below to copy your license key into your Blenei instance."
 msgstr "Il tuo checkout è completato. Segui i passaggi qui sotto per copiare la tua chiave di licenza nella tua istanza di Blenei."
@@ -10828,7 +10828,7 @@ msgstr "Zambia 🇿🇲"
 msgid "Zero"
 msgstr "Zero"
 
-#. js-lingui-id: ZvEoMq
+#. js-lingui-id: 2jJuu6
 #: src/case-studies/case-study-stories.ts
 msgid "Zero manual work at the core. Full automation. Built on Blenei."
 msgstr "Zero lavoro manuale al core. Automazione totale. Costruito su Blenei."
