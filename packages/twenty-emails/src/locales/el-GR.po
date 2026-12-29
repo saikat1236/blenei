@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "Χρησιμοποιήθηκε κωδικός ανάκτησης"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "Email του Blenei"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "Λογότυπο του Blenei"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr ""
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "Αγαπητέ/ή {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Προγραμματιστές"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "Απενεργοποιημένο"
@@ -117,11 +127,6 @@ msgstr "Ενεργοποιημένο"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Πλήρης πρόσβαση στον πίνακα διαχείρισης: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "Github"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "Γεια σου {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Αν το Blenei σας εξυπηρετεί, είστε καλυμμένοι — δεν χρειάζεται να κάνετε τίποτα. Αν δεν είναι η κατάλληλη λύση, μπορείτε να ακυρώσετε με ένα κλικ πριν από τότε και δεν θα χρεωθείτε."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Αν δεν ήσασταν εσείς, αλλάξτε τον κωδικό πρόσβασής σας και δημιουργήστε νέους κωδικούς ανάκτησης στις Ρυθμίσεις, Προφίλ, Δύο-Παραγοντική Ταυτοποίηση."
@@ -162,11 +172,6 @@ msgstr "Αν δεν ήσασταν εσείς, αλλάξτε τον κωδικ�
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Αν δεν ήσασταν εσείς, επικοινωνήστε με τον διαχειριστή του χώρου εργασίας σας και αλλάξτε τον κωδικό πρόσβασής σας."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Αν το Blenei σας εξυπηρετεί, είστε καλυμμένοι — δεν χρειάζεται να κάνετε τίποτα. Αν δεν είναι η κατάλληλη λύση, μπορείτε να ακυρώσετε με ένα κλικ πριν από τότε και δεν θα χρεωθείτε."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "Επανενεργοποίηση χώρου εργασίας"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "Διαβάστε τον οδηγό χρήστη του Blenei"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Επαναφορά"
@@ -268,11 +268,6 @@ msgstr "Επαναφορά"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Επαναφέρετε τον κωδικό σας 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "Σαν Φρανσίσκο / Παρίσι"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Για να διατηρήσετε τον χώρο εργασίας σας και όλα όσα έχετε δημιουργήσει, προσθέστε μια μέθοδο πληρωμής και επιλέξτε ένα πρόγραμμα."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "Email του Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "Λογότυπο του Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com, Δημόσια Οφέλη Εταιρεία"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Εκδόθηκε κωδικός ανάκτησης για έλεγχο ταυτότητας δύο παραγόντων"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "Επαναφορά ελέγχου ταυτότητας δύο παραγόντων"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Οδηγός Χρήστη"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "Επαληθεύστε το Email"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "Επισκεφτείτε την τεκμηρίωση για προγραμματιστές του Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "Επισκεφτείτε το αποθετήριο του Blenei στο GitHub"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "Επισκεφτείτε την ιστοσελίδα του Blenei"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "Δεν μας αρέσουν οι απρόσμενες χρεώσεις, οπότε σας στέλνουμε αυτή τη φιλική υπενθύμιση."
@@ -405,11 +365,6 @@ msgstr "Δεν μας αρέσουν οι απρόσμενες χρεώσεις,
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "Λάβαμε ένα αίτημα για την αλλαγή της διεύθυνσης email που συνδέεται με τον λογαριασμό σας στο Blenei. Κάντε κλικ παρακάτω για να επιβεβαιώσετε αυτή την αλλαγή."
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "Ιστοσελίδα"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

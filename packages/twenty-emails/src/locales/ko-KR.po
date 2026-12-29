@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "백업 코드 사용됨"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "Blenei 이메일"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "Blenei 로고"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr ""
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "{userName}님께,"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "개발자"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "비활성화"
@@ -117,11 +127,6 @@ msgstr "활성화됨"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "전체 관리자 패널 액세스: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "GitHub"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "{userName}님, 안녕하세요."
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Twenty가 만족스러우시다면, 이미 모두 준비된 상태이므로 따로 하실 일은 없습니다. 맞지 않는다고 느끼신다면, 그 전에 한 번의 클릭으로 취소하실 수 있으며 요금이 청구되지 않습니다."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "본인이 수행한 작업이 아니라면 비밀번호를 변경하고 설정, 프로필, 이중 인증에서 새 백업 코드를 생성하세요."
@@ -162,11 +172,6 @@ msgstr "본인이 수행한 작업이 아니라면 비밀번호를 변경하고 
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "본인이 하지 않은 경우 워크스페이스 관리자에게 문의하고 비밀번호를 변경하세요."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Twenty가 만족스러우시다면, 이미 모두 준비된 상태이므로 따로 하실 일은 없습니다. 맞지 않는다고 느끼신다면, 그 전에 한 번의 클릭으로 취소하실 수 있으며 요금이 청구되지 않습니다."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "워크스페이스 다시 활성화"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "트웬티의 사용자 안내서 읽기"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "초기화"
@@ -268,11 +268,6 @@ msgstr "초기화"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "비밀번호를 재설정하세요 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "샌프란시스코 / 파리"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "워크스페이스와 지금까지 구축한 모든 내용을 유지하려면 결제 수단을 추가하고 요금제를 선택하세요."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "Blenei 이메일"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "Blenei 로고"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com, 공익 법인"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "이중 인증 복구 코드 발급됨"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "이중 인증 재설정"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "사용자 안내서"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "이메일 인증"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "트웬티의 개발자 문서 방문하기"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "트웬티의 GitHub 저장소 방문하기"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "트웬티의 웹사이트 방문하기"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "예상치 못한 결제가 발생하는 것을 좋아하지 않기에, 미리 친절하게 안내드립니다."
@@ -405,11 +365,6 @@ msgstr "예상치 못한 결제가 발생하는 것을 좋아하지 않기에, �
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "Blenei 계정에 연결된 이메일 주소를 변경해 달라는 요청을 받았습니다. 아래를 클릭하여 이 변경을 확인하세요."
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "웹사이트"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "Código de backup usado"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "E-mail da Blenei"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "Logotipo da Blenei"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr ""
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "Caro {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Programadores"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "Desativado"
@@ -117,11 +127,6 @@ msgstr "Ativado"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Acesso completo ao painel de administração: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "Github"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "Olá {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Se o Blenei estiver a funcionar para si, está tudo pronto — não precisa de fazer nada. Se não for a solução certa, pode cancelar com um clique antes dessa data e não será cobrado."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Se não foi você, altere sua senha e gere novos códigos de backup em Configurações, Perfil, Autenticação em duas etapas."
@@ -162,11 +172,6 @@ msgstr "Se não foi você, altere sua senha e gere novos códigos de backup."
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Se não foi você, entre em contacto com o administrador do seu espaço de trabalho e altere a sua palavra-passe."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Se o Blenei estiver a funcionar para si, está tudo pronto — não precisa de fazer nada. Se não for a solução certa, pode cancelar com um clique antes dessa data e não será cobrado."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "Reativar espaço de trabalho"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "Leia o guia do usuário do Blenei"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Redefinir"
@@ -268,11 +268,6 @@ msgstr "Redefinir"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Redefina a sua palavra-passe 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "São Francisco / Paris"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Para manter o seu espaço de trabalho e tudo o que criou, adicione um método de pagamento e escolha um plano."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "E-mail da Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "Logotipo da Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com, Corporation de Benefício Público"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Código de recuperação da autenticação em duas etapas emitido"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "Redefinição da autenticação em duas etapas"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Guia do Usuário"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "Verifique o e-mail"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "Visite a documentação do desenvolvedor do Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "Visite o repositório do Blenei no GitHub"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "Visite o site do Blenei"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "Não gostamos de cobranças inesperadas, por isso aqui vai um aviso amigável."
@@ -405,11 +365,6 @@ msgstr "Não gostamos de cobranças inesperadas, por isso aqui vai um aviso amig
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "Recebemos uma solicitação para alterar o endereço de e-mail associado à sua conta Blenei. Clique abaixo para confirmar essa alteração."
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "Site"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

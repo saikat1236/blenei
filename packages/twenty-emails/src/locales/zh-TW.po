@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "已使用備用代碼"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "Blenei 電子郵件地址"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "Blenei 標誌"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr ""
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "親愛的 {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "開發人員"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "禁用"
@@ -117,11 +127,6 @@ msgstr "已啟用"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "完整管理面板存取權：{fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "Github"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "嗨 {userName}，"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "如果 Blenei 符合您的需求，一切都已就緒——您無需做任何事。若您認為它不太適合，您可以在此之前一鍵取消，且不會被收費。"
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "如果這不是您本人所為，請變更密碼，並在「設定」>「個人資料」>「雙重身份驗證」下產生新的備用代碼。"
@@ -162,11 +172,6 @@ msgstr "如果這不是您本人所為，請變更密碼並產生新的備用代
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "如果這不是您本人所為，請聯絡您的工作區管理員並變更密碼。"
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "如果 Blenei 符合您的需求，一切都已就緒——您無需做任何事。若您認為它不太適合，您可以在此之前一鍵取消，且不會被收費。"
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "重新啟用工作區"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "閱讀Twenty的用戶指南"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "重設"
@@ -268,11 +268,6 @@ msgstr "重設"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "重設您的密碼 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "三藩市 / 巴黎"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "若要保留您的工作區以及您建立的一切，請新增付款方式並選擇方案。"
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "Blenei 電子郵件地址"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "Blenei 標誌"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com, 公益公司"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "已發出雙重身份驗證復原代碼"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "雙重身份驗證重設"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "用戶指南"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "驗證電子郵件"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "訪問Twenty的開發者文檔"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "訪問Twenty的GitHub 儲存庫"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "訪問Twenty的網站"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "我們不喜歡讓人被突然收費，因此先在這裡貼心提醒您。"
@@ -405,11 +365,6 @@ msgstr "我們不喜歡讓人被突然收費，因此先在這裡貼心提醒您
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "我們收到變更與您的 Blenei 帳戶關聯之電子郵件地址的請求。請按一下下方以確認此變更。"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "網站"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

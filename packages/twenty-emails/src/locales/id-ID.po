@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "Kode cadangan digunakan"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "Email Blenei"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "Logo Blenei"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr "Konfirmasikan email baru"
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "Yth. {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Pengembang"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "Dinonaktifkan"
@@ -117,11 +127,6 @@ msgstr "Diaktifkan"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Akses panel admin penuh: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "GitHub"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "Hai {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Jika Blenei berfungsi dengan baik untuk Anda, semuanya sudah siap — tidak ada yang perlu dilakukan. Jika tidak sesuai, Anda dapat membatalkan dengan sekali klik sebelum itu dan Anda tidak akan ditagih."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Jika ini bukan Anda, ubah kata sandi Anda dan buat kode cadangan baru di Pengaturan, Profil, Autentikasi dua faktor."
@@ -162,11 +172,6 @@ msgstr "Jika ini bukan Anda, ubah kata sandi Anda dan buat kode cadangan baru."
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Jika ini bukan Anda, hubungi administrator ruang kerja Anda dan ubah kata sandi Anda."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Jika Blenei berfungsi dengan baik untuk Anda, semuanya sudah siap — tidak ada yang perlu dilakukan. Jika tidak sesuai, Anda dapat membatalkan dengan sekali klik sebelum itu dan Anda tidak akan ditagih."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "Aktifkan kembali ruang kerja"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "Baca panduan pengguna Blenei"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Atur ulang"
@@ -268,11 +268,6 @@ msgstr "Atur ulang"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Atur ulang kata sandi Anda 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "San Francisco / Paris"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Untuk mempertahankan ruang kerja dan semua yang telah Anda buat, tambahkan metode pembayaran dan pilih paket."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "Email Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "Logo Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com, Public Benefit Corporation"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Kode pemulihan autentikasi dua faktor diterbitkan"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "Autentikasi dua faktor diatur ulang"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Panduan pengguna"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "Verifikasi Email"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "Kunjungi dokumentasi pengembang Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "Kunjungi repositori GitHub Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "Kunjungi situs web Blenei"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "Kami tidak menyukai tagihan tak terduga, jadi berikut pemberitahuan singkat."
@@ -405,11 +365,6 @@ msgstr "Kami tidak menyukai tagihan tak terduga, jadi berikut pemberitahuan sing
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "Kami menerima permintaan untuk mengubah alamat email yang terkait dengan akun Blenei Anda. Klik di bawah untuk mengonfirmasi perubahan ini."
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "Situs web"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

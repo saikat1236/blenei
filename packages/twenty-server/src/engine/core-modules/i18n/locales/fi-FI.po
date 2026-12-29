@@ -465,7 +465,7 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Harkiten valittu joukko ihmisiä"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: nj0y+X
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your Blenei trial ends"
 msgstr "Ilmoitus ennen kuin Blenei-kokeilusi päättyy"
@@ -2675,6 +2675,11 @@ msgstr "Laskutushintaa ei löytynyt."
 msgid "Billing product not found."
 msgstr "Laskutustuotetta ei löytynyt."
 
+#. js-lingui-id: xv7bTL
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
+msgid "Blenei's own permissions are set on the role itself"
+msgstr "Twentyn omat käyttöoikeudet asetetaan itse roolille"
+
 #. js-lingui-id: IlqwEl
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -2793,7 +2798,7 @@ msgstr "Palautunut"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Tuo yrityksesi, yhteyshenkilösi ja kauppasi mistä tahansa CRM-viennistä."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: QTump0
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into Blenei."
 msgstr "Tuo tiimisi Twentyyn."
@@ -9348,7 +9353,7 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Liitostaulu, joka yhdistää viestikanavan viestiyhdistykset viestikansioihin"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: 8F/GGc
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on Blenei"
 msgstr "Liity tiimiisi Twentyssä"
@@ -12383,7 +12388,7 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Osallistujat"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: iv85FN
 #: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new Blenei customers."
 msgstr "Kumppanikoodit koskevat vain uusia Blenei-asiakkaita."
@@ -15511,7 +15516,7 @@ msgstr "Järjestelmäkenttiä ei voi poistaa"
 msgid "System fields cannot be updated"
 msgstr "Järjestelmäkenttiä ei voi päivittää"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: PFrhtE
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for Blenei to work and cannot be deleted."
 msgstr "Järjestelmäindeksit ovat välttämättömiä, jotta Blenei toimii, eikä niitä voi poistaa."
@@ -15943,6 +15948,11 @@ msgstr "Avustajaprofiilia ei voi päivittää ennen kuin työtila on aktivoitu."
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 msgid "The attachments are too large to send in one email."
 msgstr "Liitteet ovat liian suuria lähetettäväksi yhdessä sähköpostiviestissä."
+
+#. js-lingui-id: kX9DZP
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
+msgid "The Blenei standard application cannot have a role application entry"
+msgstr "Twentyn vakiosovelluksella ei voi olla roolisovellusmerkintää"
 
 #. js-lingui-id: KHtcGn
 #: src/modules/calendar/calendar-event-creation-manager/exceptions/calendar-event-creation.exception.ts
@@ -16789,11 +16799,6 @@ msgstr "Käynnistinsuodatin käyttää kenttää \"{fieldPath}\", jota ei ole ol
 msgid "The trigger refers to an object, a field or an event that does not exist. Set up the trigger again."
 msgstr "Käynnistin viittaa objektiin, kenttään tai tapahtumaan, jota ei ole olemassa. Määritä käynnistin uudelleen."
 
-#. js-lingui-id: 0ZOyaF
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
-msgid "The Blenei standard application cannot have a role application entry"
-msgstr "Twentyn vakiosovelluksella ei voi olla roolisovellusmerkintää"
-
 #. js-lingui-id: J1prza
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-message-campaign-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -17030,7 +17035,7 @@ msgstr "Tähän API-avaimeen ei ole liitetty roolia."
 msgid "This app has no pending permissions to approve."
 msgstr "Tällä sovelluksella ei ole hyväksyttäviä odottavia käyttöoikeuksia."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: tE1WAm
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
 msgid "This app requires a newer version of the Blenei server. Please upgrade your server or use a compatible app version."
@@ -17288,7 +17293,7 @@ msgstr "Tämä verkkotunnus on jo rekisteröity."
 msgid "This domain is already taken."
 msgstr "Tämä verkkotunnus on jo varattu."
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: nmH2Q9
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by Blenei itself and cannot be a public domain."
 msgstr "Blenei käyttää tätä verkkotunnusta itse, eikä se voi olla julkinen verkkotunnus."
@@ -18594,11 +18599,6 @@ msgstr "Vuorot"
 msgctxt "fieldMetadata.label"
 msgid "Turns"
 msgstr "Vuorot"
-
-#. js-lingui-id: gtHXbo
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
-msgid "Blenei's own permissions are set on the role itself"
-msgstr "Twentyn omat käyttöoikeudet asetetaan itse roolille"
 
 #. js-lingui-id: T+yZIr
 #: src/engine/core-modules/two-factor-authentication/two-factor-authentication.exception.ts
@@ -19993,7 +19993,7 @@ msgstr "Webhookia ei löytynyt."
 msgid "Wednesday"
 msgstr "Keskiviikko"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: rYDpiN
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to Blenei: Please Confirm Your Email"
 msgstr "Tervetuloa Twentyyn: Vahvista sähköpostisi"
@@ -21210,6 +21210,16 @@ msgstr "AWS SES -tilisi on edelleen hiekkalaatikossa, joten tämä verkkotunnus 
 msgid "Your billing subscription is corrupted. Please contact support."
 msgstr "Laskutustilauksesi on vioittunut. Ota yhteyttä tukeen."
 
+#. js-lingui-id: ZCZpaR
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Blenei plan renews soon"
+msgstr "Blenei-tilauksesi uusiutuu pian"
+
+#. js-lingui-id: uUIwVe
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Blenei trial is ending soon"
+msgstr "Blenei-kokeilujaksosi päättyy pian"
+
 #. js-lingui-id: L8/bmN
 #: src/modules/emailing/utils/build-campaign-send-refusal-exception.util.ts
 msgid "Your daily limit is {limitValue, plural, one {# email} other {# emails}}, and this campaign would go over what's left today. Contact us to raise it."
@@ -21297,16 +21307,6 @@ msgstr "Istuntosi on vanhentunut. Kirjaudu uudelleen sisään ottaaksesi selaini
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Tiimin jäsen vastuussa yritystilin hallinnasta"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Blenei plan renews soon"
-msgstr "Blenei-tilauksesi uusiutuu pian"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Blenei trial is ending soon"
-msgstr "Blenei-kokeilujaksosi päättyy pian"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

@@ -2374,7 +2374,7 @@ msgstr "{objectLabelPlural}へのアクセスは、レコード単位ではな�
 msgid "Access to specific features"
 msgstr "特定の機能へのアクセス"
 
-#. js-lingui-id: rkbqAv
+#. js-lingui-id: Dvz6q+
 #: src/modules/settings/mcp/utils/mcpSetup.ts
 msgid "Access your Blenei workspace through MCP"
 msgstr "MCP を通じて Blenei ワークスペースにアクセス"
@@ -2488,7 +2488,7 @@ msgstr "承認するアクション"
 msgid "Actions"
 msgstr "アクション"
 
-#. js-lingui-id: ZDUQB7
+#. js-lingui-id: lrSFBg
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Actions built into Blenei"
 msgstr "Blenei に組み込まれているアクション"
@@ -2783,6 +2783,11 @@ msgstr "人物として追加"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add BCC"
 msgstr "BCC を追加"
+
+#. js-lingui-id: pU41wI
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Add Blenei as a Streamable HTTP extension in Goose."
+msgstr "Goose で Blenei を Streamable HTTP 拡張として追加します。"
 
 #. js-lingui-id: 46YgRZ
 #: src/modules/advanced-text-editor/components/AdvancedTextEditorBlockHandleMenu.tsx
@@ -3180,37 +3185,37 @@ msgstr "タブを追加"
 msgid "Add teammates"
 msgstr "チームメイトを追加"
 
-#. js-lingui-id: FKGcEL
+#. js-lingui-id: Cru/VN
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server as a remote context server in Zed."
 msgstr "Blenei MCP サーバーを Zed のリモートコンテキストサーバーとして追加します。"
 
-#. js-lingui-id: iA2nHX
+#. js-lingui-id: NJkvcM
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server from Augment Code settings."
 msgstr "Augment Code の設定から Blenei MCP サーバーを追加します。"
 
-#. js-lingui-id: l+NzAk
+#. js-lingui-id: Z6Wofz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server from Raycast's MCP commands or settings."
 msgstr "Raycast の MCP コマンドまたは設定から Blenei MCP サーバーを追加します。"
 
-#. js-lingui-id: j6G/yI
+#. js-lingui-id: 0ZfVA9
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server in Gemini CLI settings."
 msgstr "Gemini CLI の設定で Blenei MCP サーバーを追加します。"
 
-#. js-lingui-id: /OyhlM
+#. js-lingui-id: JRUJfR
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server to your LibreChat configuration file."
 msgstr "Blenei MCP サーバーを LibreChat の構成ファイルに追加します。"
 
-#. js-lingui-id: K0DXoj
+#. js-lingui-id: PFp09C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei remote server with LM Studio's install link."
 msgstr "LM Studio のインストールリンクを使って Blenei リモートサーバーを追加します。"
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 3AUfUO
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Add these records at your DNS provider. Blenei checks them automatically."
 msgstr "DNSプロバイダーでこれらのレコードを追加してください。Twentyが自動的に確認します。"
@@ -3246,11 +3251,6 @@ msgstr "トピックを追加"
 #: src/modules/object-core/agents/components/CoreAgentTriggersSection.tsx
 msgid "Add trigger"
 msgstr "トリガーを追加する"
-
-#. js-lingui-id: 4D/zWv
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add Blenei as a Streamable HTTP extension in Goose."
-msgstr "Goose で Blenei を Streamable HTTP 拡張として追加します。"
 
 #. js-lingui-id: XnwceV
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationRedirectURIsInput.tsx
@@ -3415,11 +3415,6 @@ msgstr "管理者"
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 msgid "Admin & Member"
 msgstr "管理者とメンバー"
-
-#. js-lingui-id: ZHWySn
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Admin channel write access"
-msgstr "管理者のチャンネル書き込みアクセス"
 
 #. js-lingui-id: SsHJsm
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
@@ -4800,7 +4795,7 @@ msgstr "アプリケーション変数"
 msgid "Applications"
 msgstr "アプリケーション"
 
-#. js-lingui-id: q7rlQw
+#. js-lingui-id: 4z5O0U
 #: src/pages/settings/applications/tabs/SettingsApplicationsAvailableTab.tsx
 msgid "Applications below have not been reviewed by Blenei. Use at your own risk."
 msgstr "以下のアプリケーションはTwentyによる審査を受けていません。自己責任でご利用ください。"
@@ -5626,7 +5621,7 @@ msgstr "メールの受信・送信時に自動的に人物レコードを作成
 msgid "Automatically install this app on every newly created workspace"
 msgstr "新しく作成されたすべてのワークスペースに、このアプリを自動的にインストールする"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: L2797M
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
 msgid "Automatically selected by Blenei for this mode."
 msgstr "このモードでは Blenei により自動的に選択されます。"
@@ -5981,7 +5976,7 @@ msgstr "請求間隔"
 msgid "Billing period"
 msgstr "請求期間"
 
-#. js-lingui-id: xF/NXI
+#. js-lingui-id: KBNAIK
 #: src/modules/settings/billing/hooks/useBillingPortalSession.ts
 msgid "Billing portal session error. Please retry or contact Blenei team"
 msgstr "請求ポータルセッションエラー。再試行するか、Blenei チームに連絡してください"
@@ -5990,6 +5985,42 @@ msgstr "請求ポータルセッションエラー。再試行するか、Blenei
 #: src/modules/settings/billing/hooks/useBillingSubscriptionChangeWording.ts
 msgid "Billing stays {upcomingIntervalAdjective}. To switch to {selectedIntervalAdjective} billing, confirm this change first, then switch the billing interval as a second step."
 msgstr "請求は {upcomingIntervalAdjective} のままです。{selectedIntervalAdjective} 請求に切り替えるには、まずこの変更を確認してから、二番目のステップとして請求間隔を切り替えてください。"
+
+#. js-lingui-id: 4bS+gy
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Blenei"
+msgstr "Blenei"
+
+#. js-lingui-id: DqJW6T
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Blenei adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Blenei は、メールの送信先や会った人を追加し、手動でデータを入力しなくても最新の状態に保ちます。"
+
+#. js-lingui-id: v6kXaw
+#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
+msgid "Blenei Cloud"
+msgstr "Blenei Cloud"
+
+#. js-lingui-id: 0FhQED
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Blenei fields"
+msgstr "Blenei のフィールド"
+
+#. js-lingui-id: Sa8B9T
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Blenei fills each level with the best model that meets your requirements"
+msgstr "Twentyは、要件を満たす最適なモデルで各レベルを構成します"
+
+#. js-lingui-id: Xr6CsO
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Blenei team"
+msgstr "Blenei チーム"
+
+#. js-lingui-id: lFdj55
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Blenei works better with your team"
+msgstr "Blenei はチームで使うとさらに便利です"
 
 #. js-lingui-id: 8kIU+G
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -6170,11 +6201,6 @@ msgstr "ブロンズ"
 msgid "Brown"
 msgstr "茶色"
 
-#. js-lingui-id: hKAV/O
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Browse partners"
-msgstr "パートナーを閲覧する"
-
 #. js-lingui-id: GliY5Z
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "Browse the marketplace"
@@ -6316,11 +6342,6 @@ msgstr "提供: {author}"
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "by {trimmedAuthor}"
 msgstr "提供: {trimmedAuthor}"
-
-#. js-lingui-id: gynnGv
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Blenei, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Blenei を使用することで、<0>利用規約</0>および<1>プライバシーポリシー</1>に同意したものとみなされます。"
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7022,7 +7043,7 @@ msgstr "変更履歴"
 msgid "Changes"
 msgstr "変更"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: oQrruR
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
 msgid "Changes saved. Reload open Blenei tabs to apply the updated permissions. Reloading ends active calls and recordings."
 msgstr "変更を保存しました。更新された権限を適用するには、開いているTwentyタブを再読み込みしてください。再読み込みすると、進行中の通話と録音が終了します。"
@@ -7214,7 +7235,7 @@ msgstr "チェックボックス"
 msgid "Checked only when the record this rule belongs to is saved. Editing the related record does not check it again."
 msgstr "このルールが属するレコードの保存時にのみチェックされます。関連レコードを編集しても再チェックされません。"
 
-#. js-lingui-id: SxwQE8
+#. js-lingui-id: r6+PS/
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 msgid "Checkout session error. Please retry or contact Blenei team"
@@ -7369,6 +7390,11 @@ msgstr "日付値を表示するために使用される形式を選択"
 msgid "Choose values"
 msgstr "値を選択"
 
+#. js-lingui-id: TYcSIW
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
+msgid "Choose what Blenei can access to support you and improve the product."
+msgstr "サポートと製品改善のためにTwentyがアクセスできる内容を選択します。"
+
 #. js-lingui-id: CiPJbh
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click a link"
@@ -7383,11 +7409,6 @@ msgstr "電話番号をクリックしたときの動作を選択してくださ
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click an email"
 msgstr "メールアドレスをクリックしたときの動作を選択してください。"
-
-#. js-lingui-id: XDg9PA
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Choose what Blenei can access to support you and improve the product."
-msgstr "サポートと製品改善のためにTwentyがアクセスできる内容を選択します。"
 
 #. js-lingui-id: Fi1ujk
 #: src/pages/settings/ai/components/SettingsAiBehaviorSection.tsx
@@ -8307,6 +8328,16 @@ msgstr "検索を構成"
 msgid "Configure SMTP settings to send emails from your account."
 msgstr "アカウントからメールを送信するには、SMTP設定を構成します。"
 
+#. js-lingui-id: T9Is2B
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the Blenei MCP server manually in Cascade."
+msgstr "Blenei MCP サーバーを Cascade で手動設定します。"
+
+#. js-lingui-id: D1sboj
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the Blenei MCP server manually in Cline."
+msgstr "Blenei MCP サーバーを Cline で手動設定します。"
+
 #. js-lingui-id: CcCy4C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote MCP server through Warp's agent settings."
@@ -8316,16 +8347,6 @@ msgstr "Warp のエージェント設定からリモート MCP サーバーを�
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote server in Amazon Q Developer's MCP settings."
 msgstr "Amazon Q Developer の MCP 設定でリモートサーバーを構成します。"
-
-#. js-lingui-id: g1/8jH
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Blenei MCP server manually in Cascade."
-msgstr "Blenei MCP サーバーを Cascade で手動設定します。"
-
-#. js-lingui-id: XiyvRh
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Blenei MCP server manually in Cline."
-msgstr "Blenei MCP サーバーを Cline で手動設定します。"
 
 #. js-lingui-id: qA9AGQ
 #: src/modules/settings/domains/components/SettingsDomainRecords.tsx
@@ -9303,7 +9324,7 @@ msgstr "すべてをカウント"
 msgid "Count by"
 msgstr "カウント対象"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: pc5IOM
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
 msgid "Count clicks by routing campaign links through Blenei before the original page."
 msgstr "元のページに移動する前に、キャンペーンリンクをTwenty経由にしてクリック数を計測します。"
@@ -13608,7 +13629,7 @@ msgstr "間隔切替のキャンセル中にエラーが発生しました。"
 msgid "Error while cancelling plan switching."
 msgstr "プラン切替のキャンセル中にエラーが発生しました。"
 
-#. js-lingui-id: QmR+2U
+#. js-lingui-id: DE1hIS
 #: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
 msgid "Error while ending trial period. Please contact Blenei team."
 msgstr "試用期間の終了中にエラーが発生しました。Twentyチームにお問い合わせください。"
@@ -13763,6 +13784,49 @@ msgstr "{stepNumStr} か月ごと"
 msgid "every {stepNumStr} months, between {startMonth} and {endMonth}"
 msgstr "{stepNumStr} か月ごと、{startMonth} から {endMonth} まで"
 
+#. js-lingui-id: MJjHQQ
+#: src/modules/applications/utils/getStandardApplicationReadme.ts
+msgid ""
+"Every Blenei workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"\n"
+"## ✨ What you get\n"
+"\n"
+"- **People & Companies**: your contacts and the accounts they belong to\n"
+"- **Opportunities**: your sales pipeline, stage by stage\n"
+"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
+"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
+"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
+"\n"
+"## 📌 Good to know\n"
+"\n"
+"- Installed on every workspace and maintained by Blenei\n"
+"- Cannot be uninstalled: the rest of the workspace is built on it\n"
+"- Your own objects, fields and layouts live in the **Custom** app\n"
+"\n"
+"## 💳 Billing\n"
+"\n"
+"**Free**: no credits, no metering."
+msgstr ""
+"すべてのTwentyワークスペースには、このアプリが最初から含まれています。このアプリは、コアオブジェクト、それらの関係、チームが使用するビューとレコードページなど、CRMの構造を定義します。Marketplaceアプリ、AIエージェント、独自のカスタマイズはすべて、これを基盤として構築されます。\n"
+"\n"
+"## ✨ 含まれるもの\n"
+"\n"
+"- **コンタクトと企業**: 連絡先と、それらが属する取引先\n"
+"- **商談**: ステージごとの営業パイプライン\n"
+"- **メモとタスク**: 任意のレコードに添付できるアクティビティとフォローアップ\n"
+"- **メールとカレンダーイベント**: 接続済みアカウントから同期され、適切なレコードにリンクされます\n"
+"- **ワークフローとダッシュボード**: データに基づく自動化とレポート\n"
+"\n"
+"## 📌 知っておくと便利\n"
+"\n"
+"- すべてのワークスペースにインストールされ、Twentyによって管理されています\n"
+"- アンインストールできません: ワークスペースの他の部分はこのアプリを基盤としています\n"
+"- 独自のオブジェクト、フィールド、レイアウトは**カスタム**アプリにあります\n"
+"\n"
+"## 💳 請求\n"
+"\n"
+"**無料**: クレジット不要、従量課金なし。"
+
 #. js-lingui-id: AdpwiL
 #: src/modules/settings/roles/role-permissions/inbox-channels/components/SettingsRolePermissionsInboxChannelsSection.tsx
 msgid "Every channel, including the ones created later"
@@ -13815,49 +13879,6 @@ msgstr "データを処理するすべてのプロバイダー"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "すべての通常オブジェクトは、すべてのオブジェクトのアクセス権に従います。詳細オブジェクトには独自のアクセス権があり、フィルターで表示されます。"
 
-#. js-lingui-id: SpXUci
-#: src/modules/applications/utils/getStandardApplicationReadme.ts
-msgid ""
-"Every Blenei workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
-"\n"
-"## ✨ What you get\n"
-"\n"
-"- **People & Companies**: your contacts and the accounts they belong to\n"
-"- **Opportunities**: your sales pipeline, stage by stage\n"
-"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
-"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
-"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
-"\n"
-"## 📌 Good to know\n"
-"\n"
-"- Installed on every workspace and maintained by Blenei\n"
-"- Cannot be uninstalled: the rest of the workspace is built on it\n"
-"- Your own objects, fields and layouts live in the **Custom** app\n"
-"\n"
-"## 💳 Billing\n"
-"\n"
-"**Free**: no credits, no metering."
-msgstr ""
-"すべてのTwentyワークスペースには、このアプリが最初から含まれています。このアプリは、コアオブジェクト、それらの関係、チームが使用するビューとレコードページなど、CRMの構造を定義します。Marketplaceアプリ、AIエージェント、独自のカスタマイズはすべて、これを基盤として構築されます。\n"
-"\n"
-"## ✨ 含まれるもの\n"
-"\n"
-"- **コンタクトと企業**: 連絡先と、それらが属する取引先\n"
-"- **商談**: ステージごとの営業パイプライン\n"
-"- **メモとタスク**: 任意のレコードに添付できるアクティビティとフォローアップ\n"
-"- **メールとカレンダーイベント**: 接続済みアカウントから同期され、適切なレコードにリンクされます\n"
-"- **ワークフローとダッシュボード**: データに基づく自動化とレポート\n"
-"\n"
-"## 📌 知っておくと便利\n"
-"\n"
-"- すべてのワークスペースにインストールされ、Twentyによって管理されています\n"
-"- アンインストールできません: ワークスペースの他の部分はこのアプリを基盤としています\n"
-"- 独自のオブジェクト、フィールド、レイアウトは**カスタム**アプリにあります\n"
-"\n"
-"## 💳 請求\n"
-"\n"
-"**無料**: クレジット不要、従量課金なし。"
-
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemVisibilityOption.ts
@@ -13886,7 +13907,7 @@ msgstr "{objectLabelPlural}にアクセスできるすべてのユーザー"
 msgid "Everything"
 msgstr "すべて"
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: vSuiKo
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -15511,11 +15532,6 @@ msgstr "フォルダー/ラベルのインポート"
 msgid "Folders"
 msgstr "フォルダー"
 
-#. js-lingui-id: I7Exsw
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Follow us on X"
-msgstr "X でフォローする"
-
 #. js-lingui-id: 2LsdFn
 #: src/pages/settings/developers/components/SettingsDevelopersLogsSection.tsx
 msgid "Follow what happens in your workspace: record changes, app logs, webhook calls, security events and usage."
@@ -16078,7 +16094,7 @@ msgstr "組織を取得"
 msgid "Get Organization Key"
 msgstr "組織キーを取得"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: 2ZQOhd
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
 msgid "Get push notifications on this device when you are not looking at Blenei"
 msgstr "Twentyを表示していないときに、このデバイスでプッシュ通知を受け取る"
@@ -16615,7 +16631,7 @@ msgstr "ヘブライ語"
 msgid "Help center"
 msgstr "ヘルプセンター"
 
-#. js-lingui-id: GY8MUv
+#. js-lingui-id: gE42T0
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Help improve Blenei"
 msgstr "Twentyの改善に協力"
@@ -16754,11 +16770,6 @@ msgstr "高"
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
 msgid "Highlighted quotation"
 msgstr "強調された引用"
-
-#. js-lingui-id: 1ETc0T
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Hire a partner to help you implement and customize Blenei."
-msgstr "パートナーに依頼して、Blenei の導入とカスタマイズを支援してもらいましょう。"
 
 #. js-lingui-id: i0qMbr
 #: src/modules/ai-chat/instance/components/AiChatNewThreadPageActions.tsx
@@ -17281,7 +17292,7 @@ msgstr "選択したフォルダー/ラベルのみをインポート"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "JetBrains の設定から MCP 構成をインポートまたは追加します。"
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: Do52Bu
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
 msgid "Import the attached files into Blenei. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
 msgstr "添付ファイルをTwentyにインポートします。含まれるレコードを特定し、それらに合わせてワークスペースを構築します。適したオブジェクトとフィールドを再利用し、不足しているものを追加してから、レコードを作成して相互にリンクします。"
@@ -17427,7 +17438,7 @@ msgstr "座席ごとに含まれるクレジット"
 msgid "Includes"
 msgstr "含まれる"
 
-#. js-lingui-id: P3i91M
+#. js-lingui-id: fH8DVv
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Including actions Blenei adds later"
 msgstr "Blenei が後から追加するアクションを含む"
@@ -17443,7 +17454,7 @@ msgstr "後でインストールされたアプリを含む"
 msgid "Including ones added later"
 msgstr "後で追加されたものを含む"
 
-#. js-lingui-id: cbRSoL
+#. js-lingui-id: QC3/f+
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Including pages Blenei adds later"
 msgstr "Blenei が後から追加するページを含む"
@@ -18437,11 +18448,6 @@ msgstr "john.doe@example.com"
 msgid "Join {workspaceName} team"
 msgstr "{workspaceName} チームに参加"
 
-#. js-lingui-id: 31TuIx
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Join our Discord"
-msgstr "Discordに参加する"
-
 #. js-lingui-id: cIo6Vk
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
 msgid "Join the community"
@@ -18481,6 +18487,12 @@ msgstr "かんばん"
 msgid "Kanban widget"
 msgstr "カンバン ウィジェット"
 
+#. js-lingui-id: g1vGV0
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Blenei"
+msgstr "Blenei を維持"
+
 #. js-lingui-id: LHkoee
 #: src/modules/side-panel/pages/workflow/step/settings/components/SidePanelWorkflowStepSettingsContent.tsx
 msgid "Keep executing the next nodes even if this one fails"
@@ -18506,12 +18518,6 @@ msgstr "メールの開封の追跡を続ける"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "メールの開封とクリックの追跡を続ける"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Blenei"
-msgstr "Blenei を維持"
 
 #. js-lingui-id: PIXdFZ
 #: src/modules/settings-form-ai/components/SettingsFormAiKeptFieldEdit.tsx
@@ -19922,7 +19928,7 @@ msgstr "低い順"
 msgid "M"
 msgstr "百万"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: q9JqPc
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "macOS can block notifications even when {browserLabel} allows Blenei. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
 msgstr "{browserLabel}でTwentyが許可されていても、macOSが通知をブロックすることがあります。「通知」を開き、{settingsEntryLabel}を選択して「通知を許可」をオンにします。「集中モード」がオンの場合はオフにしてください。その後、テストを送信します。"
@@ -20741,7 +20747,7 @@ msgstr "モデルは必須です"
 msgid "Model tier · switches to an allowed model"
 msgstr "モデル階層 · 許可されたモデルに切り替えます"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: G5rj2K
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Model used when you chat with Blenei"
 msgstr "Blenei とチャットするときに使用するモデル"
@@ -21408,7 +21414,7 @@ msgstr "「なし」では {assistantName} は会話に参加しません。「�
 msgid "Never shown at sign-in. Members use the workspace URL."
 msgstr "サインイン時には表示されません。メンバーはワークスペース URL を使用します。"
 
-#. js-lingui-id: 3JnA+j
+#. js-lingui-id: rcVQbU
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Never, by Blenei or providers"
 msgstr "Blenei またはプロバイダーによる使用はなし"
@@ -23647,7 +23653,7 @@ msgstr "UTC における日付の一部を数値で表します: YEAR、QUARTER�
 msgid "One per run"
 msgstr "実行ごとに一つ"
 
-#. js-lingui-id: 1WZTTl
+#. js-lingui-id: 7A9e05
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "One subscription provides one Organization key that powers one production instance and one potential staging or test instance. To run a staging or test environment, install Blenei on a second server, activate it with this same Organization key, then register that server as a development instance. Development instances unlock premium features without extra billing and do not count toward your production seats."
 msgstr "一つのサブスクリプションから、一つの本番インスタンスと、ステージングまたはテスト用インスタンスを 一つ利用できる組織キーが提供されます。ステージングまたはテスト環境を実行するには、二台目のサーバーに Blenei をインストールし、同じ組織キーで有効化してから、そのサーバーを開発インスタンスとして登録します。開発インスタンスでは追加の請求なしにプレミアム機能が有効になり、本番シート数にもカウントされません。"
@@ -23723,7 +23729,7 @@ msgstr "二回実行しても安全なステップに対してのみ有効にし
 msgid "Only for a formula that reads its own record"
 msgstr "自身のレコードを読み取る数式の場合のみ"
 
-#. js-lingui-id: KsHGCA
+#. js-lingui-id: OiCi4Z
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "Only if a Blenei partner referred you. Once applied, it can't be changed."
 msgstr "Blenei パートナーから紹介を受けた場合にのみ入力してください。一度適用すると、変更できません。"
@@ -23862,12 +23868,17 @@ msgstr "アプリの設定を開く"
 msgid "Open as link"
 msgstr "リンクとして開く"
 
+#. js-lingui-id: oSPIy0
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Open Blenei's official ChatGPT integration for your workspace."
+msgstr "ワークスペース向けの Blenei 公式 ChatGPT 連携を開きます。"
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
 msgstr "チャットを開く"
 
-#. js-lingui-id: n0vVgf
+#. js-lingui-id: SgOmS8
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Claude with the Blenei connector name and MCP URL prefilled."
 msgstr "Blenei コネクタ名と MCP URL が事前入力された状態で Claude を開きます。"
@@ -23882,7 +23893,7 @@ msgstr "列メニューを開く"
 msgid "Open conversation"
 msgstr "会話を開く"
 
-#. js-lingui-id: +n2jpB
+#. js-lingui-id: tUTVnC
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Cursor's MCP installer with the Blenei remote server config."
 msgstr "Blenei リモートサーバーの設定が事前入力された Cursor の MCP インストーラーを開きます。"
@@ -23971,7 +23982,7 @@ msgstr "レコードを開く場所"
 msgid "Open records on a dedicated page"
 msgstr "専用ページでレコードを開く"
 
-#. js-lingui-id: q170S2
+#. js-lingui-id: roM0dC
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Replit with the Blenei remote server config."
 msgstr "Blenei リモートサーバーの設定が事前入力された Replit を開きます。"
@@ -24005,11 +24016,6 @@ msgstr "サイドパネルを開く"
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Open system settings"
 msgstr "システム設定を開く"
-
-#. js-lingui-id: sBd/cl
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Blenei's official ChatGPT integration for your workspace."
-msgstr "ワークスペース向けの Blenei 公式 ChatGPT 連携を開きます。"
 
 #. js-lingui-id: tirDue
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -24599,7 +24605,7 @@ msgstr "ページレイアウト"
 msgid "Page name"
 msgstr "ページ名"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: moJsgp
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | Blenei"
 msgstr "ページが見つかりません | Blenei"
@@ -25636,11 +25642,6 @@ msgstr "優先度: {0}"
 msgid "Privacy"
 msgstr "プライバシー"
 
-#. js-lingui-id: LcET2C
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "Privacy Policy"
-msgstr "プライバシーポリシー"
-
 #. js-lingui-id: zwBp5t
 #: src/modules/object-core/workflows/constants/CoreWorkflowVisibilityOptions.ts
 #: src/modules/settings/unsubscribe-topics/components/SettingsWorkspaceUnsubscribeTopicSection.tsx
@@ -26122,11 +26123,6 @@ msgstr "すべてのチャンネルで読み取りと返信を行う"
 #: src/modules/marketplace/utils/getRecordAccessLabel.ts
 msgid "Read and write {target}"
 msgstr "{target}を読み書きする"
-
-#. js-lingui-id: 549d7o
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Read changelog"
-msgstr "変更履歴を確認する"
 
 #. js-lingui-id: ibPuCP
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
@@ -26692,7 +26688,7 @@ msgstr "開発者設定で外部 MCP サーバーを登録し、そのツール�
 msgid "Registered as a development instance. This instance will not be billed."
 msgstr "開発インスタンスとして登録されました。このインスタンスには請求は発生しません。"
 
-#. js-lingui-id: 5k0oOn
+#. js-lingui-id: R0R+Xh
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "Registered with Blenei as the official {appName}"
 msgstr "公式の {appName} として Blenei に登録済み"
@@ -27690,7 +27686,7 @@ msgstr "このアプリがリクエストした追加のマイクまたはカメ
 msgid "Review media access"
 msgstr "メディアアクセスを確認"
 
-#. js-lingui-id: s/7KnM
+#. js-lingui-id: YzmeC7
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalApplicationDetails.tsx
 msgid "Reviewed by Blenei"
 msgstr "Twentyによるレビュー済み"
@@ -29885,7 +29881,7 @@ msgstr "設定メニュー項目"
 msgid "Settings pages"
 msgstr "設定ページ"
 
-#. js-lingui-id: 7mQ9FM
+#. js-lingui-id: pGgM+4
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Settings pages built into Blenei"
 msgstr "Blenei に組み込まれている設定ページ"
@@ -29944,7 +29940,7 @@ msgstr "共有"
 msgid "Share record"
 msgstr "レコードを共有"
 
-#. js-lingui-id: S1jlER
+#. js-lingui-id: nzU7b5
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Share session replays and AI conversations to help us improve Blenei"
 msgstr "Twentyの改善に役立てるため、セッションリプレイとAI会話を共有"
@@ -30013,7 +30009,7 @@ msgstr "レコードを共有中"
 msgid "Sharing settings could not be loaded."
 msgstr "共有設定を読み込めませんでした。"
 
-#. js-lingui-id: K8Q+iX
+#. js-lingui-id: vRCep2
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Blenei"
 msgstr "Twentyとの共有"
@@ -30748,11 +30744,6 @@ msgstr "ソート"
 msgid "Source"
 msgstr "ソース"
 
-#. js-lingui-id: joolK7
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Source code"
-msgstr "ソースコード"
-
 #. js-lingui-id: 5f1fxa
 #: src/pages/settings/accounts/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Source Email Address"
@@ -31086,11 +31077,6 @@ msgstr "ステータス"
 msgid "Statuses"
 msgstr "ステータス"
 
-#. js-lingui-id: oCQwvS
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Stay up to date with product news and community updates."
-msgstr "プロダクトニュースやコミュニティの最新情報を受け取りましょう。"
-
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
 msgid "Step filter group options"
@@ -31360,7 +31346,7 @@ msgstr "サブスクリプション"
 msgid "Subscription activated."
 msgstr "サブスクリプションが有効になりました。"
 
-#. js-lingui-id: 0okvpx
+#. js-lingui-id: XPPEDr
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
@@ -31947,11 +31933,6 @@ msgstr "利用規約"
 msgid "Terms / Privacy"
 msgstr "利用規約 / プライバシー"
 
-#. js-lingui-id: xowcRf
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "Terms of Service"
-msgstr "利用規約"
-
 #. js-lingui-id: NnH3pK
 #: src/modules/object-core/agents/components/CoreAgentFormContent.tsx
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionCodeEditorTab.tsx
@@ -32126,7 +32107,7 @@ msgstr "関連レコード、または条件に一致するレコードにおけ
 msgid "The AWS region for Bedrock"
 msgstr "Bedrock 用の AWS リージョン"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: ujn0wK
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
 msgid "The base data model every Blenei workspace runs on."
 msgstr "すべてのTwentyワークスペースが基盤とする基本データモデルです。"
@@ -32156,7 +32137,7 @@ msgstr "通話録音を処理しています"
 msgid "The code lets {memberName} sign in to this workspace once without their authenticator app. Using it removes their current authenticator and signs them out of their other sessions here. They will be notified by email."
 msgstr "このコードを使用すると、{memberName} は認証アプリを使わずにこのワークスペースに一度だけサインインできます。使用すると、現在の認証情報が削除され、ここでの他のセッションからサインアウトされます。メールで通知されます。"
 
-#. js-lingui-id: G3XY+D
+#. js-lingui-id: MsbAoI
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "The code of the Blenei partner who referred you"
 msgstr "紹介者である Blenei パートナーのコード"
@@ -32409,8 +32390,8 @@ msgstr "お探しのページは存在しないか、削除されました。元
 
 #. js-lingui-id: Ya1wb4
 #: src/pages/settings/legal/SettingsLegalDpaNew.tsx
-msgid "The PDF is pre-signed by Blenei and executed with your legal entity and authorized signatory."
-msgstr "PDF は Blenei によって事前に署名され、お客様の法人および権限のある署名者との間で締結されます。"
+msgid "The PDF is pre-signed by Twenty and executed with your legal entity and authorized signatory."
+msgstr ""
 
 #. js-lingui-id: cXfCXQ
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
@@ -32792,7 +32773,7 @@ msgstr "このエージェントは、ワークフロー、アプリ、または
 msgid "This agent shares its role with other members or agents. Change its permissions in Settings > Roles."
 msgstr "このエージェントは他のメンバーまたはエージェントとロールを共有しています。権限を変更するには、設定 > ロールに移動してください。"
 
-#. js-lingui-id: Debhph
+#. js-lingui-id: f1iXQq
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "This app calls itself {appName}, but Blenei could not confirm it is. Only continue if you started this connection from {appName}."
 msgstr "このアプリは {appName} を名乗っていますが、Blenei はそれを確認できませんでした。この接続を {appName} から開始した場合にのみ続行してください。"
@@ -32838,7 +32819,7 @@ msgstr "このアプリケーションはすでにワークスペースによっ
 msgid "This application has already been claimed."
 msgstr "このアプリケーションはすでに所有権が取得されています。"
 
-#. js-lingui-id: Q030S0
+#. js-lingui-id: wUyvg4
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalApplicationDetails.tsx
 msgid "This application has not been reviewed by Blenei."
 msgstr "このアプリケーションはTwentyによるレビューを受けていません。"
@@ -32853,7 +32834,7 @@ msgstr "このアプリケーションはマーケットプレイスで利用で
 msgid "This application is not installed on this workspace. It may have been uninstalled or the link is incorrect."
 msgstr "このアプリケーションはこのワークスペースにインストールされていません。アンインストールされたか、リンクが正しくない可能性があります。"
 
-#. js-lingui-id: +EhakQ
+#. js-lingui-id: dnXwaV
 #: src/modules/marketplace/components/SettingsApplicationInstallPermissionValidationModal.tsx
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "This application is not listed on the marketplace and has not been reviewed by Blenei. Use at your own risk."
@@ -34054,11 +34035,6 @@ msgstr "トルコ語"
 msgid "Turn into"
 msgstr "変換"
 
-#. js-lingui-id: rjkNOe
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Turn on for a workspace that reported broken links, merges or deletes. Gives the Admin role back its write access to messages and calendar events, without letting it see more of them."
-msgstr "壊れたリンク、マージ、または削除を報告したワークスペースでオンにします。管理者ロールがメッセージとカレンダーイベントへの書き込みアクセスを取り戻しますが、それらをさらに閲覧できるようにはなりません。"
-
 #. js-lingui-id: Njwcqh
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Turn on notifications"
@@ -34094,42 +34070,6 @@ msgstr "trueをfalseに、falseをtrueにします。"
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Turquoise"
 msgstr "ターコイズ"
-
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Blenei"
-msgstr "Blenei"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Blenei adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Blenei は、メールの送信先や会った人を追加し、手動でデータを入力しなくても最新の状態に保ちます。"
-
-#. js-lingui-id: UXtQTZ
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Blenei Cloud"
-msgstr "Blenei Cloud"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Blenei fields"
-msgstr "Blenei のフィールド"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Blenei fills each level with the best model that meets your requirements"
-msgstr "Twentyは、要件を満たす最適なモデルで各レベルを構成します"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Blenei team"
-msgstr "Blenei チーム"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Blenei works better with your team"
-msgstr "Blenei はチームで使うとさらに便利です"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -36505,7 +36445,7 @@ msgstr "個人の週間AI利用上限に達しました。ワークスペース�
 msgid "weeks"
 msgstr "週間"
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: AHbBch
 #: src/pages/auth/SignInUp.tsx
 msgid "Welcome to Blenei"
 msgstr "Twentyへようこそ"
@@ -36840,7 +36780,7 @@ msgstr "失敗します"
 msgid "Will get this email"
 msgstr "このメールを受信します"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: FWFo5r
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Windows can block {browserLabel} even when Blenei is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
 msgstr "Twentyが許可されていても、Windowsが{browserLabel}をブロックすることがあります。「通知」を開き、{settingsEntryLabel}をオンにして「通知を停止」をオフにします。その後、テストを送信します。"
@@ -37644,7 +37584,7 @@ msgstr "お使いのブラウザ"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "ブラウザがリクエストを閉じたか、アドレスバーにアイコンとして表示しました。そのアイコンをクリックして「許可」を選択し、続行してください。"
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: c0INSi
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your browser will ask to show notifications from Blenei. Choose Allow."
 msgstr "ブラウザにTwentyからの通知を表示するかどうかを尋ねるメッセージが表示されます。「許可」を選択してください。"
@@ -37858,7 +37798,7 @@ msgstr "サブスクリプションの設定が完了していません。"
 msgid "Your subscription status is: {statusLabel}"
 msgstr "サブスクリプションのステータス: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: tH0l9Z
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your system can block {browserLabel} even when Blenei is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
 msgstr "Twentyが許可されていても、システムが{browserLabel}をブロックすることがあります。システム設定で{browserLabel}の通知を許可してから、テストを送信してください。"

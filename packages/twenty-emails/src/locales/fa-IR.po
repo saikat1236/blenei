@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "کد پشتیبان استفاده شد"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "ایمیل Blenei"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "نشان‌واره Blenei"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr "ایمیل جدید را تأیید کنید"
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "{userName} عزیز،"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "توسعه‌دهندگان"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "غیرفعال"
@@ -117,11 +127,6 @@ msgstr "فعال"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "دسترسی کامل به پنل مدیریت: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "GitHub"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "سلام {userName}،"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "اگر Blenei برایتان مناسب است، همه‌چیز آماده است — نیازی به انجام کاری نیست. اگر مناسب نیست، می‌توانید تا آن زمان با یک کلیک لغو کنید و مبلغی از شما کسر نخواهد شد."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "اگر این شما نبودید، گذرواژه خود را تغییر دهید و در تنظیمات، پروفایل، احراز هویت دومرحله‌ای کدهای پشتیبان جدید ایجاد کنید."
@@ -162,11 +172,6 @@ msgstr "اگر این شما نبودید، گذرواژه خود را تغیی�
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "اگر این کار شما نبوده است، با مدیر فضای کاری خود تماس بگیرید و گذرواژه‌تان را تغییر دهید."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "اگر Blenei برایتان مناسب است، همه‌چیز آماده است — نیازی به انجام کاری نیست. اگر مناسب نیست، می‌توانید تا آن زمان با یک کلیک لغو کنید و مبلغی از شما کسر نخواهد شد."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "فعال‌سازی مجدد فضای کاری"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "راهنمای کاربر Blenei را بخوانید"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "بازنشانی"
@@ -268,11 +268,6 @@ msgstr "بازنشانی"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "گذرواژه خود را بازنشانی کنید 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "سان فرانسیسکو / پاریس"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "برای حفظ فضای کاری و هرآنچه ساخته‌اید، یک روش پرداخت اضافه کنید و یک طرح انتخاب کنید."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "ایمیل Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "نشان‌واره Blenei"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com، شرکت عام‌المنفعه"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "کد بازیابی احراز هویت دومرحله‌ای صادر شد"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "بازنشانی احراز هویت دومرحله‌ای"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "راهنمای کاربر"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "تأیید ایمیل"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "از مستندات توسعه‌دهندگان Blenei دیدن کنید"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "از مخزن GitHub مربوط به Blenei دیدن کنید"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "از وب‌سایت Blenei دیدن کنید"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "ما هزینه‌های غافلگیرکننده را دوست نداریم، پس این یک اطلاع‌رسانی دوستانه است."
@@ -405,11 +365,6 @@ msgstr "ما هزینه‌های غافلگیرکننده را دوست ندار
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "درخواستی برای تغییر نشانی ایمیل مرتبط با حساب Blenei شما دریافت کردیم. برای تأیید این تغییر، زیر را کلیک کنید."
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "وب‌سایت"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

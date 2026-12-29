@@ -74,6 +74,21 @@ msgid "Backup code used"
 msgstr "Korišćen je rezervni kod"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Blenei"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/components/BaseHead.tsx
+msgid "Blenei email"
+msgstr "Blenei imejl"
+
+#. js-lingui-explicit-id
+#: src/components/Logo.tsx
+msgid "Blenei logo"
+msgstr "Blenei logotip"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr "Potvrdite novu e-poštu"
@@ -99,11 +114,6 @@ msgid "Dear {userName},"
 msgstr "Poštovani {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Programeri"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "Onemogućeno"
@@ -117,11 +127,6 @@ msgstr "Omogućeno"
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Potpuni pristup administratorskom panelu: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "Githab"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -148,6 +153,11 @@ msgid "Hi {userName},"
 msgstr "Zdravo {userName},"
 
 #. js-lingui-explicit-id
+#: src/emails/billing-trial-converting.email.tsx
+msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
+msgstr "Ako vam Blenei odgovara, sve je spremno — ne morate ništa da radite. Ako ipak nije pravi izbor, možete otkazati jednim klikom pre tog datuma i nećete biti terećeni."
+
+#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-backup-codes-regenerated.email.tsx
 msgid "If this was not you, change your password and generate new backup codes under Settings, Profile, Two-factor authentication."
 msgstr "Ako ovo niste bili vi, promenite lozinku i generišite nove rezervne kodove u okviru Podešavanja, Profil, Dvofaktorska autentifikacija."
@@ -162,11 +172,6 @@ msgstr "Ako ovo niste bili vi, promenite lozinku i generišite nove rezervne kod
 #: src/emails/two-factor-authentication-reset.email.tsx
 msgid "If this was not you, contact your workspace administrator and change your password."
 msgstr "Ako to niste bili vi, obratite se administratoru svog radnog prostora i promenite lozinku."
-
-#. js-lingui-explicit-id
-#: src/emails/billing-trial-converting.email.tsx
-msgid "If Blenei is working for you, you're all set — there's nothing to do. If it's not the right fit, you can cancel in one click before then and you won't be charged."
-msgstr "Ako vam Blenei odgovara, sve je spremno — ne morate ništa da radite. Ako ipak nije pravi izbor, možete otkazati jednim klikom pre tog datuma i nećete biti terećeni."
 
 #. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
@@ -255,11 +260,6 @@ msgid "Reactivate workspace"
 msgstr "Ponovo aktivirajte radni prostor"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Blenei's user guide"
-msgstr "Pročitajte Blenei korisničko uputstvo"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Resetuj"
@@ -268,11 +268,6 @@ msgstr "Resetuj"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Resetujte vašu šifru 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "San Francisko / Pariz"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -336,21 +331,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Da biste zadržali svoj radni prostor i sve što ste napravili, dodajte način plaćanja i izaberite plan."
 
 #. js-lingui-explicit-id
-#: src/components/BaseHead.tsx
-msgid "Blenei email"
-msgstr "Blenei imejl"
-
-#. js-lingui-explicit-id
-#: src/components/Logo.tsx
-msgid "Blenei logo"
-msgstr "Blenei logotip"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Blenei.com, Public Benefit Corporation"
-msgstr "Blenei.com, javna korporacija"
-
-#. js-lingui-explicit-id
 #: src/emails/two-factor-authentication-recovery-code-issued.email.tsx
 msgid "Two-factor authentication recovery code issued"
 msgstr "Izdat je kôd za oporavak dvofaktorske autentifikacije"
@@ -366,11 +346,6 @@ msgid "Two-factor authentication reset"
 msgstr "Resetovanje dvofaktorske autentifikacije"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Korisničko uputstvo"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -382,21 +357,6 @@ msgid "Verify Email"
 msgstr "Potvrdite e-adresu"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's developer documentation"
-msgstr "Posetite Blenei dokumentaciju za programere"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's GitHub repository"
-msgstr "Posetite Blenei repozitorijum na GitHub-u"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Blenei's website"
-msgstr "Posetite Blenei vebsajt"
-
-#. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "Ne volimo neočekivane naplate, zato vam šaljemo prijateljsku najavu."
@@ -405,11 +365,6 @@ msgstr "Ne volimo neočekivane naplate, zato vam šaljemo prijateljsku najavu."
 #: src/emails/send-email-verification-link.email.tsx
 msgid "We received a request to change the email address associated with your Blenei account. Click below to confirm this change."
 msgstr "Primili smo zahtev za promenu imejl adrese povezane sa vašim Blenei nalogom. Kliknite ispod da biste potvrdili ovu promenu."
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "Vebsajt"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx

@@ -465,7 +465,7 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Một tập khách hàng được chọn thủ công"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: nj0y+X
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your Blenei trial ends"
 msgstr "Thông báo trước khi bản dùng thử Blenei của bạn kết thúc"
@@ -2675,6 +2675,11 @@ msgstr "Không tìm thấy mức giá thanh toán."
 msgid "Billing product not found."
 msgstr "Không tìm thấy sản phẩm thanh toán."
 
+#. js-lingui-id: xv7bTL
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
+msgid "Blenei's own permissions are set on the role itself"
+msgstr "Các quyền riêng của Blenei được thiết lập trên chính vai trò"
+
 #. js-lingui-id: IlqwEl
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -2793,7 +2798,7 @@ msgstr "Bị trả lại lúc"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Mang các công ty, liên hệ và thương vụ của bạn từ bất kỳ dữ liệu xuất CRM nào."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: QTump0
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into Blenei."
 msgstr "Đưa đội ngũ của bạn vào Blenei."
@@ -9348,7 +9353,7 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Bảng nối liên kết các liên kết tin nhắn của kênh với các thư mục tin nhắn"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: 8F/GGc
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on Blenei"
 msgstr "Tham gia vào đội ngũ của bạn trên Blenei"
@@ -12383,7 +12388,7 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Người tham gia"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: iv85FN
 #: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new Blenei customers."
 msgstr "Mã đối tác chỉ áp dụng cho khách hàng mới của Blenei."
@@ -15511,7 +15516,7 @@ msgstr "Các trường hệ thống không thể bị xóa"
 msgid "System fields cannot be updated"
 msgstr "Các trường hệ thống không thể được cập nhật"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: PFrhtE
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for Blenei to work and cannot be deleted."
 msgstr "Các chỉ mục hệ thống là bắt buộc để Blenei hoạt động và không thể bị xóa."
@@ -15943,6 +15948,11 @@ msgstr "Không thể cập nhật hồ sơ trợ lý trước khi workspace đư
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 msgid "The attachments are too large to send in one email."
 msgstr "Các tệp đính kèm quá lớn để gửi trong một email."
+
+#. js-lingui-id: kX9DZP
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
+msgid "The Blenei standard application cannot have a role application entry"
+msgstr "Ứng dụng tiêu chuẩn Blenei không thể có mục nhập ứng dụng vai trò"
 
 #. js-lingui-id: KHtcGn
 #: src/modules/calendar/calendar-event-creation-manager/exceptions/calendar-event-creation.exception.ts
@@ -16789,11 +16799,6 @@ msgstr "Bộ lọc trình kích hoạt sử dụng trường \"{fieldPath}\", tr
 msgid "The trigger refers to an object, a field or an event that does not exist. Set up the trigger again."
 msgstr "Trình kích hoạt tham chiếu đến một đối tượng, trường hoặc sự kiện không tồn tại. Hãy thiết lập lại trình kích hoạt."
 
-#. js-lingui-id: 0ZOyaF
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
-msgid "The Blenei standard application cannot have a role application entry"
-msgstr "Ứng dụng tiêu chuẩn Blenei không thể có mục nhập ứng dụng vai trò"
-
 #. js-lingui-id: J1prza
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-message-campaign-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -17030,7 +17035,7 @@ msgstr "Khóa API này chưa được gán vai trò."
 msgid "This app has no pending permissions to approve."
 msgstr "Ứng dụng này không có quyền nào đang chờ phê duyệt."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: tE1WAm
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
 msgid "This app requires a newer version of the Blenei server. Please upgrade your server or use a compatible app version."
@@ -17288,7 +17293,7 @@ msgstr "Tên miền này đã được đăng ký."
 msgid "This domain is already taken."
 msgstr "Tên miền này đã được sử dụng."
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: nmH2Q9
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by Blenei itself and cannot be a public domain."
 msgstr "Tên miền này được chính Blenei sử dụng và không thể là tên miền công khai."
@@ -18594,11 +18599,6 @@ msgstr "Lượt"
 msgctxt "fieldMetadata.label"
 msgid "Turns"
 msgstr "Lượt"
-
-#. js-lingui-id: gtHXbo
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
-msgid "Blenei's own permissions are set on the role itself"
-msgstr "Các quyền riêng của Blenei được thiết lập trên chính vai trò"
 
 #. js-lingui-id: T+yZIr
 #: src/engine/core-modules/two-factor-authentication/two-factor-authentication.exception.ts
@@ -19993,7 +19993,7 @@ msgstr "Không tìm thấy webhook."
 msgid "Wednesday"
 msgstr "Thứ Tư"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: rYDpiN
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to Blenei: Please Confirm Your Email"
 msgstr "Chào mừng đến với Blenei: Vui lòng xác nhận email của bạn"
@@ -21210,6 +21210,16 @@ msgstr "Tài khoản AWS SES của bạn vẫn đang ở chế độ sandbox, v�
 msgid "Your billing subscription is corrupted. Please contact support."
 msgstr "Gói đăng ký thanh toán của bạn bị lỗi. Vui lòng liên hệ hỗ trợ."
 
+#. js-lingui-id: ZCZpaR
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Blenei plan renews soon"
+msgstr "Gói Blenei của bạn sẽ gia hạn sớm"
+
+#. js-lingui-id: uUIwVe
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Blenei trial is ending soon"
+msgstr "Bản dùng thử Blenei của bạn sắp kết thúc"
+
 #. js-lingui-id: L8/bmN
 #: src/modules/emailing/utils/build-campaign-send-refusal-exception.util.ts
 msgid "Your daily limit is {limitValue, plural, one {# email} other {# emails}}, and this campaign would go over what's left today. Contact us to raise it."
@@ -21297,16 +21307,6 @@ msgstr "Phiên của bạn đã hết hạn. Hãy đăng nhập lại để bậ
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Thành viên trong nhóm của bạn phụ trách quản lý tài khoản công ty"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Blenei plan renews soon"
-msgstr "Gói Blenei của bạn sẽ gia hạn sớm"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Blenei trial is ending soon"
-msgstr "Bản dùng thử Blenei của bạn sắp kết thúc"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

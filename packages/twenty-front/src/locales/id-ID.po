@@ -2374,7 +2374,7 @@ msgstr "Akses ke {objectLabelPlural} diatur berdasarkan peran, bukan per rekaman
 msgid "Access to specific features"
 msgstr "Akses ke fitur tertentu"
 
-#. js-lingui-id: rkbqAv
+#. js-lingui-id: Dvz6q+
 #: src/modules/settings/mcp/utils/mcpSetup.ts
 msgid "Access your Blenei workspace through MCP"
 msgstr "Akses ruang kerja Blenei Anda melalui MCP"
@@ -2488,7 +2488,7 @@ msgstr "Tindakan untuk disetujui"
 msgid "Actions"
 msgstr "Tindakan"
 
-#. js-lingui-id: ZDUQB7
+#. js-lingui-id: lrSFBg
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Actions built into Blenei"
 msgstr "Tindakan bawaan Blenei"
@@ -2783,6 +2783,11 @@ msgstr "Tambahkan sebagai orang"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add BCC"
 msgstr "Tambahkan BCC"
+
+#. js-lingui-id: pU41wI
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Add Blenei as a Streamable HTTP extension in Goose."
+msgstr "Tambahkan Blenei sebagai ekstensi HTTP Streamable di Goose."
 
 #. js-lingui-id: 46YgRZ
 #: src/modules/advanced-text-editor/components/AdvancedTextEditorBlockHandleMenu.tsx
@@ -3180,37 +3185,37 @@ msgstr "Tambahkan tab"
 msgid "Add teammates"
 msgstr "Tambahkan rekan tim"
 
-#. js-lingui-id: FKGcEL
+#. js-lingui-id: Cru/VN
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server as a remote context server in Zed."
 msgstr "Tambahkan server MCP Blenei sebagai server konteks jarak jauh di Zed."
 
-#. js-lingui-id: iA2nHX
+#. js-lingui-id: NJkvcM
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server from Augment Code settings."
 msgstr "Tambahkan server MCP Blenei dari pengaturan Augment Code."
 
-#. js-lingui-id: l+NzAk
+#. js-lingui-id: Z6Wofz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server from Raycast's MCP commands or settings."
 msgstr "Tambahkan server MCP Blenei dari perintah atau pengaturan MCP Raycast."
 
-#. js-lingui-id: j6G/yI
+#. js-lingui-id: 0ZfVA9
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server in Gemini CLI settings."
 msgstr "Tambahkan server MCP Blenei di pengaturan Gemini CLI."
 
-#. js-lingui-id: /OyhlM
+#. js-lingui-id: JRUJfR
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server to your LibreChat configuration file."
 msgstr "Tambahkan server MCP Blenei ke file konfigurasi LibreChat Anda."
 
-#. js-lingui-id: K0DXoj
+#. js-lingui-id: PFp09C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei remote server with LM Studio's install link."
 msgstr "Tambahkan server jarak jauh Blenei dengan tautan instalasi LM Studio."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 3AUfUO
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Add these records at your DNS provider. Blenei checks them automatically."
 msgstr "Tambahkan rekaman ini di penyedia DNS Anda. Blenei memeriksanya secara otomatis."
@@ -3246,11 +3251,6 @@ msgstr "Tambahkan topik"
 #: src/modules/object-core/agents/components/CoreAgentTriggersSection.tsx
 msgid "Add trigger"
 msgstr "Tambahkan pemicu"
-
-#. js-lingui-id: 4D/zWv
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add Blenei as a Streamable HTTP extension in Goose."
-msgstr "Tambahkan Blenei sebagai ekstensi HTTP Streamable di Goose."
 
 #. js-lingui-id: XnwceV
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationRedirectURIsInput.tsx
@@ -3415,11 +3415,6 @@ msgstr "Administrator"
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 msgid "Admin & Member"
 msgstr "Admin & Anggota"
-
-#. js-lingui-id: ZHWySn
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Admin channel write access"
-msgstr "Akses tulis kanal Admin"
 
 #. js-lingui-id: SsHJsm
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
@@ -4800,7 +4795,7 @@ msgstr "variabel aplikasi"
 msgid "Applications"
 msgstr "Aplikasi"
 
-#. js-lingui-id: q7rlQw
+#. js-lingui-id: 4z5O0U
 #: src/pages/settings/applications/tabs/SettingsApplicationsAvailableTab.tsx
 msgid "Applications below have not been reviewed by Blenei. Use at your own risk."
 msgstr "Aplikasi di bawah ini belum ditinjau oleh Blenei. Gunakan dengan risiko Anda sendiri."
@@ -5626,7 +5621,7 @@ msgstr "Buat rekaman Orang secara otomatis saat menerima atau mengirim email"
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Instal aplikasi ini secara otomatis di setiap ruang kerja yang baru dibuat"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: L2797M
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
 msgid "Automatically selected by Blenei for this mode."
 msgstr "Dipilih secara otomatis oleh Blenei untuk mode ini."
@@ -5981,7 +5976,7 @@ msgstr "Interval penagihan"
 msgid "Billing period"
 msgstr "Periode penagihan"
 
-#. js-lingui-id: xF/NXI
+#. js-lingui-id: KBNAIK
 #: src/modules/settings/billing/hooks/useBillingPortalSession.ts
 msgid "Billing portal session error. Please retry or contact Blenei team"
 msgstr "Kesalahan sesi portal penagihan. Silakan coba lagi atau hubungi tim Blenei"
@@ -5990,6 +5985,42 @@ msgstr "Kesalahan sesi portal penagihan. Silakan coba lagi atau hubungi tim Blen
 #: src/modules/settings/billing/hooks/useBillingSubscriptionChangeWording.ts
 msgid "Billing stays {upcomingIntervalAdjective}. To switch to {selectedIntervalAdjective} billing, confirm this change first, then switch the billing interval as a second step."
 msgstr "Penagihan tetap {upcomingIntervalAdjective}. Untuk beralih ke penagihan {selectedIntervalAdjective}, konfirmasikan perubahan ini terlebih dahulu, lalu ubah interval penagihan sebagai langkah kedua."
+
+#. js-lingui-id: 4bS+gy
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Blenei"
+msgstr "Blenei"
+
+#. js-lingui-id: DqJW6T
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Blenei adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Blenei menambahkan orang yang Anda kirimi email dan temui, serta menjaga informasi mereka tetap terbaru tanpa entri data manual."
+
+#. js-lingui-id: v6kXaw
+#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
+msgid "Blenei Cloud"
+msgstr "Blenei Cloud"
+
+#. js-lingui-id: 0FhQED
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Blenei fields"
+msgstr "Bidang Blenei"
+
+#. js-lingui-id: Sa8B9T
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Blenei fills each level with the best model that meets your requirements"
+msgstr "Blenei mengisi setiap tingkat dengan model terbaik yang memenuhi kebutuhan Anda"
+
+#. js-lingui-id: Xr6CsO
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Blenei team"
+msgstr "Tim Blenei"
+
+#. js-lingui-id: lFdj55
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Blenei works better with your team"
+msgstr "Blenei bekerja lebih baik bersama tim Anda"
 
 #. js-lingui-id: 8kIU+G
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -6170,11 +6201,6 @@ msgstr "Perunggu"
 msgid "Brown"
 msgstr "Cokelat"
 
-#. js-lingui-id: hKAV/O
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Browse partners"
-msgstr "Telusuri mitra"
-
 #. js-lingui-id: GliY5Z
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "Browse the marketplace"
@@ -6316,11 +6342,6 @@ msgstr "oleh {author}"
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "by {trimmedAuthor}"
 msgstr "oleh {trimmedAuthor}"
-
-#. js-lingui-id: gynnGv
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Blenei, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Dengan menggunakan Blenei, Anda menyetujui <0>Ketentuan Layanan</0> dan <1>Kebijakan Privasi</1>."
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7022,7 +7043,7 @@ msgstr "Log perubahan"
 msgid "Changes"
 msgstr "Perubahan"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: oQrruR
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
 msgid "Changes saved. Reload open Blenei tabs to apply the updated permissions. Reloading ends active calls and recordings."
 msgstr "Perubahan disimpan. Muat ulang tab Blenei yang terbuka untuk menerapkan izin yang diperbarui. Memuat ulang akan mengakhiri panggilan dan rekaman aktif."
@@ -7214,7 +7235,7 @@ msgstr "kotak centang"
 msgid "Checked only when the record this rule belongs to is saved. Editing the related record does not check it again."
 msgstr "Diperiksa hanya saat rekaman yang memiliki aturan ini disimpan. Mengedit rekaman terkait tidak akan memeriksanya lagi."
 
-#. js-lingui-id: SxwQE8
+#. js-lingui-id: r6+PS/
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 msgid "Checkout session error. Please retry or contact Blenei team"
@@ -7369,6 +7390,11 @@ msgstr "Pilih format yang digunakan untuk menampilkan nilai tanggal"
 msgid "Choose values"
 msgstr "Pilih nilai-nilai"
 
+#. js-lingui-id: TYcSIW
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
+msgid "Choose what Blenei can access to support you and improve the product."
+msgstr "Pilih data yang dapat diakses Blenei untuk mendukung Anda dan meningkatkan produk."
+
 #. js-lingui-id: CiPJbh
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click a link"
@@ -7383,11 +7409,6 @@ msgstr "Pilih yang terjadi saat Anda mengeklik nomor telepon"
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click an email"
 msgstr "Pilih yang terjadi saat Anda mengeklik email"
-
-#. js-lingui-id: XDg9PA
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Choose what Blenei can access to support you and improve the product."
-msgstr "Pilih data yang dapat diakses Blenei untuk mendukung Anda dan meningkatkan produk."
 
 #. js-lingui-id: Fi1ujk
 #: src/pages/settings/ai/components/SettingsAiBehaviorSection.tsx
@@ -8307,6 +8328,16 @@ msgstr "Konfigurasikan pencarian"
 msgid "Configure SMTP settings to send emails from your account."
 msgstr "Konfigurasikan pengaturan SMTP untuk mengirim email dari akun Anda."
 
+#. js-lingui-id: T9Is2B
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the Blenei MCP server manually in Cascade."
+msgstr "Konfigurasikan server MCP Blenei secara manual di Cascade."
+
+#. js-lingui-id: D1sboj
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the Blenei MCP server manually in Cline."
+msgstr "Konfigurasikan server MCP Blenei secara manual di Cline."
+
 #. js-lingui-id: CcCy4C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote MCP server through Warp's agent settings."
@@ -8316,16 +8347,6 @@ msgstr "Konfigurasikan server MCP jarak jauh melalui pengaturan agen Warp."
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote server in Amazon Q Developer's MCP settings."
 msgstr "Konfigurasikan server jarak jauh di pengaturan MCP Amazon Q Developer."
-
-#. js-lingui-id: g1/8jH
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Blenei MCP server manually in Cascade."
-msgstr "Konfigurasikan server MCP Blenei secara manual di Cascade."
-
-#. js-lingui-id: XiyvRh
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Blenei MCP server manually in Cline."
-msgstr "Konfigurasikan server MCP Blenei secara manual di Cline."
 
 #. js-lingui-id: qA9AGQ
 #: src/modules/settings/domains/components/SettingsDomainRecords.tsx
@@ -9303,7 +9324,7 @@ msgstr "Hitung semua"
 msgid "Count by"
 msgstr "Hitung berdasarkan"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: pc5IOM
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
 msgid "Count clicks by routing campaign links through Blenei before the original page."
 msgstr "Hitung klik dengan merutekan tautan kampanye melalui Blenei sebelum halaman asli."
@@ -13608,7 +13629,7 @@ msgstr "Kesalahan saat membatalkan penggantian interval."
 msgid "Error while cancelling plan switching."
 msgstr "Kesalahan saat membatalkan penggantian paket."
 
-#. js-lingui-id: QmR+2U
+#. js-lingui-id: DE1hIS
 #: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
 msgid "Error while ending trial period. Please contact Blenei team."
 msgstr "Kesalahan saat mengakhiri masa percobaan. Silakan hubungi tim Blenei."
@@ -13763,6 +13784,49 @@ msgstr "setiap {stepNumStr} bulan"
 msgid "every {stepNumStr} months, between {startMonth} and {endMonth}"
 msgstr "setiap {stepNumStr} bulan, antara {startMonth} dan {endMonth}"
 
+#. js-lingui-id: MJjHQQ
+#: src/modules/applications/utils/getStandardApplicationReadme.ts
+msgid ""
+"Every Blenei workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"\n"
+"## ✨ What you get\n"
+"\n"
+"- **People & Companies**: your contacts and the accounts they belong to\n"
+"- **Opportunities**: your sales pipeline, stage by stage\n"
+"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
+"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
+"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
+"\n"
+"## 📌 Good to know\n"
+"\n"
+"- Installed on every workspace and maintained by Blenei\n"
+"- Cannot be uninstalled: the rest of the workspace is built on it\n"
+"- Your own objects, fields and layouts live in the **Custom** app\n"
+"\n"
+"## 💳 Billing\n"
+"\n"
+"**Free**: no credits, no metering."
+msgstr ""
+"Setiap ruang kerja Blenei dimulai dengan aplikasi ini. Aplikasi ini menentukan bentuk CRM Anda: objek inti, cara objek tersebut saling berhubungan, serta tampilan dan halaman rekaman yang digunakan tim Anda. Aplikasi Marketplace, agen AI, dan penyesuaian Anda sendiri semuanya dibangun di atasnya.\n"
+"\n"
+"## ✨ Yang Anda dapatkan\n"
+"\n"
+"- **Orang & Perusahaan**: kontak Anda dan akun yang terkait dengannya\n"
+"- **Peluang**: pipeline penjualan Anda, tahap demi tahap\n"
+"- **Catatan & Tugas**: aktivitas dan tindak lanjut yang dilampirkan ke rekaman apa pun\n"
+"- **Email & acara Kalender**: disinkronkan dari akun terhubung Anda dan ditautkan ke rekaman yang tepat\n"
+"- **Alur Kerja & Dasbor**: otomatisasi dan pelaporan berdasarkan data Anda\n"
+"\n"
+"## 📌 Perlu diketahui\n"
+"\n"
+"- Diinstal di setiap ruang kerja dan dikelola oleh Blenei\n"
+"- Tidak dapat dihapus: bagian lain dari ruang kerja dibangun di atasnya\n"
+"- Objek, bidang, dan tata letak Anda sendiri berada di aplikasi **Kustom**\n"
+"\n"
+"## 💳 Penagihan\n"
+"\n"
+"**Gratis**: tanpa kredit, tanpa pengukuran."
+
 #. js-lingui-id: AdpwiL
 #: src/modules/settings/roles/role-permissions/inbox-channels/components/SettingsRolePermissionsInboxChannelsSection.tsx
 msgid "Every channel, including the ones created later"
@@ -13815,49 +13879,6 @@ msgstr "Setiap penyedia yang menangani data Anda"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "Setiap objek reguler mengikuti akses semua objek. Objek lanjutan memiliki aksesnya sendiri, yang ditampilkan dengan filter."
 
-#. js-lingui-id: SpXUci
-#: src/modules/applications/utils/getStandardApplicationReadme.ts
-msgid ""
-"Every Blenei workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
-"\n"
-"## ✨ What you get\n"
-"\n"
-"- **People & Companies**: your contacts and the accounts they belong to\n"
-"- **Opportunities**: your sales pipeline, stage by stage\n"
-"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
-"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
-"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
-"\n"
-"## 📌 Good to know\n"
-"\n"
-"- Installed on every workspace and maintained by Blenei\n"
-"- Cannot be uninstalled: the rest of the workspace is built on it\n"
-"- Your own objects, fields and layouts live in the **Custom** app\n"
-"\n"
-"## 💳 Billing\n"
-"\n"
-"**Free**: no credits, no metering."
-msgstr ""
-"Setiap ruang kerja Blenei dimulai dengan aplikasi ini. Aplikasi ini menentukan bentuk CRM Anda: objek inti, cara objek tersebut saling berhubungan, serta tampilan dan halaman rekaman yang digunakan tim Anda. Aplikasi Marketplace, agen AI, dan penyesuaian Anda sendiri semuanya dibangun di atasnya.\n"
-"\n"
-"## ✨ Yang Anda dapatkan\n"
-"\n"
-"- **Orang & Perusahaan**: kontak Anda dan akun yang terkait dengannya\n"
-"- **Peluang**: pipeline penjualan Anda, tahap demi tahap\n"
-"- **Catatan & Tugas**: aktivitas dan tindak lanjut yang dilampirkan ke rekaman apa pun\n"
-"- **Email & acara Kalender**: disinkronkan dari akun terhubung Anda dan ditautkan ke rekaman yang tepat\n"
-"- **Alur Kerja & Dasbor**: otomatisasi dan pelaporan berdasarkan data Anda\n"
-"\n"
-"## 📌 Perlu diketahui\n"
-"\n"
-"- Diinstal di setiap ruang kerja dan dikelola oleh Blenei\n"
-"- Tidak dapat dihapus: bagian lain dari ruang kerja dibangun di atasnya\n"
-"- Objek, bidang, dan tata letak Anda sendiri berada di aplikasi **Kustom**\n"
-"\n"
-"## 💳 Penagihan\n"
-"\n"
-"**Gratis**: tanpa kredit, tanpa pengukuran."
-
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemVisibilityOption.ts
@@ -13886,7 +13907,7 @@ msgstr "Semua orang yang memiliki akses ke {objectLabelPlural}"
 msgid "Everything"
 msgstr "Semuanya"
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: vSuiKo
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -15511,11 +15532,6 @@ msgstr "Impor Folder/Label"
 msgid "Folders"
 msgstr "Folder"
 
-#. js-lingui-id: I7Exsw
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Follow us on X"
-msgstr "Ikuti kami di X"
-
 #. js-lingui-id: 2LsdFn
 #: src/pages/settings/developers/components/SettingsDevelopersLogsSection.tsx
 msgid "Follow what happens in your workspace: record changes, app logs, webhook calls, security events and usage."
@@ -16078,7 +16094,7 @@ msgstr "Dapatkan Organisasi"
 msgid "Get Organization Key"
 msgstr "Dapatkan Kunci Organisasi"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: 2ZQOhd
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
 msgid "Get push notifications on this device when you are not looking at Blenei"
 msgstr "Dapatkan notifikasi push di perangkat ini saat Anda tidak sedang melihat Blenei"
@@ -16615,7 +16631,7 @@ msgstr "Ibrani"
 msgid "Help center"
 msgstr "Pusat bantuan"
 
-#. js-lingui-id: GY8MUv
+#. js-lingui-id: gE42T0
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Help improve Blenei"
 msgstr "Bantu meningkatkan Blenei"
@@ -16754,11 +16770,6 @@ msgstr "Tinggi"
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
 msgid "Highlighted quotation"
 msgstr "Kutipan yang disorot"
-
-#. js-lingui-id: 1ETc0T
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Hire a partner to help you implement and customize Blenei."
-msgstr "Pekerjakan mitra untuk membantu Anda menerapkan dan menyesuaikan Blenei."
 
 #. js-lingui-id: i0qMbr
 #: src/modules/ai-chat/instance/components/AiChatNewThreadPageActions.tsx
@@ -17281,7 +17292,7 @@ msgstr "Impor hanya folder/label yang dipilih"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Impor atau tambahkan konfigurasi MCP dari pengaturan JetBrains."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: Do52Bu
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
 msgid "Import the attached files into Blenei. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
 msgstr "Impor file terlampir ke Blenei. Tentukan catatan yang dikandungnya dan bentuk ruang kerja berdasarkan catatan tersebut — objek, bidang, tampilan, dan catatan itu sendiri."
@@ -17427,7 +17438,7 @@ msgstr "Termasuk per kursi"
 msgid "Includes"
 msgstr "Termasuk"
 
-#. js-lingui-id: P3i91M
+#. js-lingui-id: fH8DVv
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Including actions Blenei adds later"
 msgstr "Termasuk tindakan yang ditambahkan Blenei nanti"
@@ -17443,7 +17454,7 @@ msgstr "Termasuk aplikasi yang diinstal nanti"
 msgid "Including ones added later"
 msgstr "Termasuk yang ditambahkan nanti"
 
-#. js-lingui-id: cbRSoL
+#. js-lingui-id: QC3/f+
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Including pages Blenei adds later"
 msgstr "Termasuk halaman yang ditambahkan Blenei nanti"
@@ -18437,11 +18448,6 @@ msgstr "john.doe@example.com"
 msgid "Join {workspaceName} team"
 msgstr "Bergabung dengan tim {workspaceName}"
 
-#. js-lingui-id: 31TuIx
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Join our Discord"
-msgstr "Bergabung dengan Discord kami"
-
 #. js-lingui-id: cIo6Vk
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
 msgid "Join the community"
@@ -18481,6 +18487,12 @@ msgstr "Kanban"
 msgid "Kanban widget"
 msgstr "Widget Kanban"
 
+#. js-lingui-id: g1vGV0
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Blenei"
+msgstr "Tetap gunakan Blenei"
+
 #. js-lingui-id: LHkoee
 #: src/modules/side-panel/pages/workflow/step/settings/components/SidePanelWorkflowStepSettingsContent.tsx
 msgid "Keep executing the next nodes even if this one fails"
@@ -18506,12 +18518,6 @@ msgstr "Tetap lacak pembukaan email saya"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Tetap lacak pembukaan dan klik email saya"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Blenei"
-msgstr "Tetap gunakan Blenei"
 
 #. js-lingui-id: PIXdFZ
 #: src/modules/settings-form-ai/components/SettingsFormAiKeptFieldEdit.tsx
@@ -19922,7 +19928,7 @@ msgstr "Terendah terlebih dahulu"
 msgid "M"
 msgstr "jt"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: q9JqPc
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "macOS can block notifications even when {browserLabel} allows Blenei. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
 msgstr "macOS dapat memblokir notifikasi bahkan saat {browserLabel} mengizinkan Blenei. Buka Notifikasi, pilih {settingsEntryLabel}, lalu aktifkan Izinkan notifikasi. Jika Fokus aktif, nonaktifkan. Kemudian kirim uji."
@@ -20741,7 +20747,7 @@ msgstr "Model diperlukan"
 msgid "Model tier · switches to an allowed model"
 msgstr "Tingkat model · beralih ke model yang diizinkan"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: G5rj2K
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Model used when you chat with Blenei"
 msgstr "Model yang digunakan saat Anda mengobrol dengan Blenei"
@@ -21408,7 +21414,7 @@ msgstr "Tidak pernah membuat {assistantName} tidak ikut serta. Hanya saat disebu
 msgid "Never shown at sign-in. Members use the workspace URL."
 msgstr "Tidak pernah ditampilkan saat masuk. Anggota menggunakan URL ruang kerja."
 
-#. js-lingui-id: 3JnA+j
+#. js-lingui-id: rcVQbU
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Never, by Blenei or providers"
 msgstr "Tidak pernah, oleh Blenei atau penyedia"
@@ -23647,7 +23653,7 @@ msgstr "Satu bagian tanggal sebagai angka, dalam UTC: YEAR, QUARTER, MONTH, WEEK
 msgid "One per run"
 msgstr "Satu per eksekusi"
 
-#. js-lingui-id: 1WZTTl
+#. js-lingui-id: 7A9e05
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "One subscription provides one Organization key that powers one production instance and one potential staging or test instance. To run a staging or test environment, install Blenei on a second server, activate it with this same Organization key, then register that server as a development instance. Development instances unlock premium features without extra billing and do not count toward your production seats."
 msgstr "Satu langganan menyediakan satu kunci Organisasi yang mengaktifkan satu instans produksi dan satu instans staging atau pengujian potensial. Untuk menjalankan lingkungan staging atau pengujian, instal Blenei di server kedua, aktifkan dengan kunci Organisasi yang sama, lalu daftarkan server tersebut sebagai instans pengembangan. Instans pengembangan membuka fitur premium tanpa penagihan tambahan dan tidak dihitung dalam jumlah kursi produksi Anda."
@@ -23723,7 +23729,7 @@ msgstr "Aktifkan hanya untuk langkah yang aman dijalankan dua kali: percobaan ya
 msgid "Only for a formula that reads its own record"
 msgstr "Hanya untuk formula yang membaca rekamannya sendiri"
 
-#. js-lingui-id: KsHGCA
+#. js-lingui-id: OiCi4Z
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "Only if a Blenei partner referred you. Once applied, it can't be changed."
 msgstr "Hanya jika Anda dirujuk oleh mitra Blenei. Setelah diterapkan, kode ini tidak dapat diubah."
@@ -23862,12 +23868,17 @@ msgstr "Buka preferensi aplikasi"
 msgid "Open as link"
 msgstr "Buka sebagai tautan"
 
+#. js-lingui-id: oSPIy0
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Open Blenei's official ChatGPT integration for your workspace."
+msgstr "Buka integrasi ChatGPT resmi Blenei untuk ruang kerja Anda."
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
 msgstr "Buka obrolan"
 
-#. js-lingui-id: n0vVgf
+#. js-lingui-id: SgOmS8
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Claude with the Blenei connector name and MCP URL prefilled."
 msgstr "Buka Claude dengan nama konektor Blenei dan URL MCP yang telah diisi otomatis."
@@ -23882,7 +23893,7 @@ msgstr "Buka menu kolom"
 msgid "Open conversation"
 msgstr "Buka percakapan"
 
-#. js-lingui-id: +n2jpB
+#. js-lingui-id: tUTVnC
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Cursor's MCP installer with the Blenei remote server config."
 msgstr "Buka penginstal MCP Cursor dengan konfigurasi server jarak jauh Blenei."
@@ -23971,7 +23982,7 @@ msgstr "Buka rekaman di"
 msgid "Open records on a dedicated page"
 msgstr "Buka rekaman di halaman khusus"
 
-#. js-lingui-id: q170S2
+#. js-lingui-id: roM0dC
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Replit with the Blenei remote server config."
 msgstr "Buka Replit dengan konfigurasi server jarak jauh Blenei."
@@ -24005,11 +24016,6 @@ msgstr "Buka panel samping"
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Open system settings"
 msgstr "Buka pengaturan sistem"
-
-#. js-lingui-id: sBd/cl
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Blenei's official ChatGPT integration for your workspace."
-msgstr "Buka integrasi ChatGPT resmi Blenei untuk ruang kerja Anda."
 
 #. js-lingui-id: tirDue
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -24599,7 +24605,7 @@ msgstr "Tata letak halaman"
 msgid "Page name"
 msgstr "Nama halaman"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: moJsgp
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | Blenei"
 msgstr "Halaman Tidak Ditemukan | Blenei"
@@ -25636,11 +25642,6 @@ msgstr "Prioritas: {0}"
 msgid "Privacy"
 msgstr "Privasi"
 
-#. js-lingui-id: LcET2C
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "Privacy Policy"
-msgstr "Kebijakan Privasi"
-
 #. js-lingui-id: zwBp5t
 #: src/modules/object-core/workflows/constants/CoreWorkflowVisibilityOptions.ts
 #: src/modules/settings/unsubscribe-topics/components/SettingsWorkspaceUnsubscribeTopicSection.tsx
@@ -26122,11 +26123,6 @@ msgstr "Baca dan balas di semua saluran"
 #: src/modules/marketplace/utils/getRecordAccessLabel.ts
 msgid "Read and write {target}"
 msgstr "Baca dan tulis {target}"
-
-#. js-lingui-id: 549d7o
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Read changelog"
-msgstr "Baca changelog"
 
 #. js-lingui-id: ibPuCP
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
@@ -26692,7 +26688,7 @@ msgstr "Daftarkan server MCP eksternal di pengaturan Developers dan sediakan ala
 msgid "Registered as a development instance. This instance will not be billed."
 msgstr "Terdaftar sebagai instans pengembangan. Instans ini tidak akan ditagih."
 
-#. js-lingui-id: 5k0oOn
+#. js-lingui-id: R0R+Xh
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "Registered with Blenei as the official {appName}"
 msgstr "Terdaftar di Blenei sebagai {appName} resmi"
@@ -27690,7 +27686,7 @@ msgstr "Tinjau akses mikrofon atau kamera tambahan yang diminta oleh aplikasi in
 msgid "Review media access"
 msgstr "Tinjau akses media"
 
-#. js-lingui-id: s/7KnM
+#. js-lingui-id: YzmeC7
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalApplicationDetails.tsx
 msgid "Reviewed by Blenei"
 msgstr "Ditinjau oleh Blenei"
@@ -29885,7 +29881,7 @@ msgstr "item menu pengaturan"
 msgid "Settings pages"
 msgstr "Halaman pengaturan"
 
-#. js-lingui-id: 7mQ9FM
+#. js-lingui-id: pGgM+4
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Settings pages built into Blenei"
 msgstr "Halaman pengaturan bawaan Blenei"
@@ -29944,7 +29940,7 @@ msgstr "Bagikan"
 msgid "Share record"
 msgstr "Bagikan catatan"
 
-#. js-lingui-id: S1jlER
+#. js-lingui-id: nzU7b5
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Share session replays and AI conversations to help us improve Blenei"
 msgstr "Bagikan rekaman ulang sesi dan percakapan AI untuk membantu kami meningkatkan Blenei"
@@ -30013,7 +30009,7 @@ msgstr "Membagikan catatan"
 msgid "Sharing settings could not be loaded."
 msgstr "Pengaturan berbagi tidak dapat dimuat."
 
-#. js-lingui-id: K8Q+iX
+#. js-lingui-id: vRCep2
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Blenei"
 msgstr "Berbagi dengan Blenei"
@@ -30748,11 +30744,6 @@ msgstr "Pengurutan"
 msgid "Source"
 msgstr "Sumber"
 
-#. js-lingui-id: joolK7
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Source code"
-msgstr "Kode sumber"
-
 #. js-lingui-id: 5f1fxa
 #: src/pages/settings/accounts/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Source Email Address"
@@ -31086,11 +31077,6 @@ msgstr "Status"
 msgid "Statuses"
 msgstr "Status"
 
-#. js-lingui-id: oCQwvS
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Stay up to date with product news and community updates."
-msgstr "Tetap ikuti berita produk dan pembaruan komunitas terbaru."
-
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
 msgid "Step filter group options"
@@ -31360,7 +31346,7 @@ msgstr "Langganan"
 msgid "Subscription activated."
 msgstr "Langganan diaktifkan."
 
-#. js-lingui-id: 0okvpx
+#. js-lingui-id: XPPEDr
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
@@ -31947,11 +31933,6 @@ msgstr "Ketentuan"
 msgid "Terms / Privacy"
 msgstr "Ketentuan / Privasi"
 
-#. js-lingui-id: xowcRf
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "Terms of Service"
-msgstr "Ketentuan Layanan"
-
 #. js-lingui-id: NnH3pK
 #: src/modules/object-core/agents/components/CoreAgentFormContent.tsx
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionCodeEditorTab.tsx
@@ -32126,7 +32107,7 @@ msgstr "Rata-rata bidang angka pada rekaman terkait, atau pada rekaman yang sesu
 msgid "The AWS region for Bedrock"
 msgstr "Wilayah AWS untuk Bedrock"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: ujn0wK
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
 msgid "The base data model every Blenei workspace runs on."
 msgstr "Model data dasar yang digunakan oleh setiap ruang kerja Blenei."
@@ -32156,7 +32137,7 @@ msgstr "Rekaman panggilan sedang diproses…"
 msgid "The code lets {memberName} sign in to this workspace once without their authenticator app. Using it removes their current authenticator and signs them out of their other sessions here. They will be notified by email."
 msgstr "Kode ini memungkinkan {memberName} masuk ke ruang kerja ini sekali tanpa aplikasi autentikator mereka. Menggunakannya akan menghapus autentikator mereka saat ini dan mengeluarkan mereka dari sesi lain mereka di sini. Mereka akan diberi tahu melalui email."
 
-#. js-lingui-id: G3XY+D
+#. js-lingui-id: MsbAoI
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "The code of the Blenei partner who referred you"
 msgstr "Kode mitra Blenei yang merujuk Anda"
@@ -32409,8 +32390,8 @@ msgstr "Halaman yang Anda cari sudah tidak ada atau memang tidak pernah ada. Mar
 
 #. js-lingui-id: Ya1wb4
 #: src/pages/settings/legal/SettingsLegalDpaNew.tsx
-msgid "The PDF is pre-signed by Blenei and executed with your legal entity and authorized signatory."
-msgstr "PDF telah ditandatangani terlebih dahulu oleh Blenei dan dilaksanakan dengan badan hukum serta penandatangan resmi Anda."
+msgid "The PDF is pre-signed by Twenty and executed with your legal entity and authorized signatory."
+msgstr ""
 
 #. js-lingui-id: cXfCXQ
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
@@ -32794,7 +32775,7 @@ msgstr "Agen ini hanya berjalan saat dipanggil oleh alur kerja, aplikasi, atau A
 msgid "This agent shares its role with other members or agents. Change its permissions in Settings > Roles."
 msgstr "Agen ini berbagi peran dengan anggota atau agen lain. Ubah izinnya di Pengaturan > Peran."
 
-#. js-lingui-id: Debhph
+#. js-lingui-id: f1iXQq
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "This app calls itself {appName}, but Blenei could not confirm it is. Only continue if you started this connection from {appName}."
 msgstr "Aplikasi ini menyebut dirinya {appName}, tetapi Blenei tidak dapat mengonfirmasi bahwa itu benar. Lanjutkan hanya jika Anda memulai koneksi ini dari {appName}."
@@ -32840,7 +32821,7 @@ msgstr "Aplikasi ini telah diklaim oleh sebuah workspace."
 msgid "This application has already been claimed."
 msgstr "Aplikasi ini telah diklaim."
 
-#. js-lingui-id: Q030S0
+#. js-lingui-id: wUyvg4
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalApplicationDetails.tsx
 msgid "This application has not been reviewed by Blenei."
 msgstr "Aplikasi ini belum ditinjau oleh Blenei."
@@ -32855,7 +32836,7 @@ msgstr "Aplikasi ini tidak tersedia di marketplace. Aplikasi mungkin telah dihap
 msgid "This application is not installed on this workspace. It may have been uninstalled or the link is incorrect."
 msgstr "Aplikasi ini tidak terinstal di ruang kerja ini. Aplikasi mungkin telah dihapus instalasinya atau tautannya salah."
 
-#. js-lingui-id: +EhakQ
+#. js-lingui-id: dnXwaV
 #: src/modules/marketplace/components/SettingsApplicationInstallPermissionValidationModal.tsx
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "This application is not listed on the marketplace and has not been reviewed by Blenei. Use at your own risk."
@@ -34056,11 +34037,6 @@ msgstr "Turki"
 msgid "Turn into"
 msgstr "Ubah menjadi"
 
-#. js-lingui-id: rjkNOe
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Turn on for a workspace that reported broken links, merges or deletes. Gives the Admin role back its write access to messages and calendar events, without letting it see more of them."
-msgstr "Aktifkan untuk ruang kerja yang melaporkan tautan rusak, penggabungan, atau penghapusan. Mengembalikan akses tulis peran Admin ke pesan dan peristiwa kalender, tanpa membiarkannya melihat lebih banyak dari itu."
-
 #. js-lingui-id: Njwcqh
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Turn on notifications"
@@ -34096,42 +34072,6 @@ msgstr "Mengubah benar menjadi salah dan salah menjadi benar."
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Turquoise"
 msgstr "Pirus"
-
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Blenei"
-msgstr "Blenei"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Blenei adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Blenei menambahkan orang yang Anda kirimi email dan temui, serta menjaga informasi mereka tetap terbaru tanpa entri data manual."
-
-#. js-lingui-id: UXtQTZ
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Blenei Cloud"
-msgstr "Blenei Cloud"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Blenei fields"
-msgstr "Bidang Blenei"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Blenei fills each level with the best model that meets your requirements"
-msgstr "Blenei mengisi setiap tingkat dengan model terbaik yang memenuhi kebutuhan Anda"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Blenei team"
-msgstr "Tim Blenei"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Blenei works better with your team"
-msgstr "Blenei bekerja lebih baik bersama tim Anda"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -36507,7 +36447,7 @@ msgstr "Penggunaan AI pribadi mingguan telah mencapai batas. Kini menggunakan kr
 msgid "weeks"
 msgstr "minggu"
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: AHbBch
 #: src/pages/auth/SignInUp.tsx
 msgid "Welcome to Blenei"
 msgstr "Selamat datang di Blenei"
@@ -36842,7 +36782,7 @@ msgstr "Akan gagal"
 msgid "Will get this email"
 msgstr "Akan menerima email ini"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: FWFo5r
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Windows can block {browserLabel} even when Blenei is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
 msgstr "Windows dapat memblokir {browserLabel} bahkan saat Blenei diizinkan. Buka Notifikasi, aktifkan {settingsEntryLabel}, dan matikan Jangan ganggu. Lalu kirim notifikasi uji."
@@ -37646,7 +37586,7 @@ msgstr "browser Anda"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Browser Anda menutup permintaan atau menampilkannya sebagai ikon di bilah alamat. Klik ikon tersebut dan pilih Izinkan, lalu lanjutkan."
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: c0INSi
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your browser will ask to show notifications from Blenei. Choose Allow."
 msgstr "Browser Anda akan meminta untuk menampilkan notifikasi dari Blenei. Pilih Izinkan."
@@ -37860,7 +37800,7 @@ msgstr "Penyiapan langganan Anda belum selesai."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Status langganan Anda adalah: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: tH0l9Z
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your system can block {browserLabel} even when Blenei is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
 msgstr "Sistem Anda dapat memblokir {browserLabel} bahkan saat Blenei diizinkan. Izinkan notifikasi untuk {browserLabel} di pengaturan sistem Anda, lalu kirim notifikasi pengujian."

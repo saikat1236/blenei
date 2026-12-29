@@ -2374,7 +2374,7 @@ msgstr "Dostęp do {objectLabelPlural} jest ustawiany według ról, a nie osobno
 msgid "Access to specific features"
 msgstr "Dostęp do określonych funkcji"
 
-#. js-lingui-id: rkbqAv
+#. js-lingui-id: Dvz6q+
 #: src/modules/settings/mcp/utils/mcpSetup.ts
 msgid "Access your Blenei workspace through MCP"
 msgstr "Uzyskaj dostęp do swojego środowiska pracy Blenei przez MCP"
@@ -2488,7 +2488,7 @@ msgstr "Akcja do zatwierdzenia"
 msgid "Actions"
 msgstr "Akcje"
 
-#. js-lingui-id: ZDUQB7
+#. js-lingui-id: lrSFBg
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Actions built into Blenei"
 msgstr "Akcje wbudowane w Blenei"
@@ -2783,6 +2783,11 @@ msgstr "Dodaj jako osobę"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add BCC"
 msgstr "Dodaj UDW"
+
+#. js-lingui-id: pU41wI
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Add Blenei as a Streamable HTTP extension in Goose."
+msgstr "Dodaj Blenei jako rozszerzenie Streamable HTTP w Goose."
 
 #. js-lingui-id: 46YgRZ
 #: src/modules/advanced-text-editor/components/AdvancedTextEditorBlockHandleMenu.tsx
@@ -3180,37 +3185,37 @@ msgstr "Dodaj kartę"
 msgid "Add teammates"
 msgstr "Dodaj członków zespołu"
 
-#. js-lingui-id: FKGcEL
+#. js-lingui-id: Cru/VN
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server as a remote context server in Zed."
 msgstr "Dodaj serwer MCP Blenei jako zdalny serwer kontekstu w Zed."
 
-#. js-lingui-id: iA2nHX
+#. js-lingui-id: NJkvcM
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server from Augment Code settings."
 msgstr "Dodaj serwer MCP Blenei w ustawieniach Augment Code."
 
-#. js-lingui-id: l+NzAk
+#. js-lingui-id: Z6Wofz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server from Raycast's MCP commands or settings."
 msgstr "Dodaj serwer MCP Blenei z poziomu poleceń MCP lub ustawień Raycast."
 
-#. js-lingui-id: j6G/yI
+#. js-lingui-id: 0ZfVA9
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server in Gemini CLI settings."
 msgstr "Dodaj serwer MCP Blenei w ustawieniach Gemini CLI."
 
-#. js-lingui-id: /OyhlM
+#. js-lingui-id: JRUJfR
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei MCP server to your LibreChat configuration file."
 msgstr "Dodaj serwer MCP Blenei do swojego pliku konfiguracyjnego LibreChat."
 
-#. js-lingui-id: K0DXoj
+#. js-lingui-id: PFp09C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Add the Blenei remote server with LM Studio's install link."
 msgstr "Dodaj zdalny serwer Blenei za pomocą linku instalacyjnego LM Studio."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 3AUfUO
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Add these records at your DNS provider. Blenei checks them automatically."
 msgstr "Dodaj te rekordy u swojego dostawcy DNS. Blenei automatycznie je sprawdzi."
@@ -3246,11 +3251,6 @@ msgstr "Dodaj temat"
 #: src/modules/object-core/agents/components/CoreAgentTriggersSection.tsx
 msgid "Add trigger"
 msgstr "Dodaj wyzwalacz"
-
-#. js-lingui-id: 4D/zWv
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Add Blenei as a Streamable HTTP extension in Goose."
-msgstr "Dodaj Blenei jako rozszerzenie Streamable HTTP w Goose."
 
 #. js-lingui-id: XnwceV
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationRedirectURIsInput.tsx
@@ -3415,11 +3415,6 @@ msgstr ""
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 msgid "Admin & Member"
 msgstr "Administrator i członek"
-
-#. js-lingui-id: ZHWySn
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Admin channel write access"
-msgstr "Dostęp administratora do zapisu na kanale"
 
 #. js-lingui-id: SsHJsm
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
@@ -4800,7 +4795,7 @@ msgstr "zmienna aplikacji"
 msgid "Applications"
 msgstr "Aplikacje"
 
-#. js-lingui-id: q7rlQw
+#. js-lingui-id: 4z5O0U
 #: src/pages/settings/applications/tabs/SettingsApplicationsAvailableTab.tsx
 msgid "Applications below have not been reviewed by Blenei. Use at your own risk."
 msgstr "Poniższe aplikacje nie zostały zweryfikowane przez Blenei. Używaj ich na własne ryzyko."
@@ -5626,7 +5621,7 @@ msgstr "Automatycznie twórz rekordy osób po otrzymaniu lub wysłaniu wiadomoś
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Automatycznie instaluj tę aplikację w każdej nowo utworzonej przestrzeni roboczej"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: L2797M
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
 msgid "Automatically selected by Blenei for this mode."
 msgstr "Automatycznie wybrane przez Blenei dla tego trybu."
@@ -5981,7 +5976,7 @@ msgstr "Interwał rozliczeniowy"
 msgid "Billing period"
 msgstr "Okres rozliczeniowy"
 
-#. js-lingui-id: xF/NXI
+#. js-lingui-id: KBNAIK
 #: src/modules/settings/billing/hooks/useBillingPortalSession.ts
 msgid "Billing portal session error. Please retry or contact Blenei team"
 msgstr "Błąd sesji portalu rozliczeń. Spróbuj ponownie lub skontaktuj się z zespołem Blenei"
@@ -5990,6 +5985,42 @@ msgstr "Błąd sesji portalu rozliczeń. Spróbuj ponownie lub skontaktuj się z
 #: src/modules/settings/billing/hooks/useBillingSubscriptionChangeWording.ts
 msgid "Billing stays {upcomingIntervalAdjective}. To switch to {selectedIntervalAdjective} billing, confirm this change first, then switch the billing interval as a second step."
 msgstr "Rozliczanie pozostaje {upcomingIntervalAdjective}. Aby przejść na rozliczanie {selectedIntervalAdjective}, najpierw potwierdź tę zmianę, a następnie w drugim kroku zmień okres rozliczeniowy."
+
+#. js-lingui-id: 4bS+gy
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Blenei"
+msgstr "Blenei"
+
+#. js-lingui-id: DqJW6T
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Blenei adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Blenei dodaje osoby, do których piszesz i z którymi się spotykasz, oraz aktualizuje ich dane bez ręcznego wprowadzania."
+
+#. js-lingui-id: v6kXaw
+#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
+msgid "Blenei Cloud"
+msgstr "Chmura Blenei"
+
+#. js-lingui-id: 0FhQED
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Blenei fields"
+msgstr "Pola Blenei"
+
+#. js-lingui-id: Sa8B9T
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Blenei fills each level with the best model that meets your requirements"
+msgstr "Blenei wypełnia każdy poziom najlepszym modelem spełniającym Twoje wymagania"
+
+#. js-lingui-id: Xr6CsO
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Blenei team"
+msgstr "Zespół Blenei"
+
+#. js-lingui-id: lFdj55
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Blenei works better with your team"
+msgstr "Blenei działa lepiej z Twoim zespołem"
 
 #. js-lingui-id: 8kIU+G
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -6170,11 +6201,6 @@ msgstr "Brązowy"
 msgid "Brown"
 msgstr "Brązowy"
 
-#. js-lingui-id: hKAV/O
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Browse partners"
-msgstr "Przeglądaj partnerów"
-
 #. js-lingui-id: GliY5Z
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "Browse the marketplace"
@@ -6316,11 +6342,6 @@ msgstr "autor: {author}"
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "by {trimmedAuthor}"
 msgstr "autor: {trimmedAuthor}"
-
-#. js-lingui-id: gynnGv
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Blenei, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Korzystając z Blenei, zgadzasz się na <0>Warunki świadczenia usług</0> i <1>Politykę prywatności</1>."
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7022,7 +7043,7 @@ msgstr "Dziennik zmian"
 msgid "Changes"
 msgstr "Zmiany"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: oQrruR
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
 msgid "Changes saved. Reload open Blenei tabs to apply the updated permissions. Reloading ends active calls and recordings."
 msgstr "Zmiany zapisano. Odśwież otwarte karty Blenei, aby zastosować zaktualizowane uprawnienia. Odświeżenie zakończy aktywne połączenia i nagrania."
@@ -7214,7 +7235,7 @@ msgstr "pole wyboru"
 msgid "Checked only when the record this rule belongs to is saved. Editing the related record does not check it again."
 msgstr "Sprawdzane tylko podczas zapisywania rekordu, do którego należy ta reguła. Edycja powiązanego rekordu nie spowoduje ponownego sprawdzenia."
 
-#. js-lingui-id: SxwQE8
+#. js-lingui-id: r6+PS/
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 #: src/modules/settings/billing/hooks/useHandleCheckoutSession.ts
 msgid "Checkout session error. Please retry or contact Blenei team"
@@ -7369,6 +7390,11 @@ msgstr "Wybierz format używany do wyświetlania daty"
 msgid "Choose values"
 msgstr "Wybierz wartości"
 
+#. js-lingui-id: TYcSIW
+#: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
+msgid "Choose what Blenei can access to support you and improve the product."
+msgstr "Wybierz, do czego Blenei może uzyskiwać dostęp, aby Cię wspierać i ulepszać produkt."
+
 #. js-lingui-id: CiPJbh
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click a link"
@@ -7383,11 +7409,6 @@ msgstr "Wybierz, co ma się stać po kliknięciu numeru telefonu"
 #: src/modules/settings/data-model/fields/forms/utils/getSettingsDataModelFieldOnClickActionDescription.ts
 msgid "Choose what happens when you click an email"
 msgstr "Wybierz, co ma się stać po kliknięciu adresu e-mail"
-
-#. js-lingui-id: XDg9PA
-#: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
-msgid "Choose what Blenei can access to support you and improve the product."
-msgstr "Wybierz, do czego Blenei może uzyskiwać dostęp, aby Cię wspierać i ulepszać produkt."
 
 #. js-lingui-id: Fi1ujk
 #: src/pages/settings/ai/components/SettingsAiBehaviorSection.tsx
@@ -8307,6 +8328,16 @@ msgstr "Konfiguruj wyszukiwanie"
 msgid "Configure SMTP settings to send emails from your account."
 msgstr "Skonfiguruj ustawienia SMTP, aby wysyłać e-maile z Twojego konta."
 
+#. js-lingui-id: T9Is2B
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the Blenei MCP server manually in Cascade."
+msgstr "Skonfiguruj ręcznie serwer MCP Blenei w Cascade."
+
+#. js-lingui-id: D1sboj
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Configure the Blenei MCP server manually in Cline."
+msgstr "Skonfiguruj ręcznie serwer MCP Blenei w Cline."
+
 #. js-lingui-id: CcCy4C
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote MCP server through Warp's agent settings."
@@ -8316,16 +8347,6 @@ msgstr "Skonfiguruj zdalny serwer MCP w ustawieniach agenta Warp."
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Configure the remote server in Amazon Q Developer's MCP settings."
 msgstr "Skonfiguruj zdalny serwer w ustawieniach MCP Amazon Q Developer."
-
-#. js-lingui-id: g1/8jH
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Blenei MCP server manually in Cascade."
-msgstr "Skonfiguruj ręcznie serwer MCP Blenei w Cascade."
-
-#. js-lingui-id: XiyvRh
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Configure the Blenei MCP server manually in Cline."
-msgstr "Skonfiguruj ręcznie serwer MCP Blenei w Cline."
 
 #. js-lingui-id: qA9AGQ
 #: src/modules/settings/domains/components/SettingsDomainRecords.tsx
@@ -9303,7 +9324,7 @@ msgstr "Policz wszystkie"
 msgid "Count by"
 msgstr "Policz według"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: pc5IOM
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
 msgid "Count clicks by routing campaign links through Blenei before the original page."
 msgstr "Zliczaj kliknięcia, kierując linki kampanii przez Blenei przed stroną docelową."
@@ -13608,7 +13629,7 @@ msgstr "Błąd podczas anulowania przełączania interwałów."
 msgid "Error while cancelling plan switching."
 msgstr "Błąd podczas anulowania przełączania planu."
 
-#. js-lingui-id: QmR+2U
+#. js-lingui-id: DE1hIS
 #: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
 msgid "Error while ending trial period. Please contact Blenei team."
 msgstr "Błąd podczas kończenia okresu próbnego. Proszę skontaktować się z zespołem Blenei."
@@ -13763,6 +13784,49 @@ msgstr "co {stepNumStr} miesiące"
 msgid "every {stepNumStr} months, between {startMonth} and {endMonth}"
 msgstr "co {stepNumStr} miesiące, pomiędzy {startMonth} a {endMonth}"
 
+#. js-lingui-id: MJjHQQ
+#: src/modules/applications/utils/getStandardApplicationReadme.ts
+msgid ""
+"Every Blenei workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"\n"
+"## ✨ What you get\n"
+"\n"
+"- **People & Companies**: your contacts and the accounts they belong to\n"
+"- **Opportunities**: your sales pipeline, stage by stage\n"
+"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
+"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
+"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
+"\n"
+"## 📌 Good to know\n"
+"\n"
+"- Installed on every workspace and maintained by Blenei\n"
+"- Cannot be uninstalled: the rest of the workspace is built on it\n"
+"- Your own objects, fields and layouts live in the **Custom** app\n"
+"\n"
+"## 💳 Billing\n"
+"\n"
+"**Free**: no credits, no metering."
+msgstr ""
+"Każdy obszar roboczy Blenei zaczyna się od tej aplikacji. Określa ona strukturę Twojego CRM: podstawowe obiekty, ich wzajemne relacje oraz widoki i strony rekordów, w których pracuje Twój zespół. Aplikacje Marketplace, agenci AI i Twoje własne dostosowania są na niej oparte.\n"
+"\n"
+"## ✨ Co otrzymujesz\n"
+"\n"
+"- **Osoby i firmy**: Twoje kontakty i konta, do których należą\n"
+"- **Szanse sprzedaży**: Twój lejek sprzedażowy, etap po etapie\n"
+"- **Notatki i zadania**: aktywności i działania następcze dołączone do dowolnego rekordu\n"
+"- **E-maile i wydarzenia w kalendarzu**: synchronizowane z połączonymi kontami i powiązane z odpowiednimi rekordami\n"
+"- **Przepływy pracy i pulpity**: automatyzacja i raportowanie na podstawie Twoich danych\n"
+"\n"
+"## 📌 Warto wiedzieć\n"
+"\n"
+"- Zainstalowana w każdym obszarze roboczym i utrzymywana przez Blenei\n"
+"- Nie można jej odinstalować: reszta obszaru roboczego jest na niej oparta\n"
+"- Twoje własne obiekty, pola i układy znajdują się w aplikacji **Custom**\n"
+"\n"
+"## 💳 Rozliczenia\n"
+"\n"
+"**Bezpłatnie**: bez kredytów, bez naliczania opłat."
+
 #. js-lingui-id: AdpwiL
 #: src/modules/settings/roles/role-permissions/inbox-channels/components/SettingsRolePermissionsInboxChannelsSection.tsx
 msgid "Every channel, including the ones created later"
@@ -13815,49 +13879,6 @@ msgstr "Każdy dostawca, który obsługuje Twoje dane"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "Każdy zwykły obiekt korzysta z dostępu do wszystkich obiektów. Zaawansowane obiekty mają własny dostęp, wyświetlany za pomocą filtra."
 
-#. js-lingui-id: SpXUci
-#: src/modules/applications/utils/getStandardApplicationReadme.ts
-msgid ""
-"Every Blenei workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
-"\n"
-"## ✨ What you get\n"
-"\n"
-"- **People & Companies**: your contacts and the accounts they belong to\n"
-"- **Opportunities**: your sales pipeline, stage by stage\n"
-"- **Notes & Tasks**: activity and follow-ups attached to any record\n"
-"- **Emails & Calendar events**: synced from your connected accounts and linked to the right records\n"
-"- **Workflows & Dashboards**: automation and reporting on top of your data\n"
-"\n"
-"## 📌 Good to know\n"
-"\n"
-"- Installed on every workspace and maintained by Blenei\n"
-"- Cannot be uninstalled: the rest of the workspace is built on it\n"
-"- Your own objects, fields and layouts live in the **Custom** app\n"
-"\n"
-"## 💳 Billing\n"
-"\n"
-"**Free**: no credits, no metering."
-msgstr ""
-"Każdy obszar roboczy Blenei zaczyna się od tej aplikacji. Określa ona strukturę Twojego CRM: podstawowe obiekty, ich wzajemne relacje oraz widoki i strony rekordów, w których pracuje Twój zespół. Aplikacje Marketplace, agenci AI i Twoje własne dostosowania są na niej oparte.\n"
-"\n"
-"## ✨ Co otrzymujesz\n"
-"\n"
-"- **Osoby i firmy**: Twoje kontakty i konta, do których należą\n"
-"- **Szanse sprzedaży**: Twój lejek sprzedażowy, etap po etapie\n"
-"- **Notatki i zadania**: aktywności i działania następcze dołączone do dowolnego rekordu\n"
-"- **E-maile i wydarzenia w kalendarzu**: synchronizowane z połączonymi kontami i powiązane z odpowiednimi rekordami\n"
-"- **Przepływy pracy i pulpity**: automatyzacja i raportowanie na podstawie Twoich danych\n"
-"\n"
-"## 📌 Warto wiedzieć\n"
-"\n"
-"- Zainstalowana w każdym obszarze roboczym i utrzymywana przez Blenei\n"
-"- Nie można jej odinstalować: reszta obszaru roboczego jest na niej oparta\n"
-"- Twoje własne obiekty, pola i układy znajdują się w aplikacji **Custom**\n"
-"\n"
-"## 💳 Rozliczenia\n"
-"\n"
-"**Bezpłatnie**: bez kredytów, bez naliczania opłat."
-
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemVisibilityOption.ts
@@ -13886,7 +13907,7 @@ msgstr "Wszyscy z dostępem do {objectLabelPlural}"
 msgid "Everything"
 msgstr "Wszystko"
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: vSuiKo
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -15511,11 +15532,6 @@ msgstr "Import folderów/etykiet"
 msgid "Folders"
 msgstr "Foldery"
 
-#. js-lingui-id: I7Exsw
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Follow us on X"
-msgstr "Obserwuj nas w serwisie X"
-
 #. js-lingui-id: 2LsdFn
 #: src/pages/settings/developers/components/SettingsDevelopersLogsSection.tsx
 msgid "Follow what happens in your workspace: record changes, app logs, webhook calls, security events and usage."
@@ -16078,7 +16094,7 @@ msgstr "Uzyskaj Organizację"
 msgid "Get Organization Key"
 msgstr "Uzyskaj klucz Organizacji"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: 2ZQOhd
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
 msgid "Get push notifications on this device when you are not looking at Blenei"
 msgstr "Otrzymuj powiadomienia push na tym urządzeniu, gdy nie korzystasz z Blenei"
@@ -16615,7 +16631,7 @@ msgstr "hebrajski"
 msgid "Help center"
 msgstr "Centrum pomocy"
 
-#. js-lingui-id: GY8MUv
+#. js-lingui-id: gE42T0
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Help improve Blenei"
 msgstr "Pomóż ulepszać Blenei"
@@ -16754,11 +16770,6 @@ msgstr "Wysoki"
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
 msgid "Highlighted quotation"
 msgstr "Wyróżniony cytat"
-
-#. js-lingui-id: 1ETc0T
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Hire a partner to help you implement and customize Blenei."
-msgstr "Zatrudnij partnera, który pomoże Ci wdrożyć i dostosować Blenei."
 
 #. js-lingui-id: i0qMbr
 #: src/modules/ai-chat/instance/components/AiChatNewThreadPageActions.tsx
@@ -17281,7 +17292,7 @@ msgstr "Importuj tylko wybrane foldery/etykiety"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Zaimportuj lub dodaj konfigurację MCP w ustawieniach JetBrains."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: Do52Bu
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
 msgid "Import the attached files into Blenei. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
 msgstr "Zaimportuj załączone pliki do Blenei. Ustal, jakie rekordy zawierają, i dostosuj do nich przestrzeń roboczą: wykorzystaj ponownie pasujące obiekty i pola, dodaj brakujące, a następnie utwórz rekordy i połącz je ze sobą."
@@ -17427,7 +17438,7 @@ msgstr "Wliczone na miejsce"
 msgid "Includes"
 msgstr "Obejmuje"
 
-#. js-lingui-id: P3i91M
+#. js-lingui-id: fH8DVv
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Including actions Blenei adds later"
 msgstr "W tym akcje dodane później przez Blenei"
@@ -17443,7 +17454,7 @@ msgstr "W tym aplikacje zainstalowane później"
 msgid "Including ones added later"
 msgstr "W tym dodane później"
 
-#. js-lingui-id: cbRSoL
+#. js-lingui-id: QC3/f+
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Including pages Blenei adds later"
 msgstr "W tym strony dodane później przez Blenei"
@@ -18437,11 +18448,6 @@ msgstr "john.doe@example.com"
 msgid "Join {workspaceName} team"
 msgstr "Dołącz do zespołu {workspaceName}"
 
-#. js-lingui-id: 31TuIx
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Join our Discord"
-msgstr "Dołącz do naszego Discorda"
-
 #. js-lingui-id: cIo6Vk
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
 msgid "Join the community"
@@ -18481,6 +18487,12 @@ msgstr "Kanban"
 msgid "Kanban widget"
 msgstr "Widget Kanban"
 
+#. js-lingui-id: g1vGV0
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Blenei"
+msgstr "Zachowaj Blenei"
+
 #. js-lingui-id: LHkoee
 #: src/modules/side-panel/pages/workflow/step/settings/components/SidePanelWorkflowStepSettingsContent.tsx
 msgid "Keep executing the next nodes even if this one fails"
@@ -18506,12 +18518,6 @@ msgstr "Nadal śledź moje otwarcia"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Nadal śledź moje otwarcia i kliknięcia"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Blenei"
-msgstr "Zachowaj Blenei"
 
 #. js-lingui-id: PIXdFZ
 #: src/modules/settings-form-ai/components/SettingsFormAiKeptFieldEdit.tsx
@@ -19922,7 +19928,7 @@ msgstr "Od najniższej"
 msgid "M"
 msgstr "mln"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: q9JqPc
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "macOS can block notifications even when {browserLabel} allows Blenei. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
 msgstr "macOS może blokować powiadomienia, nawet gdy {browserLabel} zezwala aplikacji Blenei na ich wyświetlanie. Otwórz Powiadomienia, wybierz {settingsEntryLabel} i włącz opcję Zezwalaj na powiadomienia. Jeśli Tryb skupienia jest włączony, wyłącz go. Następnie wyślij test."
@@ -20741,7 +20747,7 @@ msgstr "Model jest wymagany"
 msgid "Model tier · switches to an allowed model"
 msgstr "Poziom modelu · przełącza na dozwolony model"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: G5rj2K
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Model used when you chat with Blenei"
 msgstr "Model używany podczas czatu z Blenei"
@@ -21408,7 +21414,7 @@ msgstr "Nigdy wyklucza {assistantName}. Tylko po wzmiance prosi {assistantName} 
 msgid "Never shown at sign-in. Members use the workspace URL."
 msgstr "Nigdy nie wyświetlane podczas logowania. Członkowie używają adresu URL przestrzeni roboczej."
 
-#. js-lingui-id: 3JnA+j
+#. js-lingui-id: rcVQbU
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Never, by Blenei or providers"
 msgstr "Nigdy, ani przez Blenei, ani dostawców"
@@ -23647,7 +23653,7 @@ msgstr "Jedna część daty jako liczba w UTC: YEAR, QUARTER, MONTH, WEEK, DAY, 
 msgid "One per run"
 msgstr "Jeden na uruchomienie"
 
-#. js-lingui-id: 1WZTTl
+#. js-lingui-id: 7A9e05
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "One subscription provides one Organization key that powers one production instance and one potential staging or test instance. To run a staging or test environment, install Blenei on a second server, activate it with this same Organization key, then register that server as a development instance. Development instances unlock premium features without extra billing and do not count toward your production seats."
 msgstr "Jedna subskrypcja zapewnia jeden klucz Organizacji, który obsługuje jedną instancję produkcyjną oraz jedną potencjalną instancję stagingową lub testową. Aby uruchomić środowisko stagingowe lub testowe, zainstaluj Blenei na drugim serwerze, aktywuj go tym samym kluczem Organizacji, a następnie zarejestruj ten serwer jako instancję deweloperską. Instancje deweloperskie odblokowują funkcje premium bez dodatkowego rozliczania i nie są wliczane do twoich miejsc produkcyjnych."
@@ -23723,7 +23729,7 @@ msgstr "Włączaj tylko dla kroków, które można bezpiecznie uruchomić dwukro
 msgid "Only for a formula that reads its own record"
 msgstr "Tylko dla formuły, która odczytuje własny rekord"
 
-#. js-lingui-id: KsHGCA
+#. js-lingui-id: OiCi4Z
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "Only if a Blenei partner referred you. Once applied, it can't be changed."
 msgstr "Tylko jeśli polecił Cię partner Blenei. Po zastosowaniu nie można go zmienić."
@@ -23862,12 +23868,17 @@ msgstr "Otwórz preferencje aplikacji"
 msgid "Open as link"
 msgstr "Otwórz jako link"
 
+#. js-lingui-id: oSPIy0
+#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
+msgid "Open Blenei's official ChatGPT integration for your workspace."
+msgstr "Otwórz oficjalną integrację ChatGPT Blenei dla swojej przestrzeni roboczej."
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
 msgstr "Otwórz rozmowę"
 
-#. js-lingui-id: n0vVgf
+#. js-lingui-id: SgOmS8
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Claude with the Blenei connector name and MCP URL prefilled."
 msgstr "Otwórz Claude z wypełnioną nazwą konektora Blenei i adresem URL MCP."
@@ -23882,7 +23893,7 @@ msgstr "Otwórz menu kolumny"
 msgid "Open conversation"
 msgstr "Otwórz konwersację"
 
-#. js-lingui-id: +n2jpB
+#. js-lingui-id: tUTVnC
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Cursor's MCP installer with the Blenei remote server config."
 msgstr "Otwórz instalator MCP Cursor z wypełnioną konfiguracją zdalnego serwera Blenei."
@@ -23971,7 +23982,7 @@ msgstr "Otwórz rekord w"
 msgid "Open records on a dedicated page"
 msgstr "Otwieraj rekordy na dedykowanej stronie"
 
-#. js-lingui-id: q170S2
+#. js-lingui-id: roM0dC
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Open Replit with the Blenei remote server config."
 msgstr "Otwórz Replit z wypełnioną konfiguracją zdalnego serwera Blenei."
@@ -24005,11 +24016,6 @@ msgstr "Otwórz panel boczny"
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Open system settings"
 msgstr "Otwórz ustawienia systemowe"
-
-#. js-lingui-id: sBd/cl
-#: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
-msgid "Open Blenei's official ChatGPT integration for your workspace."
-msgstr "Otwórz oficjalną integrację ChatGPT Blenei dla swojej przestrzeni roboczej."
 
 #. js-lingui-id: tirDue
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -24599,7 +24605,7 @@ msgstr "Układy strony"
 msgid "Page name"
 msgstr "Nazwa strony"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: moJsgp
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | Blenei"
 msgstr "Nie znaleziono strony | Blenei"
@@ -25636,11 +25642,6 @@ msgstr "Priorytet: {0}"
 msgid "Privacy"
 msgstr "Prywatność"
 
-#. js-lingui-id: LcET2C
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "Privacy Policy"
-msgstr "Polityka prywatności"
-
 #. js-lingui-id: zwBp5t
 #: src/modules/object-core/workflows/constants/CoreWorkflowVisibilityOptions.ts
 #: src/modules/settings/unsubscribe-topics/components/SettingsWorkspaceUnsubscribeTopicSection.tsx
@@ -26122,11 +26123,6 @@ msgstr "Odczytywanie i odpowiadanie we wszystkich kanałach"
 #: src/modules/marketplace/utils/getRecordAccessLabel.ts
 msgid "Read and write {target}"
 msgstr "Odczytaj i zapisz {target}"
-
-#. js-lingui-id: 549d7o
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Read changelog"
-msgstr "Przeczytaj listę zmian"
 
 #. js-lingui-id: ibPuCP
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
@@ -26692,7 +26688,7 @@ msgstr "Zarejestruj zewnętrzne serwery MCP w ustawieniach deweloperskich i udos
 msgid "Registered as a development instance. This instance will not be billed."
 msgstr "Zarejestrowano jako instancję deweloperską. Ta instancja nie będzie rozliczana."
 
-#. js-lingui-id: 5k0oOn
+#. js-lingui-id: R0R+Xh
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "Registered with Blenei as the official {appName}"
 msgstr "Zarejestrowano w Blenei jako oficjalne {appName}"
@@ -27690,7 +27686,7 @@ msgstr "Sprawdź dodatkowy dostęp do mikrofonu lub kamery, o który prosi ta ap
 msgid "Review media access"
 msgstr "Sprawdź dostęp do multimediów"
 
-#. js-lingui-id: s/7KnM
+#. js-lingui-id: YzmeC7
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalApplicationDetails.tsx
 msgid "Reviewed by Blenei"
 msgstr "Sprawdzone przez Blenei"
@@ -29885,7 +29881,7 @@ msgstr "pozycja menu ustawień"
 msgid "Settings pages"
 msgstr "Strony ustawień"
 
-#. js-lingui-id: 7mQ9FM
+#. js-lingui-id: pGgM+4
 #: src/modules/settings/roles/role-permissions/permission-flags/constants/TwentyRolePermissionFlagsPages.ts
 msgid "Settings pages built into Blenei"
 msgstr "Strony ustawień wbudowane w Blenei"
@@ -29944,7 +29940,7 @@ msgstr "Udostępnij"
 msgid "Share record"
 msgstr "Udostępnij rekord"
 
-#. js-lingui-id: S1jlER
+#. js-lingui-id: nzU7b5
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Share session replays and AI conversations to help us improve Blenei"
 msgstr "Udostępniaj nagrania sesji i rozmowy AI, aby pomóc nam ulepszać Blenei"
@@ -30013,7 +30009,7 @@ msgstr "Udostępnianie rekordu"
 msgid "Sharing settings could not be loaded."
 msgstr "Nie można było załadować ustawień udostępniania."
 
-#. js-lingui-id: K8Q+iX
+#. js-lingui-id: vRCep2
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Blenei"
 msgstr "Udostępnianie danych firmie Blenei"
@@ -30748,11 +30744,6 @@ msgstr "Sortowanie"
 msgid "Source"
 msgstr "Źródło"
 
-#. js-lingui-id: joolK7
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Source code"
-msgstr "Kod źródłowy"
-
 #. js-lingui-id: 5f1fxa
 #: src/pages/settings/accounts/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Source Email Address"
@@ -31086,11 +31077,6 @@ msgstr "Stan"
 msgid "Statuses"
 msgstr "Statusy"
 
-#. js-lingui-id: oCQwvS
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Stay up to date with product news and community updates."
-msgstr "Bądź na bieżąco z nowościami produktowymi i aktualizacjami społeczności."
-
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
 msgid "Step filter group options"
@@ -31360,7 +31346,7 @@ msgstr "Subskrypcja"
 msgid "Subscription activated."
 msgstr "Subskrypcja aktywowana."
 
-#. js-lingui-id: 0okvpx
+#. js-lingui-id: XPPEDr
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/components/AddPaymentMethodForm.tsx
 #: src/modules/settings/billing/hooks/useSubmitSubscriptionPayment.ts
@@ -31947,11 +31933,6 @@ msgstr "Warunki"
 msgid "Terms / Privacy"
 msgstr "Warunki / Prywatność"
 
-#. js-lingui-id: xowcRf
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "Terms of Service"
-msgstr "Warunki świadczenia usługi"
-
 #. js-lingui-id: NnH3pK
 #: src/modules/object-core/agents/components/CoreAgentFormContent.tsx
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionCodeEditorTab.tsx
@@ -32126,7 +32107,7 @@ msgstr "Średnia pola liczbowego dla powiązanych rekordów lub tych spełniają
 msgid "The AWS region for Bedrock"
 msgstr "Region AWS dla Bedrock"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: ujn0wK
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
 msgid "The base data model every Blenei workspace runs on."
 msgstr "Podstawowy model danych, na którym działa każdy obszar roboczy Blenei."
@@ -32156,7 +32137,7 @@ msgstr "Nagranie rozmowy jest przetwarzane…"
 msgid "The code lets {memberName} sign in to this workspace once without their authenticator app. Using it removes their current authenticator and signs them out of their other sessions here. They will be notified by email."
 msgstr "Kod pozwala użytkownikowi {memberName} zalogować się jednorazowo do tej przestrzeni roboczej bez aplikacji uwierzytelniającej. Jego użycie usuwa bieżące uwierzytelnienie i wylogowuje tę osobę z pozostałych sesji tutaj. Otrzyma ona powiadomienie e-mail."
 
-#. js-lingui-id: G3XY+D
+#. js-lingui-id: MsbAoI
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "The code of the Blenei partner who referred you"
 msgstr "Kod partnera Blenei, który Cię polecił"
@@ -32409,8 +32390,8 @@ msgstr "Strona, której szukasz, albo zniknęła, albo nigdy nie istniała. Poki
 
 #. js-lingui-id: Ya1wb4
 #: src/pages/settings/legal/SettingsLegalDpaNew.tsx
-msgid "The PDF is pre-signed by Blenei and executed with your legal entity and authorized signatory."
-msgstr "Plik PDF jest wstępnie podpisany przez Blenei i zawierany z twoim podmiotem prawnym oraz upoważnionym sygnatariuszem."
+msgid "The PDF is pre-signed by Twenty and executed with your legal entity and authorized signatory."
+msgstr ""
 
 #. js-lingui-id: cXfCXQ
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
@@ -32792,7 +32773,7 @@ msgstr "Ten agent uruchamia się tylko wtedy, gdy wywoła go przepływ pracy, ap
 msgid "This agent shares its role with other members or agents. Change its permissions in Settings > Roles."
 msgstr "Ten agent współdzieli swoją rolę z innymi członkami lub agentami. Zmień jego uprawnienia w Ustawienia > Role."
 
-#. js-lingui-id: Debhph
+#. js-lingui-id: f1iXQq
 #: src/modules/applications/components/AuthorizeClientIdentityNotice.tsx
 msgid "This app calls itself {appName}, but Blenei could not confirm it is. Only continue if you started this connection from {appName}."
 msgstr "Ta aplikacja nazywa siebie {appName}, ale Blenei nie mogło tego potwierdzić. Kontynuuj tylko, jeśli to połączenie zostało rozpoczęte z {appName}."
@@ -32838,7 +32819,7 @@ msgstr "Ta aplikacja została już przejęta przez przestrzeń roboczą."
 msgid "This application has already been claimed."
 msgstr "Ta aplikacja została już przejęta."
 
-#. js-lingui-id: Q030S0
+#. js-lingui-id: wUyvg4
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalApplicationDetails.tsx
 msgid "This application has not been reviewed by Blenei."
 msgstr "Ta aplikacja nie została sprawdzona przez Blenei."
@@ -32853,7 +32834,7 @@ msgstr "Ta aplikacja nie jest dostępna w marketplace. Mogła zostać usunięta 
 msgid "This application is not installed on this workspace. It may have been uninstalled or the link is incorrect."
 msgstr "Ta aplikacja nie jest zainstalowana w tym środowisku pracy. Mogła zostać odinstalowana lub link jest nieprawidłowy."
 
-#. js-lingui-id: +EhakQ
+#. js-lingui-id: dnXwaV
 #: src/modules/marketplace/components/SettingsApplicationInstallPermissionValidationModal.tsx
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "This application is not listed on the marketplace and has not been reviewed by Blenei. Use at your own risk."
@@ -34054,11 +34035,6 @@ msgstr "turecki"
 msgid "Turn into"
 msgstr "Zmień w"
 
-#. js-lingui-id: rjkNOe
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Turn on for a workspace that reported broken links, merges or deletes. Gives the Admin role back its write access to messages and calendar events, without letting it see more of them."
-msgstr "Włącz w obszarze roboczym, w którym zgłoszono uszkodzone linki, scalenia lub usunięcia. Przywraca roli Administratora dostęp do zapisu wiadomości i wydarzeń kalendarza, nie pozwalając jej na wyświetlanie większej ich liczby."
-
 #. js-lingui-id: Njwcqh
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Turn on notifications"
@@ -34094,42 +34070,6 @@ msgstr "Zmienia true na false, a false na true."
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Turquoise"
 msgstr "Turkusowy"
-
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Blenei"
-msgstr "Blenei"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Blenei adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Blenei dodaje osoby, do których piszesz i z którymi się spotykasz, oraz aktualizuje ich dane bez ręcznego wprowadzania."
-
-#. js-lingui-id: UXtQTZ
-#: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
-msgid "Blenei Cloud"
-msgstr "Chmura Blenei"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Blenei fields"
-msgstr "Pola Blenei"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Blenei fills each level with the best model that meets your requirements"
-msgstr "Blenei wypełnia każdy poziom najlepszym modelem spełniającym Twoje wymagania"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Blenei team"
-msgstr "Zespół Blenei"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Blenei works better with your team"
-msgstr "Blenei działa lepiej z Twoim zespołem"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -36505,7 +36445,7 @@ msgstr "Osiągnięto tygodniowy limit osobistego użycia AI. Teraz używane są 
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: AHbBch
 #: src/pages/auth/SignInUp.tsx
 msgid "Welcome to Blenei"
 msgstr "Witaj w Blenei"
@@ -36840,7 +36780,7 @@ msgstr "Nie powiedzie się"
 msgid "Will get this email"
 msgstr "Otrzyma ten e-mail"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: FWFo5r
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Windows can block {browserLabel} even when Blenei is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
 msgstr "System Windows może blokować {browserLabel}, nawet gdy aplikacja Blenei jest dozwolona. Otwórz Powiadomienia, włącz {settingsEntryLabel} i wyłącz opcję Nie przeszkadzać. Następnie wyślij test."
@@ -37644,7 +37584,7 @@ msgstr "twoja przeglądarka"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Twoja przeglądarka zamknęła prośbę lub wyświetliła ją jako ikonę na pasku adresu. Kliknij tę ikonę i wybierz opcję Zezwól, a następnie kontynuuj."
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: c0INSi
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your browser will ask to show notifications from Blenei. Choose Allow."
 msgstr "Twoja przeglądarka poprosi o zgodę na wyświetlanie powiadomień od Blenei. Wybierz opcję Zezwól."
@@ -37858,7 +37798,7 @@ msgstr "Konfiguracja Twojej subskrypcji nie została ukończona."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Status Twojej subskrypcji: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: tH0l9Z
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
 msgid "Your system can block {browserLabel} even when Blenei is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
 msgstr "System może blokować {browserLabel}, nawet gdy aplikacja Blenei jest dozwolona. Zezwól na powiadomienia dla {browserLabel} w ustawieniach systemowych, a następnie wyślij test."

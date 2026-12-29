@@ -465,7 +465,7 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "’n Handgekose gehoor van mense"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: nj0y+X
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
 msgid "A heads up before your Blenei trial ends"
 msgstr "’n Vroeë waarskuwing voordat jou Blenei-proeftydperk eindig"
@@ -2675,6 +2675,11 @@ msgstr "Faktureringsprys nie gevind nie."
 msgid "Billing product not found."
 msgstr "Faktureringsproduk nie gevind nie."
 
+#. js-lingui-id: xv7bTL
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
+msgid "Blenei's own permissions are set on the role itself"
+msgstr "Blenei se eie toestemmings word op die rol self gestel"
+
 #. js-lingui-id: IlqwEl
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -2793,7 +2798,7 @@ msgstr "Teruggekaats op"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Bring jou maatskappye, kontakte en transaksies vanaf enige CRM-uitvoer."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: QTump0
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
 msgid "Bring your team into Blenei."
 msgstr "Bring jou span na Blenei."
@@ -9348,7 +9353,7 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Skakeltabel wat boodskapkanaalboodskapassosiasies aan boodskapvouers koppel"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: 8F/GGc
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
 msgid "Join your team on Blenei"
 msgstr "Sluit by jou span aan op Blenei"
@@ -12383,7 +12388,7 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Deelnemers"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: iv85FN
 #: src/engine/core-modules/billing/billing.exception.ts
 msgid "Partner codes only apply to new Blenei customers."
 msgstr "Vennootkodes is slegs van toepassing op nuwe Blenei-kliënte."
@@ -15511,7 +15516,7 @@ msgstr "Stelselvelde kan nie uitgevee word nie"
 msgid "System fields cannot be updated"
 msgstr "Stelselvelde kan nie bygewerk word nie"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: PFrhtE
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
 msgid "System indexes are required for Blenei to work and cannot be deleted."
 msgstr "Stelselindekse is nodig vir Blenei om te werk en kan nie uitgevee word nie."
@@ -15943,6 +15948,11 @@ msgstr "Die assistentprofiel kan nie bygewerk word voordat die werksruimte geakt
 #: src/engine/core-modules/tool/tools/email-tool/exceptions/email-tool.exception.ts
 msgid "The attachments are too large to send in one email."
 msgstr "Die aanhegsels is te groot om in een e-pos te stuur."
+
+#. js-lingui-id: kX9DZP
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
+msgid "The Blenei standard application cannot have a role application entry"
+msgstr "Die Blenei-standaardtoepassing kan nie ’n roltoepassingsinskrywing hê nie"
 
 #. js-lingui-id: KHtcGn
 #: src/modules/calendar/calendar-event-creation-manager/exceptions/calendar-event-creation.exception.ts
@@ -16789,11 +16799,6 @@ msgstr "Die snellerfilter gebruik die veld \"{fieldPath}\", wat nie bestaan nie 
 msgid "The trigger refers to an object, a field or an event that does not exist. Set up the trigger again."
 msgstr "Die sneller verwys na ’n voorwerp, ’n veld of ’n gebeurtenis wat nie bestaan nie. Stel die sneller weer op."
 
-#. js-lingui-id: 0ZOyaF
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
-msgid "The Blenei standard application cannot have a role application entry"
-msgstr "Die Blenei-standaardtoepassing kan nie ’n roltoepassingsinskrywing hê nie"
-
 #. js-lingui-id: J1prza
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-message-campaign-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -17030,7 +17035,7 @@ msgstr "Hierdie API-sleutel het geen rol toegeken nie."
 msgid "This app has no pending permissions to approve."
 msgstr "Hierdie toepassing het geen hangende toestemmings om goed te keur nie."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: tE1WAm
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
 msgid "This app requires a newer version of the Blenei server. Please upgrade your server or use a compatible app version."
@@ -17288,7 +17293,7 @@ msgstr "Hierdie domein is reeds geregistreer."
 msgid "This domain is already taken."
 msgstr "Hierdie domein is reeds geneem."
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: nmH2Q9
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This domain is used by Blenei itself and cannot be a public domain."
 msgstr "Hierdie domein word deur Blenei self gebruik en kan nie 'n openbare domein wees nie."
@@ -18594,11 +18599,6 @@ msgstr "Beurte"
 msgctxt "fieldMetadata.label"
 msgid "Turns"
 msgstr "Beurte"
-
-#. js-lingui-id: gtHXbo
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-application-validator.service.ts
-msgid "Blenei's own permissions are set on the role itself"
-msgstr "Blenei se eie toestemmings word op die rol self gestel"
 
 #. js-lingui-id: T+yZIr
 #: src/engine/core-modules/two-factor-authentication/two-factor-authentication.exception.ts
@@ -19993,7 +19993,7 @@ msgstr "Webhaak nie gevind nie."
 msgid "Wednesday"
 msgstr "Woensdag"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: rYDpiN
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
 msgid "Welcome to Blenei: Please Confirm Your Email"
 msgstr "Welkom by Blenei: Bevestig Asseblief Jou E-pos"
@@ -21210,6 +21210,16 @@ msgstr "Jou AWS SES-rekening is steeds in die sandput, dus kan hierdie domein ni
 msgid "Your billing subscription is corrupted. Please contact support."
 msgstr "Jou faktuurintekening is beskadig. Kontak asseblief ondersteuning."
 
+#. js-lingui-id: ZCZpaR
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Blenei plan renews soon"
+msgstr "Jou Blenei-plan word binnekort hernu"
+
+#. js-lingui-id: uUIwVe
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Blenei trial is ending soon"
+msgstr "Jou Blenei-proeftydperk eindig binnekort"
+
 #. js-lingui-id: L8/bmN
 #: src/modules/emailing/utils/build-campaign-send-refusal-exception.util.ts
 msgid "Your daily limit is {limitValue, plural, one {# email} other {# emails}}, and this campaign would go over what's left today. Contact us to raise it."
@@ -21297,16 +21307,6 @@ msgstr "Jou sessie het verval. Meld weer aan om blaaierkennisgewings aan te skak
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Jou spanlid verantwoordelik vir die bestuur van die maatskappy rekening"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Blenei plan renews soon"
-msgstr "Jou Blenei-plan word binnekort hernu"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Blenei trial is ending soon"
-msgstr "Jou Blenei-proeftydperk eindig binnekort"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts
