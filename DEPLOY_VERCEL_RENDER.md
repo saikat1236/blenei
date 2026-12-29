@@ -20,16 +20,15 @@ Files used: [render.yaml](render.yaml) and [packages/twenty-docker/twenty/Docker
 > `Dockerfile.render` ends at the production `twenty-server` stage because Render Blueprints always build the final stage of a Dockerfile (and the main `Dockerfile` ends at `twenty-app-dev`).
 
 1. In Render Dashboard → **New** → **Blueprint** → select your GitHub repo.
-2. Render will detect `render.yaml` and create:
-   - `blenei-db` (PostgreSQL)
-   - `blenei-redis` (Key Value, `maxmemoryPolicy: noeviction` for BullMQ)
-   - `blenei-server` (Web Service on port `3000`, healthcheck `/healthz`, auto-runs DB init/migrations and cron registration)
-   - `blenei-worker` (Background Worker running `yarn worker:prod`)
-3. Set these three env vars on `blenei-server` (they are shared automatically to `blenei-worker`):
-   - `SERVER_URL`: your Render web service URL, no trailing slash (e.g. `https://blenei-server.onrender.com`)
-   - `FRONTEND_URL`: your Vercel frontend URL, no trailing slash (e.g. `https://blenei.vercel.app`)
-   - `AUTH_COOKIE_ALLOWED_ORIGINS`: exact same Vercel URL (required for cross-origin credentialed requests and cookies)
+2. Render will detect `render.yaml` and create (all on Render's **free tier**, \$0/mo):
+   - `blenei-db` (PostgreSQL free — 1 GB, expires after 30 days)
+   - `blenei-redis` (Key Value free — 25 MB, ephemeral)
+   - `blenei-server` (Web Service free — 512 MB RAM, sleeps after 15 min idle, port `3000`, healthcheck `/healthz`, auto-runs DB init/migrations)
+   - *(No `blenei-worker`: Render background workers require a paid plan, so `DISABLE_CRON_JOBS_REGISTRATION=true` is set and async background jobs/email sync won't run until a worker is added.)*
+3. Set `SERVER_URL` on `blenei-server` to your Render web service URL (no trailing slash, e.g. `https://blenei-server.onrender.com`). `FRONTEND_URL` and `AUTH_COOKIE_ALLOWED_ORIGINS` are already pre-filled with `https://blenei.vercel.app`.
 4. Wait for `blenei-server` to deploy and pass `/healthz`.
+
+> **Free-tier caveat:** Blenei/Twenty server is memory-heavy — Render's 512 MB free web tier can run out of memory during heavy migrations or traffic. For reliable zero-cost hosting, consider free **Neon** (Postgres without 30-day expiry) + **Upstash** (Redis) + a free **Oracle Cloud Always Free** ARM VM (24 GB RAM) running Docker Compose.
 
 > **File storage note:** `STORAGE_TYPE` defaults to `local`, which is ephemeral on Render restarts/redeploys. For persistent avatars, attachments, and exports in production, switch to `STORAGE_TYPE=s3` and configure `STORAGE_S3_REGION`, `STORAGE_S3_NAME`, `STORAGE_S3_ENDPOINT`, `STORAGE_S3_ACCESS_KEY_ID`, and `STORAGE_S3_SECRET_ACCESS_KEY` on both `blenei-server` and `blenei-worker`.
 
