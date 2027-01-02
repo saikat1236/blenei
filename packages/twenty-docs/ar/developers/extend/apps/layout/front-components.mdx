@@ -414,7 +414,7 @@ export default defineLogicFunction({
   دالة المنطق، وليس في مكون الواجهة الأمامية.
 </Note>
 
-### استدعاء واجهة REST API الخاصة بـ Blenei {#calling-the-twenty-rest-api}
+### استدعاء واجهة REST API الخاصة بـ Blenei {#calling-the-blenei-rest-api}
 
 لاستدعاء مسارات HTTP الخاصة بالتطبيق أو لقراءة سجلات Blenei وكتابتها من مكوِّن واجهة أمامية، استخدم `RestApiClient` من `twenty-client-sdk/rest`. يُرسل المسارات من نوع `/s/...` إلى عنوان URL الأساسي للدوال في مساحة العمل الخاصة بك، ويُرسل أي مسار آخر، بما في ذلك `/rest/...`، إلى `TWENTY_API_URL`.
 
@@ -953,7 +953,7 @@ export default defineFrontComponent({
 * **Tailwind CSS** — أصناف مساعدة
 * **أي مكتبة CSS-in-JS** متوافقة مع React
 
-## استخدام مكوّنات Blenei UI {#using-twenty-ui-components}
+## استخدام مكوّنات Blenei UI {#using-blenei-ui-components}
 
 توفّر Blenei مكتبة المكوّنات الخاصة بها على شكل حزمة [`twenty-ui`](https://www.npmjs.com/package/twenty-ui). استخدم عناصر التحكم ورموز النسق الخاصة به لمنح مكوّنات الواجهة المظهر والتفاعلات نفسها التي يتمتع بها باقي Blenei. تصفّح [المكوّنات المشتركة](/ar/ui/components/overview) و[العناصر الأولية](/ar/ui/primitives/overview) للاطلاع على أمثلة وخصائص وواجهات API للتركيب.
 
